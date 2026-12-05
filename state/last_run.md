@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-05 22:28 IST (51s)
-- Companies: 236 · jobs on boards: 14267 · new since last run: 0
+- Time: 2026-12-05 23:18 IST (48s)
+- Companies: 236 · jobs on boards: 14266 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -201,7 +201,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 18 | 0 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 31 | 6 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
-| Samsara | ok | greenhouse:samsara | 292 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 291 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 0 | 0 |  |
 | ShareChat | not found | - | 0 | 0 | tried sharechat[gh:404 lever:404/404 ashby:404 sr:200]; sharechatindia[gh:404 lever:404/404 ashby:404 sr:200]; sharechat-india[gh:404 lever:ReadTimeout ashb |
