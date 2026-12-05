@@ -1,0 +1,87 @@
+name: Job alerts
+
+on:
+  # Main trigger: cron-job.org calls this every hour (GitHub's own scheduler skips many runs).
+  workflow_dispatch:
+    inputs:
+      test_message:
+        description: "Also send a Telegram test message"
+        type: boolean
+        default: false
+  # Backup only: skipped automatically if a run already happened in the last 40 minutes.
+  schedule:
+    - cron: "47 1-18 * * *"   # 7:17 AM - 12:17 AM IST (cron is UTC)
+  push:
+    branches: [main]
+    paths: ["config/**", "profile/**", "src/**", ".github/workflows/**"]
+
+concurrency:
+  group: job-alerts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide whether to run
+        id: gate
+        run: |
+          hour=$(TZ=Asia/Kolkata date +%-H)
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          run=true
+          # Quiet hours: 1 AM to 7 AM IST (the 12:17 AM run still happens). 7:17 AM catches up on the night.
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.test_message }}" != "true" ] && [ "$hour" -ge 1 ] && [ "$hour" -lt 7 ]; then
+            run=false; echo "Night time in India (${hour}:xx IST) - skipping."
+          fi
+          # GitHub's backup schedule: skip if the main timer already ran recently.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 2400 ]; then
+            run=false; echo "Already ran $((age / 60)) min ago - skipping backup run."
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Check career pages and send alerts
+        if: steps.gate.outputs.run == 'true'
+        env:
+          PYTHONPATH: src
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEND_TEST_MESSAGE: ${{ inputs.test_message && '1' || '0' }}
+        run: python -m jobalerts
+
+      - name: Tell Telegram if this run failed
+        if: failure() && steps.gate.outputs.run == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          chat="${TELEGRAM_CHAT_ID}"
+          curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${chat}" \
+            --data-urlencode "text=⚠️ Job alerts run FAILED at $(TZ=Asia/Kolkata date '+%d %b, %I:%M %p'). Details: ${RUN_URL}"
+
+      - name: Save state
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "job-alerts-bot"
+          git config user.email "job-alerts-bot@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update job state [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
