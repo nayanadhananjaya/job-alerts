@@ -1,0 +1,153 @@
+# ---------------------------------------------------------------------------
+# Job alert settings for Nayana. Edit and commit: the next run picks it up.
+# ---------------------------------------------------------------------------
+
+# Only consider jobs posted within this many days (jobs with no posting date are kept)
+max_job_age_days: 3
+
+# Hide jobs whose posting asks for MORE than this many years (the lowest number mentioned is used,
+# so "4-8 yrs" still shows). Nayana has ~5 years.
+max_required_years: 7
+
+telegram:
+  chat_id: ""              # taken from the TELEGRAM_CHAT_ID secret
+  hourly_status: true      # short "checked X/Y companies" message even when there are no new jobs
+  silent_status: true      # deliver that status message without a notification sound
+
+# Score cutoff (0-100). Groq rates each new matching job against profile/candidate.md.
+# Lower = more alerts, higher = fewer but better ones.
+match_threshold: 60
+
+# Only Bengaluru is watched (locations.india is empty), so this has no effect.
+other_cities_min_pay_tier: high
+
+roles:
+  # 1) Strong title match: title contains one of these (case-insensitive)
+  include:
+    - QA
+    - quality assurance
+    - quality engineer
+    - quality engineering
+    - quality analyst
+    - test engineer
+    - test analyst
+    - test lead
+    - test automation
+    - automation test
+    - automation tester
+    - testing
+    - tester
+    - SDET
+    - software engineer in test
+    - software development engineer in test
+    - engineer in test
+    - QE
+    - performance test
+    - API test
+    - Playwright
+    - Selenium
+
+  # 2) Vague titles: only kept if the DESCRIPTION also looks like QA work
+  generic_titles:
+    - software engineer
+    - engineer
+    - associate
+    - specialist
+    - consultant
+    - analyst
+    - automation
+    - quality
+    - validation
+  description_signals:        # need at least min_description_signals of these in the description
+    - test cases
+    - test case
+    - test scenarios
+    - test plan
+    - regression testing
+    - functional testing
+    - manual testing
+    - automation testing
+    - test automation
+    - API testing
+    - Playwright
+    - Selenium
+    - Cypress
+    - Postman
+    - Rest Assured
+    - JMeter
+    - TestNG
+    - Cucumber
+    - defect
+    - STLC
+    - UAT
+    - quality assurance
+  min_description_signals: 2
+
+  # Allowed even though they contain an excluded word
+  allow_despite_exclude:
+    - assistant manager
+    - associate manager
+
+  # Never alert on titles containing these
+  exclude:
+    - intern
+    - internship
+    - manager
+    - director
+    - head
+    - vice president
+    - VP
+    - AVP
+    - principal
+    - architect
+    - quality control
+    - QC
+    - GMP
+    - GxP
+    - clinical
+    - pharmacovigilance
+    - manufacturing
+    - supplier quality
+    - process quality
+    - call quality
+    - voice
+    - chat process
+    - customer support
+    - sales
+    - hardware
+    - silicon
+    - RTL
+    - ASIC
+    - SoC
+    - FPGA
+    - post silicon
+    - analog
+    - mechanical
+    - drug
+    - lab
+
+locations:
+  # Bengaluru only. "Locations | India" catches Workday multi-city India jobs ("2 Locations"), which
+  # usually include Bengaluru; the alert shows the location so you can check.
+  preferred: [Bengaluru, Bangalore, Bengalūru, BLR, Karnataka, "Locations | India"]
+  india: []
+  allow_remote: false
+
+# Workday and Oracle boards are huge, so boards without an India filter are searched with these keywords.
+search_terms:
+  - QA
+  - test
+  - quality
+  - SDET
+
+llm:
+  model: openai/gpt-oss-120b
+  fallback_models: [openai/gpt-oss-20b]
+  batch_size: 5             # jobs per Groq call
+  max_jobs_per_run: 40      # the rest wait in state/pending.json for the next run
+  description_chars: 1500   # how much of each job description Groq reads
+  tokens_per_minute: 7000   # stay under Groq's free-tier limit (8,000/min for gpt-oss-120b)
+  pause_seconds: 0
+
+# How long to remember jobs already seen (at least max_job_age_days + 1 is enforced).
+forget_after_days: 120
