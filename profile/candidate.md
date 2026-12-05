@@ -5,7 +5,7 @@ Move to a QA / software testing role at a **Global Capability Centre (GCC) or pr
 Target roles: QA Engineer, Senior QA Engineer, Software Test Engineer, SDET, QA Automation / Test Automation
 Engineer, Quality Engineer, API Test Engineer, Senior Test Analyst, QA Lead / Test Lead (individual-contributor lead).
 Not looking for: manufacturing / pharma GMP quality, call-centre "quality analyst", hardware validation,
-pure development roles, people-manager roles. Bengaluru only.
+pure development roles, people-manager roles. Bengaluru only (on-site or hybrid both fine).
 
 ## Experience (~5 years)
 - Test Engineer, Torry Harris Business Solutions, Bengaluru, Sep 2021 – present.
