@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-05 22:01 IST (53s)
-- Companies: 203 · jobs on boards: 10887 · new since last run: 1
+- Time: 2026-12-05 22:12 IST (46s)
+- Companies: 203 · jobs on boards: 10888 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 14 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: not sent
@@ -127,7 +127,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 11 | 1 |  |
 | Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 40 | 4 |  |
 | LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 12 |  |
-| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 79 | 1 |  |
+| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 80 | 1 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 0 |  |
 | Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
 | McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 1 | 0 |  |
