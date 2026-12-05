@@ -1,0 +1,1452 @@
+{
+ "airbnb": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "airbnb"
+ },
+ "alphagrep": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "alphagrep[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; alphagrep-india[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepcareers[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "angelone": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angeloneindia[gh:404 lever:404/404 ashby:404 sr:200]; angelone-india[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "atlassian": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:404 sr:200]; atlassiancareers[gh:404 lever:404/404 ashby:404 sr:200]; atlassianjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "browserstack": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 ashby:404 sr:200]; browserstackcareers[gh:404 lever:404/404 ashby:404 sr:200]; browserstackjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "cars24": {
+  "ats": "smartrecruiters",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "cars24"
+ },
+ "chargebee": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:404 sr:200]; chargebeecareers[gh:404 lever:404/404 ashby:404 sr:200]; chargebeejobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "coinbase": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "coinbase"
+ },
+ "cred": {
+  "ats": "lever",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "cred"
+ },
+ "databricks": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "databricks"
+ },
+ "delhivery": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:404 sr:200]; delhiverycareers[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "dream11": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:200]; dream11careers[gh:404 lever:404/404 ashby:404 sr:200]; dream11jobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "flipkart": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:ReadTimeout ashby:404 sr:200]; flipkartcareers[gh:404 lever:404/404 ashby:404 sr:200]; flipkartjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "freshworks": {
+  "ats": "lever",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "freshworks"
+ },
+ "gravitonresearchcapital": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "gravitonresearchcapital"
+ },
+ "groww": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "groww"
+ },
+ "indmoney": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 sr:200]; indmoneycareers[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "inmobi": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "inmobi"
+ },
+ "juspay": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200]; juspaycareers[gh:404 lever:404/404 ashby:404 sr:200]; juspayjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "lenskart": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 sr:200]; lenskartcareers[gh:404 lever:404/404 ashby:404 sr:200]; lenskartjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "medianet": {
+  "ats": "smartrecruiters",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "medianet"
+ },
+ "meesho": {
+  "ats": "lever",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "meesho"
+ },
+ "myntra": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "myntra[gh:404 lever:404/404 ashby:404 sr:200]; myntraindia[gh:404 lever:404/404 ashby:404 sr:200]; myntra-india[gh:404 lever:404/404 ashby:404 sr:200]; myntracareers[gh:404 lever:404/404 ashby:404 sr:200]; myntrajobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "navitechnologies": {
+  "ats": "ashby",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "navi"
+ },
+ "nykaa": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; nykaacareers[gh:404 lever:404/404 ashby:404 sr:200]; nykaajobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "paytm": {
+  "ats": "lever",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "paytm"
+ },
+ "postman": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:200]; postmancareers[gh:404 lever:404/404 ashby:404 sr:200]; postmanjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "quadeye": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:ReadTimeout ashby:404 sr:200]; quadeyecareers[gh:404 lever:404/404 ashby:404 sr:200]; quadeyejobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "rapido": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200]; rapidocareers[gh:404 lever:404/404 ashby:404 sr:200]; rapidojobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "rippling": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 sr:200]; ripplingcareers[gh:404 lever:404/404 ashby:404 sr:200]; ripplingjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "sharechat": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "sharechat[gh:404 lever:404/404 ashby:404 sr:200]; sharechatindia[gh:404 lever:404/404 ashby:404 sr:200]; sharechat-india[gh:404 lever:ReadTimeout ashby:404 sr:200]; sharechatcareers[gh:404 lever:404/404 ashby:404 sr:200]; sharechatjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "smallcase": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "smallcase[gh:404 lever:404/404 ashby:404 sr:200]; smallcaseindia[gh:404 lever:404/404 ashby:404 sr:200]; smallcase-india[gh:404 lever:404/404 ashby:404 sr:200]; smallcasecareers[gh:404 lever:404/404 ashby:404 sr:200]; smallcasejobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "spinny": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200]; spinnycareers[gh:404 lever:404/404 ashby:404 sr:200]; spinnyjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "sprinklr": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrcareers[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "stripe": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "stripe"
+ },
+ "swiggy": {
+  "ats": "smartrecruiters",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "swiggy"
+ },
+ "towerresearchcapital": {
+  "ats": "greenhouse",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "towerresearchcapital"
+ },
+ "upstox": {
+  "ats": "smartrecruiters",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "upstox"
+ },
+ "urbancompany": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200]; urbanindia[gh:404 lever:404/404 ashby:404 sr:200]; urban-india[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "workday:https://3m.wd1.myworkdayjobs.com/Search": {
+  "checked": "2026-12-05T16:21:20.666975+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "3m"
+ },
+ "workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers": {
+  "checked": "2026-12-05T16:21:34.277829+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "abbott"
+ },
+ "workday:https://abinbev.wd1.myworkdayjobs.com/IND": {
+  "checked": "2026-12-05T16:21:25.545474+00:00",
+  "how": "cities",
+  "ids": [
+   "9a7a7b779da90101b503612562820000"
+  ],
+  "param": "locations",
+  "tenant": "abinbev"
+ },
+ "workday:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
+  "checked": "2026-12-05T16:21:07.627227+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "adobe"
+ },
+ "workday:https://ag.wd3.myworkdayjobs.com/Airbus": {
+  "checked": "2026-12-05T16:21:26.990509+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "ag"
+ },
+ "workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers": {
+  "checked": "2026-12-05T16:22:05.388374+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "agilent"
+ },
+ "workday:https://aig.wd1.myworkdayjobs.com/aig": {
+  "checked": "2026-12-05T16:20:57.029382+00:00",
+  "how": "cities",
+  "ids": [
+   "ada8d448ea9f01fd634102730c6b6d4c"
+  ],
+  "param": "locations",
+  "tenant": "aig"
+ },
+ "workday:https://altera.wd1.myworkdayjobs.com/Altera": {
+  "checked": "2026-12-05T16:21:14.775652+00:00",
+  "how": "cities",
+  "ids": [
+   "7a5690ab19831000af4c51ba7c190000"
+  ],
+  "param": "locations",
+  "tenant": "altera"
+ },
+ "workday:https://amadeus.wd502.myworkdayjobs.com/jobs": {
+  "checked": "2026-12-05T16:21:14.737389+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "amadeus"
+ },
+ "workday:https://amat.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:12.326133+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "amat"
+ },
+ "workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise": {
+  "checked": "2026-12-05T16:20:49.817818+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "ameriprise"
+ },
+ "workday:https://amgen.wd1.myworkdayjobs.com/Careers": {
+  "checked": "2026-12-05T16:21:36.004057+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "LocationCountry",
+  "tenant": "amgen"
+ },
+ "workday:https://analogdevices.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:09.831462+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "analogdevices"
+ },
+ "workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers": {
+  "checked": "2026-12-05T16:20:44.674645+00:00",
+  "how": "cities",
+  "ids": [
+   "03bedb6aa52e01eed9f307a89a01130b",
+   "379405dc0b1701bbf46e582d060826fe",
+   "f19b45c4e426100199d99ed39f330000",
+   "3f2fc7c7c8c71001edca9f298b680000",
+   "402f8374f4d8019d4bf535eb160152ee",
+   "487063939875015f969f4011ae0b57a3",
+   "48706393987501dd9f06670eae0bc5a0",
+   "5b5cc6a3899310015790149b126c0000"
+  ],
+  "param": "locations",
+  "tenant": "assurant"
+ },
+ "workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers": {
+  "checked": "2026-12-05T16:21:38.996686+00:00",
+  "how": "cities",
+  "ids": [
+   "2c1433a5f2960105bea682732237fbc7",
+   "f3d89509ad0b102de2bc63a063d5793f",
+   "b914f96b1779102cc96d74ec19a8ae26",
+   "8eb63a0b38c101fe2aa8084db300bd3c",
+   "6f41cead329e10012e9f545f30710000",
+   "b914f96b1779102cc97003ec79c2b016"
+  ],
+  "param": "locations",
+  "tenant": "astrazeneca"
+ },
+ "workday:https://autodesk.wd1.myworkdayjobs.com/Ext": {
+  "checked": "2026-12-05T16:21:15.002347+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "autodesk"
+ },
+ "workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes": {
+  "checked": "2026-12-05T16:22:13.121232+00:00",
+  "how": "cities",
+  "ids": [
+   "5ec015e5642301233ee785645e50242d",
+   "5ec015e56423017c8da988645e503c2d",
+   "5ec015e564230120270588645e50362d",
+   "5ec015e5642301164ba68d645e50662d",
+   "5ec015e564230157374685645e501e2d"
+  ],
+  "param": "locationHierarchy",
+  "tenant": "bakerhughes"
+ },
+ "workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
+  "checked": "2026-12-05T16:20:36.239781+00:00",
+  "how": "cities",
+  "ids": [
+   "1110a9ca6540100196e1f0c315e90000",
+   "112c0542820110016378a0a3e68d0000",
+   "112c05428201100163788a5627320000",
+   "253dfca5ccfc10016b1361f46cfe0000",
+   "1ab48a98eb7c1001634cf23b210c0000",
+   "b8f75d1cb9781000cd91027a85e30000",
+   "1ab48a98eb7c100163423aff71b80000",
+   "112c0542820110016377af553b050000",
+   "112c0542820110016377c02c6ef00000",
+   "112c05428201100163763bd6ad400000"
+  ],
+  "param": "locations",
+  "tenant": "barclays"
+ },
+ "workday:https://bbh.wd5.myworkdayjobs.com/BBH": {
+  "checked": "2026-12-05T16:21:59.064793+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "bbh"
+ },
+ "workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india": {
+  "checked": "2026-12-05T16:21:39.767111+00:00",
+  "how": "cities",
+  "ids": [
+   "79dd1be3068810edd701b00bd00668a4",
+   "7c5b5eab06b3013bbb0c856479234526",
+   "79dd1be3068810edd70330a1f1546a4c",
+   "ce61825fa72d1014e537f615729cd960",
+   "2189be39290b100139167d9af0860000",
+   "0e11e1abdeb0017abdfeb0b4c1016173",
+   "79dd1be3068810ede1e53fc35da1f5a2",
+   "b84aab2ff01a0152fbca69f7b5111f8d",
+   "79dd1be3068810edd7019ee8a625688f",
+   "b6e62d886a2b012c7e105f3dc101958b",
+   "79dd1be3068810edd701b55d007868ab",
+   "79dd1be3068810edd701a9944ba4689d",
+   "ce61825fa72d1014e4c1eab86df0d4e2",
+   "79dd1be3068810edd701a44f42946896"
+  ],
+  "param": "locations",
+  "tenant": "bdx"
+ },
+ "workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
+  "checked": "2026-12-05T16:20:44.893712+00:00",
+  "how": "cities",
+  "ids": [
+   "131d7f8fcf9f0108d331d757f750f5cd",
+   "131d7f8fcf9f01c37cbb7257f7507dcd",
+   "131d7f8fcf9f014033ba3257f75037cd"
+  ],
+  "param": "locations",
+  "tenant": "blackrock"
+ },
+ "workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers": {
+  "checked": "2026-12-05T16:22:12.556821+00:00",
+  "how": "cities",
+  "ids": [
+   "d480b8d24fe310015bdde132ce210000"
+  ],
+  "param": "locations",
+  "tenant": "blackstone"
+ },
+ "workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology": {
+  "checked": "2026-12-05T16:22:13.440251+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "blackstone"
+ },
+ "workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS": {
+  "checked": "2026-12-05T16:21:37.480888+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "boeing"
+ },
+ "workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS": {
+  "checked": "2026-12-05T16:21:36.049880+00:00",
+  "how": "country",
+  "ids": [
+   "7b0045a3289810548a41236822339065"
+  ],
+  "param": "locationHierarchy2",
+  "tenant": "bristolmyerssquibb"
+ },
+ "workday:https://broadcom.wd1.myworkdayjobs.com/External_Career": {
+  "checked": "2026-12-05T16:21:29.479705+00:00",
+  "how": "cities",
+  "ids": [
+   "2a204116f85f01189cd964af936b70fb",
+   "877d747df71910021363ea290d900000",
+   "0dd627624e2e0176f301cad8dcd9ab0b",
+   "86fa603fbe121001e54578757e6b0000",
+   "2d466ab4e6e0013cf503069082349dd2"
+  ],
+  "param": "locations",
+  "tenant": "broadcom"
+ },
+ "workday:https://broadridge.wd5.myworkdayjobs.com/Careers": {
+  "checked": "2026-12-05T16:21:00.855712+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "broadridge"
+ },
+ "workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One": {
+  "checked": "2026-12-05T16:20:42.487384+00:00",
+  "how": "cities",
+  "ids": [
+   "0f0572524957105948f71e0c0ba44c1d"
+  ],
+  "param": "locations",
+  "tenant": "capitalone"
+ },
+ "workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers": {
+  "checked": "2026-12-05T16:21:01.319039+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "cba"
+ },
+ "workday:https://chevron.wd5.myworkdayjobs.com/jobs": {
+  "checked": "2026-12-05T16:21:23.788004+00:00",
+  "how": "cities",
+  "ids": [
+   "aa336186dc72014ef75a24b1b530b15f",
+   "5652fe3bcf17100175cef0b997ee0000"
+  ],
+  "param": "locations",
+  "tenant": "chevron"
+ },
+ "workday:https://cigna.wd5.myworkdayjobs.com/cignacareers": {
+  "checked": "2026-12-05T16:20:46.865207+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "cigna"
+ },
+ "workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
+  "checked": "2026-12-05T16:21:14.839084+00:00",
+  "how": "cities",
+  "ids": [
+   "0696c83bbe641001f4f0800dae0d0000",
+   "662e524adea41001f4d0bd5a1ddd0000",
+   "3dbd26f9e73e1001f4d59df763f20000",
+   "026fa05becb01001f506953e0df00000",
+   "ef8a5a22403d1001f4fde228ba110000",
+   "6bed8334bf4b1001f5010f5b49d30000",
+   "6bed8334bf4b1001f4f15a1f787a0000",
+   "8676de3331b41001f4f96625fdde0000",
+   "3419053a4e7d1001f4fcf98005600000",
+   "8676de3331b41001f4eaac80a6280000"
+  ],
+  "param": "locations",
+  "tenant": "cisco"
+ },
+ "workday:https://citi.wd5.myworkdayjobs.com/2": {
+  "checked": "2026-12-05T16:20:37.746437+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country_and_Jurisdiction",
+  "tenant": "citi"
+ },
+ "workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers": {
+  "checked": "2026-12-05T16:21:54.394539+00:00",
+  "how": "cities",
+  "ids": [
+   "7a3301e6ea5710f69c0ee6a821946acb"
+  ],
+  "param": "locations",
+  "tenant": "cmegroup"
+ },
+ "workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
+  "checked": "2026-12-05T16:22:10.693627+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "crowdstrike"
+ },
+ "workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs": {
+  "checked": "2026-12-05T16:21:26.992054+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "danaher"
+ },
+ "workday:https://db.wd3.myworkdayjobs.com/DBWebsite": {
+  "checked": "2026-12-05T16:20:40.545234+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "db"
+ },
+ "workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL": {
+  "checked": "2026-12-05T16:20:58.336703+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "dentsuaegis"
+ },
+ "workday:https://diageo.wd3.myworkdayjobs.com/Diageo_Careers": {
+  "checked": "2026-12-05T16:21:26.847221+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "diageo"
+ },
+ "workday:https://dowjones.wd1.myworkdayjobs.com/news_corp_careers": {
+  "checked": "2026-12-05T16:21:19.322303+00:00",
+  "how": "cities",
+  "ids": [
+   "9d385a9a002e10339a3fa80ffa2c6c7e"
+  ],
+  "param": "locations",
+  "tenant": "dowjones"
+ },
+ "workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in": {
+  "checked": "2026-12-05T16:22:02.889387+00:00",
+  "how": "cities",
+  "ids": [
+   "3ad9dca462c50101e690baf855950000",
+   "3ad9dca462c50101e690228198e20000",
+   "3ad9dca462c50101e68e6da20d880000",
+   "3ad9dca462c50101e6901d9d26fb0000"
+  ],
+  "param": "locations",
+  "tenant": "elevancehealth"
+ },
+ "workday:https://empower.wd12.myworkdayjobs.com/empower": {
+  "checked": "2026-12-05T16:20:55.398605+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "empower"
+ },
+ "workday:https://fico.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:20:55.999164+00:00",
+  "how": "cities",
+  "ids": [
+   "a46e175d937b106cf81e3390fa9bfb99",
+   "a46e175d937b106cf81e3788bb7afb9e"
+  ],
+  "param": "locations",
+  "tenant": "fico"
+ },
+ "workday:https://fil.wd3.myworkdayjobs.com/001": {
+  "checked": "2026-12-05T16:20:46.716334+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "fil"
+ },
+ "workday:https://fis.wd5.myworkdayjobs.com/SearchJobs": {
+  "checked": "2026-12-05T16:20:54.285940+00:00",
+  "how": "cities",
+  "ids": [
+   "a2088ec533f41026992d77049749a891",
+   "a2088ec533f41026992e5a04dbb3a995",
+   "a2088ec533f41026992e481e6765a97c",
+   "bbc5678ae20c0100b02e92a2fe4b0000",
+   "a2088ec533f41026992e20cf8ae5a945",
+   "191f7c57cf8c1001bb496d0089360000",
+   "f3837ff2985c015f5cf3d7635118d0a2",
+   "a2088ec533f41026992fbf03338faaad"
+  ],
+  "param": "locations",
+  "tenant": "fis"
+ },
+ "workday:https://fiserv.wd5.myworkdayjobs.com/EXT": {
+  "checked": "2026-12-05T16:20:43.543866+00:00",
+  "how": "cities",
+  "ids": [
+   "9845595a26eb1061162afe3560a53f54",
+   "2acf2f683f7d01cbdf6d0fde3d542803",
+   "9845595a26eb1061162b10687b1d3f7c",
+   "b404f68313e501bbeb185e24ce5e6902",
+   "2acf2f683f7d0128fcf5bfde3d54b903"
+  ],
+  "param": "locations",
+  "tenant": "fiserv"
+ },
+ "workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
+  "checked": "2026-12-05T16:20:49.307264+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "fmr"
+ },
+ "workday:https://gartner.wd5.myworkdayjobs.com/EXT": {
+  "checked": "2026-12-05T16:21:00.851157+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "gartner"
+ },
+ "workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite": {
+  "checked": "2026-12-05T16:21:40.592401+00:00",
+  "how": "cities",
+  "ids": [
+   "74cbdbfadb6e10014f9f9ebd16340000",
+   "f6f2e0e96f41100144c2a8d14bd00000",
+   "74cbdbfadb6e10014fad7b09ac4a0000"
+  ],
+  "param": "locations",
+  "tenant": "geaerospace"
+ },
+ "workday:https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite": {
+  "checked": "2026-12-05T16:21:23.943008+00:00",
+  "how": "cities",
+  "ids": [
+   "eadc0b38d126100164fa06a5e8a70000",
+   "442510cb8a8f100164ffe81dc2c10000",
+   "442510cb8a8f100165022af032b30000",
+   "442510cb8a8f100164f9a9903a330000",
+   "442510cb8a8f100164fa7a19e0590000",
+   "442510cb8a8f100164fd3b8a63720000",
+   "442510cb8a8f10016502d59f10af0000",
+   "442510cb8a8f100165026bfdd9930000",
+   "442510cb8a8f10016504b7d7c4d70000",
+   "442510cb8a8f100164fe6134995c0000",
+   "14f787ffd58a10019f80eb63e0790000",
+   "442510cb8a8f100165008fe3bc310000",
+   "442510cb8a8f100164fe037e15420000",
+   "442510cb8a8f100164ff26ee231b0000",
+   "442510cb8a8f100164fb8dd121ee0000"
+  ],
+  "param": "locations",
+  "tenant": "gehc"
+ },
+ "workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
+  "checked": "2026-12-05T16:20:35.762005+00:00",
+  "how": "cities",
+  "ids": [
+   "13a0897a1ccc1039061b41af49e9c3c6",
+   "4ef753f4504d100996cfe91d9d970000",
+   "131819a34d02016993176f20c10c1ae7",
+   "3b5d2568aab0103abd150d23ee960000",
+   "13a0897a1ccc1039061aa321986dc38f",
+   "13a0897a1ccc1039061aa3a2b249c399",
+   "13a0897a1ccc1039061aa364c7adc394",
+   "13a0897a1ccc1039061aa3e4ecc2c39e",
+   "a9bb844b10ef10010bb2dccb56c20000",
+   "13a0897a1ccc1039061aa428e721c3a3",
+   "78f2f62e929e101b7f8c3e53b7800000",
+   "13a0897a1ccc1039061b436c8dddc3e9",
+   "13a0897a1ccc1039061b42ea5a86c3df",
+   "13a0897a1ccc1039061b45728c15c412"
+  ],
+  "param": "locations",
+  "tenant": "ghr"
+ },
+ "workday:https://globalfoundries.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:24.485155+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "globalfoundries"
+ },
+ "workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway": {
+  "checked": "2026-12-05T16:21:27.956968+00:00",
+  "how": "cities",
+  "ids": [
+   "ab786e21dae2102b0c3d968080c90000",
+   "74ad41c8a0d0015b9fbc746e4b559d32",
+   "79468190d07e016ac7bf23499046889d",
+   "9a32727a5b5f011711cee6d034a30000",
+   "8cd417527e3a01b109a1ff522b1baef8",
+   "8cd417527e3a0123db4f4a532b1bfef8"
+  ],
+  "param": "locations",
+  "tenant": "globalhr"
+ },
+ "workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers": {
+  "checked": "2026-12-05T16:21:32.382874+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "gsk"
+ },
+ "workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers": {
+  "checked": "2026-12-05T16:22:07.371869+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "gsknch"
+ },
+ "workday:https://hitachi.wd1.myworkdayjobs.com/hitachi": {
+  "checked": "2026-12-05T16:21:17.396782+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "hitachi"
+ },
+ "workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite": {
+  "checked": "2026-12-05T16:21:12.925964+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "hp"
+ },
+ "workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe": {
+  "checked": "2026-12-05T16:21:09.103197+00:00",
+  "how": "cities",
+  "ids": [
+   "e69f9781661b102191993ababeaeab7e",
+   "3950c424ea1c01f4eab9295f422c5549",
+   "e459dee6bf0a01df2022175c0824825d",
+   "13b3e51a76aa1001318533a039bf0000",
+   "645544f472251001ceb0ce4e52fb0000",
+   "830a7b3bc18701b75affcf19da2b494b",
+   "782e7a0e92fd0111b8dab85523112b6b",
+   "782e7a0e92fd01373f27d9552311306b",
+   "86f8a5594c37011156e9bbe7d6450000",
+   "11d24e7aad931000b97d4e4cae760000",
+   "d34a1ee71b5a0167393362eb26113c73",
+   "62b0c47c914b011dfdeb013405241e47",
+   "12c084a0914b1000b9466bff46760000",
+   "93d986c1945a01a4e588702a27112f9c",
+   "d34a1ee71b5a015b90a22beb26113773",
+   "98cbd30d374e10330bf0055e8fecb400",
+   "3b8353d6c173012121eb98b20b020000",
+   "b9a33b7c1124010ba345fd57c75c0000",
+   "f607629c2aa1011403327531462ca864",
+   "47385449f64a018e5d3f1896dd2bc961",
+   "5b54acb1785601188a21f76d94d40000",
+   "d5f79f9a1bdb01ee6a161c7c451b6785",
+   "e69f9781661b1021919da87988a1b1ac",
+   "15e0be34582201668f0b5df6ec1b4157",
+   "15e0be34582201628dd864f6ec1b4657",
+   "62b0c47c914b01fee3d9527f0824bd5c",
+   "fc348b8878881000b93680b090350000",
+   "e69f9781661b1021919da4c6112bb1a7",
+   "11643b7f16a3100130f3a8f83f300000",
+   "990939c3e8d91000e179fb7fc61d0000",
+   "e459dee6bf0a01c0ca0fb57309249c64",
+   "e69f9781661b1021919d9a52b606b198",
+   "1b6e62a22ce510021e38221da8970000",
+   "47385449f64a01d68753990bde2bb264",
+   "62b0c47c914b015ebd99d77f0824c25c",
+   "f607629c2aa10111b59f6e32422cf949",
+   "ea367c739baa1001d314ec08e1840000",
+   "e69f9781661b1021919d9e094ba9b19d",
+   "3950c424ea1c010f3cc27c8a462c2c65",
+   "7e41a38a9de101ea8e933b83ce445b68",
+   "1e8ea98ebc7f1001d16f120253f30000",
+   "11db67a6781e013644570cd6fc16f13b",
+   "f02d38b5fab2011b01c6d2ee81390000"
+  ],
+  "param": "locations",
+  "tenant": "hpe"
+ },
+ "workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers": {
+  "checked": "2026-12-05T16:22:04.458168+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "illumina"
+ },
+ "workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR": {
+  "checked": "2026-12-05T16:20:55.061813+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "ing"
+ },
+ "workday:https://intel.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:05.155964+00:00",
+  "how": "cities",
+  "ids": [
+   "1e4a4eb3adf101f44070f976bf8184cf",
+   "fabab36f05f51000ba74e9448dc20000"
+  ],
+  "param": "locations",
+  "tenant": "intel"
+ },
+ "workday:https://invesco.wd1.myworkdayjobs.com/IVZ": {
+  "checked": "2026-12-05T16:20:51.553621+00:00",
+  "how": "cities",
+  "ids": [
+   "1804888b7f5a100128e426fb60bc0000"
+  ],
+  "param": "locations",
+  "tenant": "invesco"
+ },
+ "workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA": {
+  "checked": "2026-12-05T16:21:35.395815+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "iqvia"
+ },
+ "workday:https://jj.wd5.myworkdayjobs.com/JJ": {
+  "checked": "2026-12-05T16:21:41.555212+00:00",
+  "how": "cities",
+  "ids": [
+   "a453930323781001ccb3f86614f60000",
+   "248d949319841001cb07b39577950000",
+   "396b78684e421001cb04df00caaf0000",
+   "385f2db984b61001ccc07c5e77f10000",
+   "83c5c57cda9d1001cb05f96847b80000",
+   "385f2db984b61001ccc10ea5cbb20000",
+   "3f2a08fac1611001cb181c39ac4c0000",
+   "9ab785410a571001ccc0c42979e70000",
+   "f570f75f5d52479a878a476f63dd8ff3",
+   "916086d70e2c4c568f8e62bf9ddb1f16",
+   "7a5c27b276414fc1b73c2ee11cb9bcdc",
+   "40baa0b21fa41001ccb9d496368a0000",
+   "b7ec5694ba561001ccb7b4bc503d0000",
+   "22c0964533ff1001cb0f399634750000",
+   "a453930323781001cb123acf67210000",
+   "4b4e8ca78d381001cb0fcc4d038b0000",
+   "4a6c44a463ba1001cb13010f78530000",
+   "ab23c390dc351001cb0f8834ee5a0000",
+   "ee76129fce161001ccbb7694547e0000",
+   "132d8fde26ac1001cc1f1b0721a90000"
+  ],
+  "param": "locations",
+  "tenant": "jj"
+ },
+ "workday:https://jll.wd1.myworkdayjobs.com/jllcareers": {
+  "checked": "2026-12-05T16:20:58.185155+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "jll"
+ },
+ "workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS": {
+  "checked": "2026-12-05T16:21:06.753885+00:00",
+  "how": "cities",
+  "ids": [
+   "02b0c958653f0132d890316014068cc5"
+  ],
+  "param": "locations",
+  "tenant": "lowes"
+ },
+ "workday:https://lseg.wd3.myworkdayjobs.com/Careers": {
+  "checked": "2026-12-05T16:21:05.031029+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "lseg"
+ },
+ "workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers": {
+  "checked": "2026-12-05T16:21:16.199325+00:00",
+  "how": "cities",
+  "ids": [
+   "4e4d26638c45010787a24c06783a0000",
+   "72baf0a31a0610014d09035a91d20000",
+   "df630db5c97610015ef9e77a239b0000",
+   "8df45049b43810013bfc511ded230000",
+   "4e4d26638c45010787a25209b00e0000",
+   "cef188fb758d10009e0366fb1bc70000",
+   "15350d48499210009e1dac6cee0f0000",
+   "26c4d72049dc10009e0daf1507aa0000",
+   "853120f5cc8a10009e388f5d2aec0000",
+   "15350d48499210009e017164bb040000",
+   "15350d48499210009e07c02b134d0000",
+   "ddba4775944910009e1b192970560000",
+   "d8801e5af43d10009dfa3a8079340000",
+   "5fb6db3471ab10009e0918d15dce0000",
+   "26c4d72049dc10009e1c3d2fa2b50000",
+   "d8801e5af43d10009e0f6cca3a670000",
+   "e78dddcb583810009e08889eadfe0000",
+   "26c4d72049dc10009e2716f700240000",
+   "7a38998ecd771001354b00da72100000",
+   "e27b2cd8aca310009e0d527ac7650000",
+   "acb61e9d6f33100148509b86aa0d0000",
+   "d8801e5af43d10009df3a49ebd480000",
+   "9de49f588a0f10009e1c35c6900a0000",
+   "d8801e5af43d10009e04f442bf430000",
+   "7b88c76f001e10009e1081ca16fc0000",
+   "7b99c86bc5751001ee77c1dad0500000",
+   "e78dddcb583810009dfef15511dd0000",
+   "ac1e3f63dcb61001484cca8da0ee0000",
+   "b726e4845aaf1000ae23f229f2170000",
+   "5fb6db3471ab10009e00c2b0912f0000",
+   "7b88c76f001e10009e104f5ac5710000",
+   "614482d9d2ed1000c19c822fe2b50000",
+   "e78dddcb583810009e1299afb33f0000",
+   "853120f5cc8a10009e4128c471160000",
+   "d8801e5af43d10009e1bf0d59a1e0000",
+   "9de49f588a0f10009e1800a6a9b80000",
+   "d8801e5af43d10009e1bfb079d6e0000",
+   "26c4d72049dc10009e1694dea72b0000",
+   "4140682c689310014db3b323f82e0000",
+   "7b88c76f001e10009e153d90f32d0000",
+   "4e4d26638c450107879f5562654c0000",
+   "4e4d26638c450107879f2237c4950000",
+   "4e4d26638c45010787a37d5e5ad00000",
+   "0829310dd78f100197add0dc5cc90000",
+   "4e4d26638c45010787a25b0edea60000",
+   "4e4d26638c45010787a25f43fa5f0000",
+   "729fc35db1b21000c1839b759afc0000",
+   "1ed806794e9410014812cfc3774c0000",
+   "4e4d26638c45010787a265e08d260000",
+   "260b68637fef1001e2bd40927d560000"
+  ],
+  "param": "locations",
+  "tenant": "maersk"
+ },
+ "workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
+  "checked": "2026-12-05T16:21:22.568774+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "marvell"
+ },
+ "workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": {
+  "checked": "2026-12-05T16:20:43.943097+00:00",
+  "how": "cities",
+  "ids": [
+   "8eab563831bf10acb97b7fba5feff76e",
+   "8eab563831bf10acb9d6f1103d78fa67",
+   "8eab563831bf10acbc722e4859721571",
+   "8ffae25149e210718ae5b2e1cb1993bb",
+   "85a5bdf4e1831035984400a2fb698c94"
+  ],
+  "param": "locations",
+  "tenant": "mastercard"
+ },
+ "workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers": {
+  "checked": "2026-12-05T16:22:03.563267+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "mckesson"
+ },
+ "workday:https://mdlz.wd3.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:22:11.508994+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "mdlz"
+ },
+ "workday:https://medline.wd5.myworkdayjobs.com/Medline": {
+  "checked": "2026-12-05T16:22:07.727476+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "medline"
+ },
+ "workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers": {
+  "checked": "2026-12-05T16:21:42.922628+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "medtronic"
+ },
+ "workday:https://meredith.wd5.myworkdayjobs.com/EXT_India": {
+  "checked": "2026-12-05T16:21:26.861450+00:00",
+  "how": "cities",
+  "ids": [
+   "2b25de9921eb1000ef1abc8e8dda0000"
+  ],
+  "param": "locations",
+  "tenant": "meredith"
+ },
+ "workday:https://micron.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:22.881895+00:00",
+  "how": "cities",
+  "ids": [
+   "7797c68d45371000f1413adec9aa0000",
+   "bff7a31dbdd301629be4a1b46401e408",
+   "bff7a31dbdd301f4102c28b56401600a",
+   "bff7a31dbdd30184310850b464010808",
+   "2caad8548f761001335d2c9d04e60000",
+   "67142bd46d6d100141f9cff3fe940000",
+   "7797c68d45371000f16c9d425bcc0000"
+  ],
+  "param": "locations",
+  "tenant": "micron"
+ },
+ "workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll": {
+  "checked": "2026-12-05T16:21:29.782089+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "millerknoll"
+ },
+ "workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers": {
+  "checked": "2026-12-05T16:21:03.192840+00:00",
+  "how": "cities",
+  "ids": [
+   "01501335f18d10010e3aac78c7080000",
+   "01501335f18d10010e3a84c450840000"
+  ],
+  "param": "locations",
+  "tenant": "miqdigital"
+ },
+ "workday:https://mizuhogroup.wd102.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:20:52.213202+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "mizuhogroup"
+ },
+ "workday:https://mobility.wd503.myworkdayjobs.com/Mobility": {
+  "checked": "2026-12-05T16:21:11.255323+00:00",
+  "how": "cities",
+  "ids": [
+   "8a958fc06566100107c6eef80cfe0000",
+   "8a958fc06566100107c76ffd67770000"
+  ],
+  "param": "locations",
+  "tenant": "mobility"
+ },
+ "workday:https://morningstar.wd5.myworkdayjobs.com/morningstar": {
+  "checked": "2026-12-05T16:20:51.096504+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "morningstar"
+ },
+ "workday:https://ms.wd5.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:20:37.885674+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "ms"
+ },
+ "workday:https://msd.wd5.myworkdayjobs.com/SearchJobs": {
+  "checked": "2026-12-05T16:21:30.852551+00:00",
+  "how": "cities",
+  "ids": [
+   "9721dcc9b11e010114bb8e9bf11e0000",
+   "7ecbbff47ce1010628563e02e4216fe6",
+   "d85bc048731b012a033bbe22f801121e",
+   "7ecbbff47ce1019a4721d401e421f3e4",
+   "4784d3113bd610018dc0d8d50a4e0000"
+  ],
+  "param": "locations",
+  "tenant": "msd"
+ },
+ "workday:https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers": {
+  "checked": "2026-12-05T16:20:53.982616+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "mufgub"
+ },
+ "workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site": {
+  "checked": "2026-12-05T16:20:48.950107+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "nasdaq"
+ },
+ "workday:https://novartis.wd3.myworkdayjobs.com/Novartis_Careers": {
+  "checked": "2026-12-05T16:21:32.270910+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "novartis"
+ },
+ "workday:https://ntrs.wd1.myworkdayjobs.com/northerntrust": {
+  "checked": "2026-12-05T16:20:40.371403+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "ntrs"
+ },
+ "workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
+  "checked": "2026-12-05T16:21:12.740406+00:00",
+  "how": "country",
+  "ids": [
+   "2fcb99c455831013ea52b82135ba3266"
+  ],
+  "param": "locationHierarchy1",
+  "tenant": "nvidia"
+ },
+ "workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers": {
+  "checked": "2026-12-05T16:21:17.496527+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "papajohns"
+ },
+ "workday:https://paypal.wd1.myworkdayjobs.com/jobs": {
+  "checked": "2026-12-05T16:20:44.474161+00:00",
+  "how": "cities",
+  "ids": [
+   "bcdc9518960a0115db738aaa2d241899",
+   "bcdc9518960a01a46ac477aa2d240c99",
+   "2466b7fa189410011000e024ac270000",
+   "bcdc9518960a017b72a683aa2d241499",
+   "2466b7fa189410011041835447d70000"
+  ],
+  "param": "locations",
+  "tenant": "paypal"
+ },
+ "workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers": {
+  "checked": "2026-12-05T16:21:20.740610+00:00",
+  "how": "country",
+  "ids": [
+   "6e1b2a934716103c2adde1d57e7700ea"
+  ],
+  "param": "locationHierarchy1",
+  "tenant": "philips"
+ },
+ "workday:https://pru.wd5.myworkdayjobs.com/Careers": {
+  "checked": "2026-12-05T16:21:56.105301+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "pru"
+ },
+ "workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions": {
+  "checked": "2026-12-05T16:22:01.593437+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country___Territory",
+  "tenant": "relx"
+ },
+ "workday:https://relx.wd3.myworkdayjobs.com/relx": {
+  "checked": "2026-12-05T16:22:00.661413+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country___Territory",
+  "tenant": "relx"
+ },
+ "workday:https://revantage.wd1.myworkdayjobs.com/Revantage": {
+  "checked": "2026-12-05T16:20:49.764462+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "revantage"
+ },
+ "workday:https://roche.wd3.myworkdayjobs.com/roche-ext": {
+  "checked": "2026-12-05T16:21:17.350703+00:00",
+  "how": "country",
+  "ids": [
+   "54c59631019f01c479dfb787a377c235"
+  ],
+  "param": "locations",
+  "tenant": "roche"
+ },
+ "workday:https://rollsroyce.wd3.myworkdayjobs.com/professional": {
+  "checked": "2026-12-05T16:21:39.351252+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "rollsroyce"
+ },
+ "workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs": {
+  "checked": "2026-12-05T16:21:29.208679+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "sabre"
+ },
+ "workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
+  "checked": "2026-12-05T16:21:04.066259+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended",
+  "tenant": "salesforce"
+ },
+ "workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers": {
+  "checked": "2026-12-05T16:21:32.981889+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "sanofi"
+ },
+ "workday:https://shell.wd3.myworkdayjobs.com/ShellCareers": {
+  "checked": "2026-12-05T16:21:21.075737+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "shell"
+ },
+ "workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers": {
+  "checked": "2026-12-05T16:20:46.923625+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "spgi"
+ },
+ "workday:https://statestreet.wd1.myworkdayjobs.com/Global": {
+  "checked": "2026-12-05T16:20:42.011838+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "statestreet"
+ },
+ "workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers": {
+  "checked": "2026-12-05T16:21:24.650837+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "stryker"
+ },
+ "workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia": {
+  "checked": "2026-12-05T16:21:57.289424+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "svb"
+ },
+ "workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers": {
+  "checked": "2026-12-05T16:21:56.182810+00:00",
+  "how": "cities",
+  "ids": [
+   "8bc859bd8bb6106afb88eb9626f71d0f"
+  ],
+  "param": "locations",
+  "tenant": "synchronyfinancial"
+ },
+ "workday:https://target.wd5.myworkdayjobs.com/targetcareers": {
+  "checked": "2026-12-05T16:21:08.747362+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "target"
+ },
+ "workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
+  "checked": "2026-12-05T16:21:03.426248+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "thomsonreuters"
+ },
+ "workday:https://transunion.wd5.myworkdayjobs.com/TransUnion": {
+  "checked": "2026-12-05T16:20:53.429728+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "transunion"
+ },
+ "workday:https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals": {
+  "checked": "2026-12-05T16:21:29.842837+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "unilever"
+ },
+ "workday:https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers": {
+  "checked": "2026-12-05T16:20:40.894545+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "usbank"
+ },
+ "workday:https://viatris.wd5.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:22:05.385188+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "viatris"
+ },
+ "workday:https://visa.wd5.myworkdayjobs.com/Visa": {
+  "checked": "2026-12-05T16:20:39.660579+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "visa"
+ },
+ "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": {
+  "checked": "2026-12-05T16:21:11.664854+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "walmart"
+ },
+ "workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs": {
+  "checked": "2026-12-05T16:20:37.084936+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "wf"
+ },
+ "workday:https://wk.wd3.myworkdayjobs.com/External": {
+  "checked": "2026-12-05T16:21:01.281467+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "wk"
+ },
+ "zepto": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; zeptocareers[gh:404 lever:404/404 ashby:404 sr:200]; zeptojobs[gh:404 lever:ReadTimeout ashby:404 sr:200]"
+ },
+ "zeta": {
+  "ats": "lever",
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "slug": "zeta"
+ },
+ "zomato": {
+  "checked": "2026-12-05T16:20:35.261239+00:00",
+  "trace": "zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200]; zomatocareers[gh:404 lever:404/404 ashby:404 sr:200]; zomatojobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ }
+}
