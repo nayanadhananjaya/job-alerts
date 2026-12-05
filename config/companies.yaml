@@ -415,7 +415,7 @@ companies:
     successfactors: https://jobs.netapp.com
 
   # ---- Added 5 Dec for Nayana: more Bengaluru GCCs & product companies with QA teams ----
-  # (Workday sites; any that turn out wrong show as "error" in state/last_run.md and get removed)
+  # (all checked live on 5 Dec; companies whose careers site the bot cannot read were left out)
   - name: Workday
     workday: https://workday.wd5.myworkdayjobs.com/Workday
   - name: Nike (Global Technology Center)
@@ -426,22 +426,12 @@ companies:
     workday: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
   - name: Cadence
     workday: https://cadence.wd1.myworkdayjobs.com/External_Careers
-  - name: Lam Research
-    workday: https://lamresearch.wd1.myworkdayjobs.com/LAM
   - name: KLA
     workday: https://kla.wd1.myworkdayjobs.com/Search
-  - name: Kenvue
-    workday: https://kenvue.wd1.myworkdayjobs.com/KenvueCareers
-  - name: Swiss Re
-    workday: https://swissre.wd3.myworkdayjobs.com/SwissReExternalCareerSite
-  - name: Volvo Group
-    workday: https://volvogroup.wd3.myworkdayjobs.com/volvogroup
   - name: Equinix
     workday: https://equinix.wd1.myworkdayjobs.com/External
   - name: Motorola Solutions
     workday: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
-  - name: Keysight
-    workday: https://keysight.wd5.myworkdayjobs.com/Keysight
   - name: Ciena
     workday: https://ciena.wd5.myworkdayjobs.com/Careers
   - name: Warner Bros. Discovery
@@ -452,26 +442,10 @@ companies:
     workday: https://baxter.wd1.myworkdayjobs.com/baxter
   - name: Zoetis
     workday: https://zoetis.wd5.myworkdayjobs.com/zoetis
-  - name: Ericsson
-    workday: https://ericsson.wd3.myworkdayjobs.com/Ericsson
   - name: athenahealth
     workday: https://athenahealth.wd1.myworkdayjobs.com/External
-  - name: Synopsys
-    workday: https://synopsys.wd1.myworkdayjobs.com/Careers
-  - name: Zebra Technologies
-    workday: https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
-  - name: Bread Financial
-    workday: https://breadfinancial.wd5.myworkdayjobs.com/BreadFinancial
-  - name: Lululemon
-    workday: https://lululemon.wd3.myworkdayjobs.com/lululemon
   - name: Sony India Software Centre
     workday: https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers
-  - name: Ford (Global Technology & Business Center)
-    workday: https://ford.wd1.myworkdayjobs.com/External
-  - name: Societe Generale GSC
-    workday: https://socgen.wd3.myworkdayjobs.com/SGCareers
-  - name: Standard Chartered
-    workday: https://scb.wd3.myworkdayjobs.com/Careers
   # (auto-detected: Greenhouse / Lever / Ashby / SmartRecruiters)
   - name: Okta
   - name: Rubrik
@@ -482,33 +456,12 @@ companies:
   - name: Samsara
   - name: Toast
   - name: Fivetran
-  - name: Harness
   - name: Druva
   - name: Tekion
   - name: Whatfix
-  - name: Innovaccer
   - name: Mindtickle
-  - name: Uniphore
-  - name: Hasura
   - name: Atlan
-  - name: LeadSquared
-  - name: Darwinbox
-  - name: Amagi
-  - name: Acko
-  - name: Games24x7
   - name: Pine Labs
-  - name: Licious
-  - name: Practo
-  - name: Ather Energy
-  - name: Udaan
   - name: Slice
-  - name: Jupiter Money
-  - name: Khatabook
   - name: Unacademy
-  - name: upGrad
-  - name: Mobile Premier League
-  - name: Gojek
-  - name: Intuit
-  - name: Nutanix
-  - name: Zendesk
   - name: DoorDash
