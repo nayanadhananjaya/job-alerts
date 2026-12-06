@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-06 15:01 IST (55s)
-- Companies: 236 · jobs on boards: 14081 · new since last run: 1
+- Time: 2026-12-06 15:18 IST (47s)
+- Companies: 236 · jobs on boards: 14081 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -180,7 +180,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 27 | 1 |  |
 | Paytm | ok | lever:paytm | 184 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 2 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 175 | 7 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 175 | 6 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 206 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
