@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-06 08:18 IST (51s)
-- Companies: 236 · jobs on boards: 14213 · new since last run: 1
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-06 09:18 IST (49s)
+- Companies: 236 · jobs on boards: 14213 · new since last run: 5
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -85,13 +85,13 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 15 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 86 | 0 |  |
-| Elastic | ok | greenhouse:elastic | 364 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 365 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 27 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 23 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 23 | 3 |  |
 | Ethos | ok | greenhouse:ethoslife | 70 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 394 | 17 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 393 | 17 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 46 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 12 |  |
@@ -126,7 +126,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | INDmoney | not found | - | 0 | 0 | tried indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 s |
 | ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 162 | 0 |  |
 | InMobi | ok | greenhouse:inmobi | 64 | 0 |  |
-| Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 8 |  |
+| Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 9 |  |
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 40 | 0 |  |
 | IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 40 | 3 |  |
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 0 |  |
