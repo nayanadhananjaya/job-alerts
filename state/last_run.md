@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-06 07:18 IST (59s)
-- Companies: 236 · jobs on boards: 14215 · new since last run: 19
+- Time: 2026-12-06 08:18 IST (51s)
+- Companies: 236 · jobs on boards: 14213 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -12,7 +12,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 |---|---|---|---|---|---|
 | 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
 | AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 20 | 0 |  |
-| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 39 | 1 |  |
+| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 40 | 1 |  |
 | AbbVie | ok | smartrecruiters:AbbVie | 43 | 0 |  |
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 40 | 0 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 0 |  |
@@ -72,7 +72,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | CRED | ok | lever:cred | 11 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 32 | 3 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 5 |  |
-| Databricks | ok | greenhouse:databricks | 847 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 846 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashb |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 5 |  |
@@ -91,7 +91,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 23 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 23 | 3 |  |
 | Ethos | ok | greenhouse:ethoslife | 70 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 395 | 17 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 394 | 17 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 46 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 12 |  |
@@ -174,7 +174,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | NVIDIA | ok | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | 40 | 5 |  |
 | NXP | error | workday:https://nxp.wd3.myworkdayjobs.com/careers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
-| Okta | ok | greenhouse:okta | 360 | 1 |  |
+| Okta | ok | greenhouse:okta | 359 | 1 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 75 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 52 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 27 | 2 |  |
