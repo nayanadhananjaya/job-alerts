@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-06 09:18 IST (49s)
-- Companies: 236 · jobs on boards: 14213 · new since last run: 5
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-06 10:18 IST (46s)
+- Companies: 236 · jobs on boards: 14215 · new since last run: 4
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -44,7 +44,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 12 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 4 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 695 | 6 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 695 | 5 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 60 | 18 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 33 | 0 |  |
@@ -85,12 +85,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 15 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 86 | 0 |  |
-| Elastic | ok | greenhouse:elastic | 365 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 366 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 27 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 23 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 23 | 3 |  |
-| Ethos | ok | greenhouse:ethoslife | 70 | 0 |  |
+| Ethos | ok | greenhouse:ethoslife | 71 | 0 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 393 | 17 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 46 | 0 |  |
