@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-06 11:18 IST (51s)
-- Companies: 236 · jobs on boards: 14239 · new since last run: 18
+- Time: 2026-12-06 12:18 IST (50s)
+- Companies: 236 · jobs on boards: 14239 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -91,7 +91,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 23 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 23 | 3 |  |
 | Ethos | ok | greenhouse:ethoslife | 71 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 393 | 17 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 393 | 14 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 46 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 12 |  |
