@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-06 10:18 IST (46s)
-- Companies: 236 · jobs on boards: 14215 · new since last run: 4
+- Time: 2026-12-06 11:18 IST (51s)
+- Companies: 236 · jobs on boards: 14239 · new since last run: 18
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -174,8 +174,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | NVIDIA | ok | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | 40 | 5 |  |
 | NXP | error | workday:https://nxp.wd3.myworkdayjobs.com/careers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
-| Okta | ok | greenhouse:okta | 359 | 1 |  |
-| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 75 | 0 |  |
+| Okta | ok | greenhouse:okta | 358 | 1 |  |
+| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 100 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 52 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 27 | 2 |  |
 | Paytm | ok | lever:paytm | 184 | 0 |  |
