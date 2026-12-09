@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-09 22:18 IST (55s)
-- Companies: 236 · jobs on boards: 14007 · new since last run: 36
-- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-09 23:18 IST (56s)
+- Companies: 236 · jobs on boards: 14010 · new since last run: 34
+- Passed keyword+location filter: 6 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -17,7 +17,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 40 | 1 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 0 |  |
 | AIG | ok | workday:https://aig.wd1.myworkdayjobs.com/aig | 4 | 0 |  |
-| Airbnb | ok | greenhouse:airbnb | 187 | 0 |  |
+| Airbnb | ok | greenhouse:airbnb | 185 | 0 |  |
 | Airbus | ok | workday:https://ag.wd3.myworkdayjobs.com/Airbus | 40 | 7 |  |
 | AlphaGrep | not found | - | 0 | 0 | tried alphagrep[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; alphagrep-india[gh:404 lever:404/404 ashb |
 | Altera | ok | workday:https://altera.wd1.myworkdayjobs.com/Altera | 36 | 0 |  |
@@ -59,11 +59,11 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 36 | 7 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 12 | 2 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 5 |  |
-| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 30 |  |
+| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 31 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 4 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 543 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 542 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 17 | 0 |  |
-| Coinbase | ok | greenhouse:coinbase | 255 | 0 |  |
+| Coinbase | ok | greenhouse:coinbase | 252 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 16 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 15 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
@@ -85,7 +85,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 15 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 80 | 0 |  |
-| Elastic | ok | greenhouse:elastic | 353 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 354 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 25 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 40 | 14 |  |
@@ -174,10 +174,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | NVIDIA | ok | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | 40 | 3 |  |
 | NXP | error | workday:https://nxp.wd3.myworkdayjobs.com/careers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
-| Okta | ok | greenhouse:okta | 346 | 0 |  |
+| Okta | ok | greenhouse:okta | 347 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 100 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 52 | 0 |  |
-| PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 27 | 5 |  |
+| PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 28 | 6 |  |
 | Paytm | ok | lever:paytm | 189 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 2 |  |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 181 | 9 |  |
@@ -185,7 +185,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Point72 | ok | greenhouse:point72 | 200 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Prodigal | ok | greenhouse:prodigal | 10 | 0 |  |
-| Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 64 | 0 |  |
+| Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 65 | 0 |  |
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:ReadTimeout ashby:404  |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr: |
@@ -195,7 +195,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
 | Roche | ok | workday:https://roche.wd3.myworkdayjobs.com/roche-ext | 5 | 0 |  |
 | Rolls-Royce | ok | workday:https://rollsroyce.wd3.myworkdayjobs.com/professional | 40 | 2 |  |
-| RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 60 | 4 |  |
+| RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 60 | 7 |  |
 | Rubrik | ok | greenhouse:rubrik | 235 | 0 |  |
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 4 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 15 | 1 |  |
@@ -212,21 +212,21 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 6 |  |
-| Stripe | ok | greenhouse:stripe | 738 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 736 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 1 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 134 | 0 |  |
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 12 | 1 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 39 | 4 |  |
+| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 4 |  |
 | Tekion | ok | ashby:tekion | 81 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 5 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 60 | 8 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 40 | 0 |  |
-| Tide | ok | greenhouse:tide | 86 | 0 |  |
-| Toast | ok | greenhouse:toast | 274 | 0 |  |
+| Tide | ok | greenhouse:tide | 87 | 0 |  |
+| Toast | ok | greenhouse:toast | 276 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 91 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 19 | 0 |  |
-| Twilio | ok | greenhouse:twilio | 103 | 0 |  |
+| Twilio | ok | greenhouse:twilio | 105 | 0 |  |
 | U.S. Bank | ok | workday:https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers | 40 | 0 |  |
 | Unacademy | ok | smartrecruiters:unacademy | 3 | 0 |  |
 | Unilever | ok | workday:https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Pr | 13 | 0 |  |
@@ -236,7 +236,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 13 |  |
 | Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 3 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 6 | 0 |  |
-| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 19 |  |
+| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 16 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
@@ -245,7 +245,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 38 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 109 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 360 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 361 | 0 |  |
 
 ## Sample of open jobs that match your filters
 
