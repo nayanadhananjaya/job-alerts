@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-09 07:19 IST (117s)
-- Companies: 236 · jobs on boards: 13863 · new since last run: 54
-- Passed keyword+location filter: 4 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-09 08:17 IST (45s)
+- Companies: 236 · jobs on boards: 13944 · new since last run: 9
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -38,7 +38,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Baker Hughes | ok | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 40 | 8 |  |
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 60 | 3 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 100 | 4 |  |
-| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 25 | 4 |  |
+| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 23 | 3 |  |
 | BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 40 | 0 |  |
 | BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 40 | 2 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 18 | 0 |  |
@@ -72,7 +72,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | CRED | ok | lever:cred | 10 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 33 | 1 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 6 |  |
-| Databricks | ok | greenhouse:databricks | 817 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 819 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashb |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 6 |  |
@@ -162,16 +162,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 20 | 0 |  |
 | Motorola Solutions | ok | workday:https://motorolasolutions.wd5.myworkdayjobs.com/Careers | 40 | 3 |  |
 | MSD (Merck & Co.) | ok | workday:https://msd.wd5.myworkdayjobs.com/SearchJobs | 60 | 1 |  |
-| MUFG | error | workday:https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers | 0 | 0 | RuntimeError: Workday 429: <!DOCTYPE html>
-<html>
-
-<head>
-    <style>
-        body {
-            text-align: center;
-            margin: 0;
-            height: 100%;
-         |
+| MUFG | ok | workday:https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers | 40 | 2 |  |
 | Myntra | not found | - | 0 | 0 | tried myntra[gh:404 lever:404/404 ashby:404 sr:200]; myntraindia[gh:404 lever:404/404 ashby:404 sr:200]; myntra-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Nasdaq | ok | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 0 | 0 |  |
 | Navi Technologies | ok | ashby:navi | 4 | 0 |  |
@@ -211,16 +202,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 27 | 2 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 2 |  |
 | Samsara | ok | greenhouse:samsara | 307 | 0 |  |
-| Sanofi | error | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 0 | 0 | RuntimeError: Workday 429: <!DOCTYPE html>
-<html>
-
-<head>
-    <style>
-        body {
-            text-align: center;
-            margin: 0;
-            height: 100%;
-         |
+| Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 0 | 0 |  |
 | ShareChat | not found | - | 0 | 0 | tried sharechat[gh:404 lever:404/404 ashby:404 sr:200]; sharechatindia[gh:404 lever:404/404 ashby:404 sr:200]; sharechat-india[gh:404 lever:ReadTimeout ashb |
 | Shell | ok | workday:https://shell.wd3.myworkdayjobs.com/ShellCareers | 12 | 1 |  |
@@ -263,7 +245,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 37 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 110 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 359 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 360 | 0 |  |
 
 ## Sample of open jobs that match your filters
 
@@ -289,9 +271,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Analyst (2 Locations | India)
 - Barclays: Engineer - AI Platform (Bengaluru, Maruthi Onyx - TESCO TSA | India)
 - Barclays: Analyst Macro Product control (2 Locations | India)
-- Baxter: Senior Engineer, Software (Bangalore, Karnataka | India)
 - Baxter: Senior Engineer, Systems C&S (Bangalore, Karnataka | India)
 - Baxter: Senior Engineer, Test- Automation- API Testing (Bangalore, Karnataka | India)
+- Baxter: Senior Engineer, Test- Automation- Communication Protocol (Bangalore, Karnataka | India)
 - BlackRock: Associate - Fund Accounting (Bengaluru, India | India)
 - BlackRock: Analyst, Data Management (Bengaluru, India | India)
 - Bosch (BGSW & Bosch India): IN_RBIN_2WP_Senior System Engineer - Cross domain and Innovation (Bengaluru, India)
