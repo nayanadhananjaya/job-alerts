@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-11 07:18 IST (49s)
-- Companies: 236 · jobs on boards: 13892 · new since last run: 61
-- Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-11 08:18 IST (50s)
+- Companies: 236 · jobs on boards: 13893 · new since last run: 5
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -245,7 +245,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 37 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 115 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 353 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 354 | 0 |  |
 
 ## Sample of open jobs that match your filters
 
