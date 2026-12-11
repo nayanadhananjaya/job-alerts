@@ -33,6 +33,10 @@
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:404 sr:200]; atlassiancareers[gh:404 lever:404/404 ashby:404 sr:200]; atlassianjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
+ "blackbuck": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "blackbuck[gh:404 lever:404/404 ashby:404 sr:200]; blackbuckindia[gh:404 lever:404/404 ashby:404 sr:200]; blackbuck-india[gh:404 lever:404/404 ashby:404 sr:200]; blackbuckcareers[gh:404 lever:404/404 ashby:404 sr:200]; blackbuckjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "browserstack": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 ashby:404 sr:200]; browserstackcareers[gh:404 lever:404/404 ashby:404 sr:200]; browserstackjobs[gh:404 lever:404/404 ashby:404 sr:200]"
@@ -41,6 +45,10 @@
   "ats": "smartrecruiters",
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "cars24"
+ },
+ "cashfreepayments": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "cashfreepayments[gh:404 lever:404/404 ashby:404 sr:200]; cashfree-payments[gh:404 lever:404/404 ashby:404 sr:200]; cashfree[gh:404 lever:404/404 ashby:404 sr:200]; cashfreepaymentsindia[gh:404 lever:404/404 ashby:404 sr:200]; cashfreepayments-india[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "chargebee": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -51,10 +59,32 @@
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "cloudflare"
  },
+ "cloudsek": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "cloudsek"
+ },
+ "cohesity": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "cohesity[gh:404 lever:404/404 ashby:404 sr:200]; cohesityindia[gh:404 lever:404/404 ashby:404 sr:200]; cohesity-india[gh:404 lever:404/404 ashby:404 sr:200]; cohesitycareers[gh:404 lever:404/404 ashby:404 sr:200]; cohesityjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "coinbase": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "coinbase"
+ },
+ "coindcx": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "coindcx[gh:404 lever:404/404 ashby:404 sr:200]; coindcxindia[gh:404 lever:404/404 ashby:404 sr:200]; coindcx-india[gh:404 lever:404/404 ashby:404 sr:200]; coindcxcareers[gh:404 lever:404/404 ashby:404 sr:200]; coindcxjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "coinswitch": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "coinswitch[gh:404 lever:404/404 ashby:404 sr:200]; coinswitchindia[gh:404 lever:404/404 ashby:404 sr:200]; coinswitch-india[gh:404 lever:404/404 ashby:404 sr:200]; coinswitchcareers[gh:404 lever:404/404 ashby:404 sr:200]; coinswitchjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "commvault": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "commvault"
  },
  "confluent": {
   "ats": "ashby",
@@ -65,6 +95,10 @@
   "ats": "lever",
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "cred"
+ },
+ "cultfit": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "cultfit[gh:404 lever:404/404 ashby:404 sr:200]; cult-fit[gh:404 lever:404/404 ashby:404 sr:200]; cult[gh:404 lever:404/404 ashby:404 sr:200]; cultfitindia[gh:404 lever:404/404 ashby:404 sr:200]; cultfit-india[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "darwinbox": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
@@ -120,6 +154,11 @@
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "gojek[gh:404 lever:404/404 ashby:404 sr:200]; gojekindia[gh:404 lever:404/404 ashby:404 sr:200]; gojek-india[gh:404 lever:404/404 ashby:404 sr:200]; gojekcareers[gh:404 lever:404/404 ashby:404 sr:200]; gojekjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
+ "grab": {
+  "ats": "smartrecruiters",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "grab"
+ },
  "gravitonresearchcapital": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -130,6 +169,10 @@
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "groww"
  },
+ "gupshup": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "gupshup[gh:404 lever:404/404 ashby:404 sr:200]; gupshupindia[gh:404 lever:404/404 ashby:404 sr:200]; gupshup-india[gh:404 lever:404/404 ashby:404 sr:200]; gupshupcareers[gh:404 lever:404/404 ashby:404 sr:200]; gupshupjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "harness": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "harness[gh:404 lever:404/404 ashby:404 sr:200]; harnessindia[gh:404 lever:404/404 ashby:404 sr:200]; harness-india[gh:404 lever:404/404 ashby:404 sr:200]; harnesscareers[gh:404 lever:404/404 ashby:404 sr:200]; harnessjobs[gh:404 lever:404/404 ashby:404 sr:200]"
@@ -137,6 +180,10 @@
  "hasura": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "hasura[gh:404 lever:404/404 ashby:404 sr:200]; hasuraindia[gh:404 lever:404/404 ashby:404 sr:200]; hasura-india[gh:404 lever:404/404 ashby:404 sr:200]; hasuracareers[gh:404 lever:404/404 ashby:404 sr:200]; hasurajobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "hiver": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "hiver[gh:404 lever:404/404 ashby:404 sr:200]; hiverindia[gh:404 lever:404/404 ashby:404 sr:200]; hiver-india[gh:404 lever:404/404 ashby:404 sr:200]; hivercareers[gh:404 lever:404/404 ashby:404 sr:200]; hiverjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "indmoney": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -198,10 +245,18 @@
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "mobilepremierleague[gh:404 lever:404/404 ashby:404 sr:200]; mobile-premier-league[gh:404 lever:404/404 ashby:404 sr:200]; mobile[gh:404 lever:404/404 ashby:404 sr:200]; mobilepremierleagueindia[gh:404 lever:404/404 ashby:404 sr:200]; mobilepremierleague-india[gh:404 lever:404/404 ashby:404 sr:200]"
  },
+ "moengage": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "moengage[gh:404 lever:404/404 ashby:404 sr:200]; moengageindia[gh:404 lever:404/404 ashby:404 sr:200]; moengage-india[gh:404 lever:404/404 ashby:404 sr:200]; moengagecareers[gh:404 lever:404/404 ashby:404 sr:200]; moengagejobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "mongodb": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "mongodb"
+ },
+ "moveworks": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "moveworks[gh:404 lever:404/404 ashby:404 sr:200]; moveworksindia[gh:404 lever:404/404 ashby:404 sr:200]; moveworks-india[gh:404 lever:404/404 ashby:404 sr:200]; moveworkscareers[gh:404 lever:404/404 ashby:404 sr:200]; moveworksjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "myntra": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -212,6 +267,16 @@
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "navi"
  },
+ "netskope": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "netskope"
+ },
+ "nium": {
+  "ats": "lever",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "nium"
+ },
  "nutanix": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "nutanix[gh:404 lever:404/404 ashby:404 sr:200]; nutanixindia[gh:404 lever:404/404 ashby:404 sr:200]; nutanix-india[gh:404 lever:404/404 ashby:404 sr:200]; nutanixcareers[gh:404 lever:404/404 ashby:404 sr:200]; nutanixjobs[gh:404 lever:404/404 ashby:404 sr:200]"
@@ -220,20 +285,37 @@
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; nykaacareers[gh:404 lever:404/404 ashby:404 sr:200]; nykaajobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
+ "observeai": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "observeai"
+ },
  "okta": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "okta"
+ },
+ "openfinancialtechnologies": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "openfinancialtechnologies[gh:404 lever:404/404 ashby:404 sr:200]; open-financial-technologies[gh:404 lever:404/404 ashby:404 sr:200]; openfinancial[gh:404 lever:404/404 ashby:404 sr:200]; open-financial[gh:404 lever:404/404 ashby:404 sr:200]; open[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "paytm": {
   "ats": "lever",
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "paytm"
  },
+ "perfios": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "perfios[gh:404 lever:404/404 ashby:404 sr:200]; perfiosindia[gh:404 lever:404/404 ashby:404 sr:200]; perfios-india[gh:404 lever:404/404 ashby:404 sr:200]; perfioscareers[gh:404 lever:404/404 ashby:404 sr:200]; perfiosjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "pinelabs": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "pine"
+ },
+ "plivo": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "plivo[gh:404 lever:404/404 ashby:404 sr:200]; plivoindia[gh:404 lever:404/404 ashby:404 sr:200]; plivo-india[gh:404 lever:404/404 ashby:404 sr:200]; plivocareers[gh:404 lever:404/404 ashby:404 sr:200]; plivojobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "postman": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -242,6 +324,11 @@
  "practo": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "practo[gh:404 lever:404/404 ashby:404 sr:200]; practoindia[gh:404 lever:404/404 ashby:404 sr:200]; practo-india[gh:404 lever:404/404 ashby:404 sr:200]; practocareers[gh:404 lever:404/404 ashby:404 sr:200]; practojobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "purestorage": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "purestorage"
  },
  "quadeye": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
@@ -265,9 +352,22 @@
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "samsara"
  },
+ "sarvamai": {
+  "ats": "ashby",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "sarvam"
+ },
+ "setu": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "setu[gh:404 lever:404/404 ashby:404 sr:200]; setuindia[gh:404 lever:404/404 ashby:404 sr:200]; setu-india[gh:404 lever:404/404 ashby:404 sr:200]; setucareers[gh:404 lever:404/404 ashby:404 sr:200]; setujobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "sharechat": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "sharechat[gh:404 lever:404/404 ashby:404 sr:200]; sharechatindia[gh:404 lever:404/404 ashby:404 sr:200]; sharechat-india[gh:404 lever:ReadTimeout ashby:404 sr:200]; sharechatcareers[gh:404 lever:404/404 ashby:404 sr:200]; sharechatjobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "simpl": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "simpl[gh:404 lever:404/404 ashby:404 sr:200]; simplindia[gh:404 lever:404/404 ashby:404 sr:200]; simpl-india[gh:404 lever:404/404 ashby:404 sr:200]; simplcareers[gh:404 lever:404/404 ashby:404 sr:200]; simpljobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "slice": {
   "ats": "greenhouse",
@@ -286,10 +386,19 @@
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrcareers[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
+ "sprinto": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "sprinto[gh:404 lever:404/404 ashby:404 sr:200]; sprintoindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinto-india[gh:404 lever:404/404 ashby:404 sr:200]; sprintocareers[gh:404 lever:404/404 ashby:404 sr:200]; sprintojobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "stripe": {
   "ats": "greenhouse",
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "slug": "stripe"
+ },
+ "sumologic": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "sumologic"
  },
  "swiggy": {
   "ats": "smartrecruiters",
@@ -300,6 +409,10 @@
   "ats": "ashby",
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "slug": "tekion"
+ },
+ "thoughtspot": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "thoughtspot[gh:404 lever:404/404 ashby:404 sr:200]; thoughtspotindia[gh:404 lever:404/404 ashby:404 sr:200]; thoughtspot-india[gh:404 lever:404/404 ashby:404 sr:200]; thoughtspotcareers[gh:404 lever:404/404 ashby:404 sr:200]; thoughtspotjobs[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "toast": {
   "ats": "greenhouse",
@@ -323,6 +436,10 @@
  "uniphore": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "uniphore[gh:404 lever:404/404 ashby:404 sr:200]; uniphoreindia[gh:404 lever:404/404 ashby:404 sr:200]; uniphore-india[gh:404 lever:404/404 ashby:404 sr:200]; uniphorecareers[gh:404 lever:404/404 ashby:404 sr:200]; uniphorejobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "unitytechnologies": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "unitytechnologies[gh:404 lever:404/404 ashby:404 sr:200]; unity-technologies[gh:404 lever:404/404 ashby:404 sr:200]; unity[gh:404 lever:404/404 ashby:404 sr:200]; unityindia[gh:404 lever:404/404 ashby:404 sr:200]; unity-india[gh:404 lever:404/404 ashby:404 sr:200]"
  },
  "upgrad": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
@@ -404,6 +521,15 @@
   ],
   "param": "locations",
   "tenant": "aig"
+ },
+ "workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers": {
+  "checked": "2026-12-11T15:54:55.954386+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Country",
+  "tenant": "allstate"
  },
  "workday:https://altera.wd1.myworkdayjobs.com/Altera": {
   "checked": "2026-12-05T16:21:14.775652+00:00",
@@ -661,6 +787,15 @@
   "param": "locations",
   "tenant": "capitalone"
  },
+ "workday:https://carrier.wd5.myworkdayjobs.com/jobs": {
+  "checked": "2026-12-11T15:54:57.631420+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "location_Country",
+  "tenant": "carrier"
+ },
  "workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
   "checked": "2026-12-05T16:52:43.030063+00:00",
   "how": "country",
@@ -796,6 +931,15 @@
   ],
   "param": "locations",
   "tenant": "dowjones"
+ },
+ "workday:https://ebay.wd5.myworkdayjobs.com/apply": {
+  "checked": "2026-12-11T15:54:52.097081+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "Location_Country",
+  "tenant": "ebay"
  },
  "workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in": {
   "checked": "2026-12-05T16:22:02.889387+00:00",
@@ -936,6 +1080,32 @@
   "param": "Location_Country",
   "tenant": "generalmotors"
  },
+ "workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite": {
+  "checked": "2026-12-11T15:54:54.949080+00:00",
+  "how": "cities",
+  "ids": [
+   "864337d87169100160da8fd1c8d50000",
+   "864337d87169100160cd537047ea0000",
+   "4bbb63dfb11f10016153612c2ede0000",
+   "4bbb63dfb11f1001617002f4eab10000",
+   "4bbb63dfb11f10016163533952a90000",
+   "4bbb63dfb11f10016167730b1df00000",
+   "4bbb63dfb11f10016152765fd1960000",
+   "4bbb63dfb11f1001616b542440cc0000",
+   "4bbb63dfb11f100161687df865180000",
+   "864337d87169100160e24c3ebcc30000",
+   "864337d87169100160dadf1cc2120000",
+   "e22d931a9cea10010899f780cf980000",
+   "864337d87169100160d3d3000cda0000",
+   "4bbb63dfb11f1001615f3bbb5b420000",
+   "4bbb63dfb11f10016169ecabe6350000",
+   "4bbb63dfb11f100161668b0884700000",
+   "4bbb63dfb11f10016161ed48ee6c0000",
+   "864337d87169100160de166a48f70000"
+  ],
+  "param": "locations",
+  "tenant": "gevernova"
+ },
  "workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum": {
   "checked": "2026-12-05T16:20:35.762005+00:00",
   "how": "cities",
@@ -998,6 +1168,13 @@
   ],
   "param": "locationCountry",
   "tenant": "gsknch"
+ },
+ "workday:https://harman.wd3.myworkdayjobs.com/HARMAN": {
+  "checked": "2026-12-11T15:54:51.955569+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "harman"
  },
  "workday:https://hitachi.wd1.myworkdayjobs.com/hitachi": {
   "checked": "2026-12-05T16:21:17.396782+00:00",
@@ -1256,6 +1433,13 @@
   "param": "locations",
   "tenant": "mastercard"
  },
+ "workday:https://mcafee.wd1.myworkdayjobs.com/External": {
+  "checked": "2026-12-11T15:54:55.131669+00:00",
+  "how": "none",
+  "ids": [],
+  "param": "",
+  "tenant": "mcafee"
+ },
  "workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers": {
   "checked": "2026-12-05T16:22:03.563267+00:00",
   "how": "country",
@@ -1300,6 +1484,15 @@
   ],
   "param": "locations",
   "tenant": "meredith"
+ },
+ "workday:https://microchiphr.wd5.myworkdayjobs.com/External": {
+  "checked": "2026-12-11T15:54:59.600924+00:00",
+  "how": "country",
+  "ids": [
+   "c4f78be1a8f14da0ab49ce1162348a5e"
+  ],
+  "param": "locationCountry",
+  "tenant": "microchiphr"
  },
  "workday:https://micron.wd1.myworkdayjobs.com/External": {
   "checked": "2026-12-05T16:21:22.881895+00:00",
@@ -1749,6 +1942,10 @@
   "param": "",
   "tenant": "zoetis"
  },
+ "yellowai": {
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "trace": "yellowai[gh:404 lever:404/404 ashby:404 sr:200]; yellow-ai[gh:404 lever:404/404 ashby:404 sr:200]; yellow[gh:404 lever:404/404 ashby:404 sr:200]; yellowaiindia[gh:404 lever:404/404 ashby:404 sr:200]; yellowai-india[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
  "zendesk": {
   "checked": "2026-12-05T16:51:57.869133+00:00",
   "trace": "zendesk[gh:404 lever:404/404 ashby:404 sr:200]; zendeskindia[gh:404 lever:404/404 ashby:404 sr:200]; zendesk-india[gh:404 lever:404/404 ashby:404 sr:200]; zendeskcareers[gh:404 lever:404/404 ashby:404 sr:200]; zendeskjobs[gh:404 lever:404/404 ashby:404 sr:200]"
@@ -1765,5 +1962,10 @@
  "zomato": {
   "checked": "2026-12-05T16:20:35.261239+00:00",
   "trace": "zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200]; zomatocareers[gh:404 lever:404/404 ashby:404 sr:200]; zomatojobs[gh:404 lever:404/404 ashby:404 sr:200]"
+ },
+ "zynga": {
+  "ats": "greenhouse",
+  "checked": "2026-12-11T15:54:05.987701+00:00",
+  "slug": "zyngacareers"
  }
 }
