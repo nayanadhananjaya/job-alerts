@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-11 09:18 IST (51s)
-- Companies: 236 · jobs on boards: 13891 · new since last run: 13
+- Time: 2026-12-11 10:18 IST (51s)
+- Companies: 236 · jobs on boards: 13900 · new since last run: 32
 - Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -30,7 +30,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 40 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 9 | 1 |  |
-| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 18 | 1 |  |
+| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 19 | 1 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 20 | 1 |  |
 | Atlan | ok | ashby:atlan | 9 | 0 |  |
 | Atlassian | not found | - | 0 | 0 | tried atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:40 |
@@ -38,13 +38,13 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Baker Hughes | ok | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 40 | 8 |  |
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 60 | 3 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 100 | 7 |  |
-| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 19 | 2 |  |
+| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 20 | 2 |  |
 | BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 36 | 0 |  |
-| BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 40 | 3 |  |
+| BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 47 | 3 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 11 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 2 | 1 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 660 | 5 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 658 | 4 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 8 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 32 | 0 |  |
@@ -56,19 +56,19 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 13 |  |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
-| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 29 | 7 |  |
+| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 30 | 8 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 12 | 2 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 6 |  |
-| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 30 |  |
+| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 31 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 5 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 545 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 546 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 16 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 251 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 16 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 15 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 17 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 670 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 671 | 0 |  |
 | CRED | ok | lever:cred | 7 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 32 | 1 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 7 |  |
@@ -122,7 +122,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 40 | 22 |  |
 | HPE | ok | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 40 | 17 |  |
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 29 | 3 |  |
+| Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 28 | 3 |  |
 | INDmoney | not found | - | 0 | 0 | tried indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 s |
 | ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 168 | 0 |  |
 | InMobi | ok | greenhouse:inmobi | 68 | 0 |  |
@@ -189,7 +189,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:ReadTimeout ashby:404  |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:ReadTimeout ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr: |
-| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 23 | 0 |  |
+| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 22 | 0 |  |
 | RELX (LexisNexis, Elsevier) | ok | workday:https://relx.wd3.myworkdayjobs.com/relx | 40 | 3 |  |
 | Revantage (Blackstone) | ok | workday:https://revantage.wd1.myworkdayjobs.com/Revantage | 40 | 9 |  |
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
@@ -234,9 +234,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Urban Company | not found | - | 0 | 0 | tried urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200 |
 | Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 92 | 0 |  |
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 9 |  |
-| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 8 |  |
+| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 9 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 8 | 0 |  |
-| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 39 | 12 |  |
+| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 11 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
