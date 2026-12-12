@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-12 11:18 IST (52s)
-- Companies: 251 · jobs on boards: 15090 · new since last run: 4
+- Time: 2026-12-12 12:18 IST (52s)
+- Companies: 251 · jobs on boards: 15072 · new since last run: 4
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -105,8 +105,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 5 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 4 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 32 | 6 |  |
-| FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 79 | 2 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 29 | 1 |  |
+| FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 60 | 2 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 30 | 1 |  |
 | Fivetran | ok | greenhouse:fivetran | 176 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:ReadTimeout ashby:4 |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
@@ -124,7 +124,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Groww | ok | greenhouse:groww | 11 | 0 |  |
 | GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 9 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 40 | 1 |  |
-| Hevo Data | ok | lever:hevodata | 40 | 0 |  |
+| Hevo Data | ok | lever:hevodata | 41 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 1 |  |
 | HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 40 | 22 |  |
 | HPE | ok | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 40 | 20 |  |
@@ -248,7 +248,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Urban Company | not found | - | 0 | 0 | tried urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200 |
 | Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 98 | 0 |  |
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 9 |  |
-| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 10 |  |
+| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 11 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 7 | 0 |  |
 | Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 10 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
@@ -257,7 +257,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 16 | 0 |  |
 | Zepto | not found | - | 0 | 0 | tried zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; z |
 | Zeta | ok | lever:zeta | 33 | 0 |  |
-| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 111 | 0 |  |
+| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 110 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Zscaler | ok | greenhouse:zscaler | 347 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 35 | 0 |  |
