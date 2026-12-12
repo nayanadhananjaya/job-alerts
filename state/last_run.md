@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-12 22:18 IST (95s)
-- Companies: 251 · jobs on boards: 14973 · new since last run: 15
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-12 23:18 IST (51s)
+- Companies: 251 · jobs on boards: 14993 · new since last run: 5
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -234,7 +234,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 6 |  |
 | Tekion | ok | ashby:tekion | 81 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 7 |  |
-| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 60 | 12 |  |
+| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 80 | 12 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 40 | 0 |  |
 | Tide | ok | greenhouse:tide | 88 | 0 |  |
 | Toast | ok | greenhouse:toast | 268 | 0 |  |

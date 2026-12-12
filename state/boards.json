@@ -616,7 +616,7 @@
   "tenant": "astrazeneca"
  },
  "workday:https://athenahealth.wd1.myworkdayjobs.com/External": {
-  "checked": "2026-12-05T16:52:48.804919+00:00",
+  "checked": "2026-12-12T17:47:57.629907+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -666,7 +666,7 @@
   "tenant": "barclays"
  },
  "workday:https://baxter.wd1.myworkdayjobs.com/baxter": {
-  "checked": "2026-12-05T16:52:48.962062+00:00",
+  "checked": "2026-12-12T17:47:59.329791+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -769,7 +769,7 @@
   "tenant": "broadridge"
  },
  "workday:https://cadence.wd1.myworkdayjobs.com/External_Careers": {
-  "checked": "2026-12-05T16:52:43.169904+00:00",
+  "checked": "2026-12-12T17:47:52.199428+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -796,7 +796,7 @@
   "tenant": "carrier"
  },
  "workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
-  "checked": "2026-12-05T16:52:43.030063+00:00",
+  "checked": "2026-12-12T17:47:52.548605+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -824,7 +824,7 @@
   "tenant": "chevron"
  },
  "workday:https://ciena.wd5.myworkdayjobs.com/Careers": {
-  "checked": "2026-12-05T16:52:51.430008+00:00",
+  "checked": "2026-12-12T17:47:55.176412+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -962,7 +962,7 @@
   "tenant": "empower"
  },
  "workday:https://equinix.wd1.myworkdayjobs.com/External": {
-  "checked": "2026-12-05T16:52:44.800034+00:00",
+  "checked": "2026-12-12T17:47:55.547268+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1071,7 +1071,7 @@
   "tenant": "gehc"
  },
  "workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": {
-  "checked": "2026-12-05T16:52:42.031485+00:00",
+  "checked": "2026-12-12T17:47:53.686523+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1325,7 +1325,7 @@
   "tenant": "jll"
  },
  "workday:https://kla.wd1.myworkdayjobs.com/Search": {
-  "checked": "2026-12-05T16:52:41.243105+00:00",
+  "checked": "2026-12-12T17:47:54.140986+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1556,7 +1556,7 @@
   "tenant": "morningstar"
  },
  "workday:https://motorolasolutions.wd5.myworkdayjobs.com/Careers": {
-  "checked": "2026-12-05T16:52:46.854748+00:00",
+  "checked": "2026-12-12T17:48:01.551012+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1607,12 +1607,13 @@
   "tenant": "nasdaq"
  },
  "workday:https://nike.wd1.myworkdayjobs.com/nke": {
-  "checked": "2026-12-05T16:52:39.435014+00:00",
+  "checked": "2026-12-12T17:47:51.039341+00:00",
   "how": "cities",
   "ids": [
    "ec53caae37231002006ace9684340000",
    "3e55928562b71001fe0328af1d0d0000",
    "1e911696551b10018cf35ef9cbd50000",
+   "c24ac376fdbe1000d1b6458275010000",
    "53aa8f3ea4191001f60e07d9bcdd0000",
    "4b2cdc0012d010010f02f3a98d450000"
   ],
@@ -1764,7 +1765,7 @@
   "tenant": "shell"
  },
  "workday:https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers": {
-  "checked": "2026-12-05T16:52:52.206500+00:00",
+  "checked": "2026-12-12T17:47:59.657111+00:00",
   "how": "none",
   "ids": [],
   "param": "",
@@ -1825,7 +1826,7 @@
   "tenant": "target"
  },
  "workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers": {
-  "checked": "2026-12-05T16:52:47.568734+00:00",
+  "checked": "2026-12-12T17:47:57.250396+00:00",
   "how": "cities",
   "ids": [
    "fc837035319310019d46f21f7b7d0000",
@@ -1834,8 +1835,10 @@
    "c63cac162b8d10019d535719e4750000",
    "ed4d76dbefe910019d4264f637340000",
    "c140a6578f1a10019d2979767ec30000",
+   "a6abbf7cd1c110019d44d2466f2e0000",
    "fc837035319310019d4233ea907f0000",
    "b2591be32ceb10019d422c5d3d5e0000",
+   "c140a6578f1a10019d22b4f570d50000",
    "a6abbf7cd1c110019d618341992a0000"
   ],
   "param": "locations",
@@ -1903,7 +1906,7 @@
   "tenant": "walmart"
  },
  "workday:https://warnerbros.wd5.myworkdayjobs.com/global": {
-  "checked": "2026-12-05T16:52:45.793577+00:00",
+  "checked": "2026-12-12T17:47:57.349842+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1930,7 +1933,7 @@
   "tenant": "wk"
  },
  "workday:https://workday.wd5.myworkdayjobs.com/Workday": {
-  "checked": "2026-12-05T16:52:43.516153+00:00",
+  "checked": "2026-12-12T17:47:54.289675+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1939,7 +1942,7 @@
   "tenant": "workday"
  },
  "workday:https://zoetis.wd5.myworkdayjobs.com/zoetis": {
-  "checked": "2026-12-05T16:52:45.939315+00:00",
+  "checked": "2026-12-12T17:47:56.826692+00:00",
   "how": "none",
   "ids": [],
   "param": "",
