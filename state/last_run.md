@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-12 13:17 IST (20s)
-- Companies: 251 · jobs on boards: 10205 · new since last run: 0
+- Time: 2026-12-12 14:17 IST (21s)
+- Companies: 251 · jobs on boards: 10204 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -93,7 +93,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Elastic | ok | greenhouse:elastic | 347 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 24 | 0 |  |
-| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 14 |  |
+| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 11 |  |
 | Equinix | error | workday:https://equinix.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Ethos | ok | greenhouse:ethoslife | 74 | 0 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 397 | 1 |  |
@@ -210,9 +210,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | RTX (Collins, Pratt & Whitney) | error | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Rubrik | ok | greenhouse:rubrik | 230 | 0 |  |
 | S&P Global | error | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 15 | 1 |  |
+| S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 15 | 0 |  |
 | Sabre | error | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
+| Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 39 | 1 |  |
 | Samsara | ok | greenhouse:samsara | 314 | 0 |  |
 | Sanofi | error | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Sarvam AI | ok | ashby:sarvam | 48 | 0 |  |
@@ -282,7 +282,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - NetApp: Senior Backend Engineer (Golang and Kubernetes) (Bangalore, Karnataka, IN | India)
 - Netskope: Staff  / Sr. Staff Software Developement Engineer in Test, Endpoint (Bengaluru, Karnataka, India | India)
 - PhonePe: Business Analyst (1 to 3 Years) - Merchant (Bengaluru, Karnataka, India)
-- S&P Global Mobility: Senior Network Engineer-AWS Cloud (2 Locations | India)
 - Salesforce: Senior Technical Consultant (Salesforce Core/Industry Clouds) (2 Locations | India)
 - Texas Instruments: Physical Design Engineer (Bengaluru, Karnataka, India | IN)
 - Texas Instruments: Senior Digital Design Engineer (Bengaluru, Karnataka, India | IN)
