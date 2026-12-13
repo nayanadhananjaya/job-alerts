@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-13 07:08 IST (112s)
-- Companies: 251 · jobs on boards: 14982 · new since last run: 8
-- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-13 07:18 IST (45s)
+- Companies: 251 · jobs on boards: 14961 · new since last run: 0
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -39,7 +39,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Baker Hughes | ok | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 40 | 6 |  |
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 40 | 2 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 100 | 5 |  |
-| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 21 | 1 |  |
+| Baxter | error | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 35 | 0 |  |
 | BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 40 | 1 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
@@ -292,7 +292,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Data Engineer - AWS Cloud Engineer (Bengaluru, Maruthi Onyx - TESCO TSA | India)
 - Barclays: Lead Engineer - AI Platform (2 Locations | India)
 - Barclays: Analyst - SP Product Control (2 Locations | India)
-- Baxter: Analyst, IT (Bangalore, Karnataka | India)
 - BlackRock: Associate, AI Data Scientist- Private Markets (Bengaluru, India | India)
 - Bosch (BGSW & Bosch India): Expert - Tech Lead  Circuit Design Engineer_VM (bangalore, India)
 - Bosch (BGSW & Bosch India): Product Data & Change Management specialist (Power tools) (Bangalore, India)
@@ -304,3 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Capital One: Lead Software Engineer (Bangalore, In | India)
 - Capital One: Senior Associate, Accounting (Bangalore, In | India)
 - Caterpillar: Senior Design Engineer (2 Locations | India)
+- Caterpillar: Design Engineer (Engine Rotating Components) (2 Locations | India)
