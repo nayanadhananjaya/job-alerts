@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-13 10:18 IST (48s)
-- Companies: 251 · jobs on boards: 14983 · new since last run: 0
+- Time: 2026-12-13 11:18 IST (47s)
+- Companies: 251 · jobs on boards: 14982 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -246,7 +246,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Unilever | ok | workday:https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Pr | 38 | 0 |  |
 | Upstox | ok | smartrecruiters:upstox | 1 | 0 |  |
 | Urban Company | not found | - | 0 | 0 | tried urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200 |
-| Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 98 | 0 |  |
+| Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 97 | 0 |  |
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 4 |  |
 | Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 11 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 7 | 0 |  |
