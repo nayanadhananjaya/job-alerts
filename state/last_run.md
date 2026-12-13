@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-13 21:18 IST (50s)
-- Companies: 251 · jobs on boards: 14805 · new since last run: 4
+- Time: 2026-12-13 22:18 IST (47s)
+- Companies: 251 · jobs on boards: 14806 · new since last run: 6
 - Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -96,7 +96,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 5 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 23 | 1 |  |
 | Ethos | ok | greenhouse:ethoslife | 74 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 397 | 1 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 397 | 2 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 44 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 6 |  |
@@ -189,7 +189,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 29 | 5 |  |
-| Paytm | ok | lever:paytm | 190 | 0 |  |
+| Paytm | ok | lever:paytm | 191 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 1 |  |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 180 | 0 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
@@ -197,7 +197,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Prodigal | ok | greenhouse:prodigal | 8 | 0 |  |
 | Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 65 | 0 |  |
-| Pure Storage | ok | greenhouse:purestorage | 454 | 0 |  |
+| Pure Storage | ok | greenhouse:purestorage | 455 | 0 |  |
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:404/404 ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200] |
@@ -208,7 +208,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Roche | ok | workday:https://roche.wd3.myworkdayjobs.com/roche-ext | 6 | 0 |  |
 | Rolls-Royce | ok | workday:https://rollsroyce.wd3.myworkdayjobs.com/professional | 40 | 0 |  |
 | RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 40 | 0 |  |
-| Rubrik | ok | greenhouse:rubrik | 230 | 0 |  |
+| Rubrik | ok | greenhouse:rubrik | 229 | 0 |  |
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 0 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 15 | 0 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 26 | 1 |  |
