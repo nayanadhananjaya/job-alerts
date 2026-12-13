@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-13 20:17 IST (46s)
-- Companies: 251 · jobs on boards: 14804 · new since last run: 3
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-13 21:18 IST (50s)
+- Companies: 251 · jobs on boards: 14805 · new since last run: 4
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 12 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 1 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 657 | 3 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 657 | 2 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 33 | 0 |  |
@@ -126,7 +126,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 40 | 1 |  |
 | Hevo Data | ok | lever:hevodata | 41 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 0 |  |
-| HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 40 | 20 |  |
+| HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 40 | 21 |  |
 | HPE | ok | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 40 | 13 |  |
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 27 | 1 |  |
@@ -148,10 +148,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 12 | 0 |  |
 | Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 40 | 2 |  |
-| LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 12 |  |
+| LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 13 |  |
 | Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 80 | 0 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 20 | 0 |  |
-| Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 39 | 0 |  |
+| Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
 | McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 1 | 0 |  |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
 | Medline | ok | workday:https://medline.wd5.myworkdayjobs.com/Medline | 40 | 0 |  |
@@ -291,7 +291,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - BlackRock: Associate, AI Data Scientist- Private Markets (Bengaluru, India | India)
 - Bosch (BGSW & Bosch India): Expert - Tech Lead  Circuit Design Engineer_VM (bangalore, India)
 - Bosch (BGSW & Bosch India): Product Data & Change Management specialist (Power tools) (Bangalore, India)
-- Bosch (BGSW & Bosch India): ITS_Associate_IT Support (bangalore, India)
 - Broadcom: Sr. Memory Layout Design Engineer (IND-Bangalore Electronic City - S1 | India)
 - Cadence: Sr Education Application Engineer (BANGALORE | India)
 - Capital One: Lead Software Engineer (Bangalore, In | India)
@@ -304,3 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Chevron: Senior Wells Engineer (Bengaluru, Karnataka, India | India)
 - Cigna: Legal Compliance Senior Analyst - Cigna Healthcare (Bengaluru, India | India)
 - Cigna: Fraud Senior Analyst –Payment Integrity Provider Investigation (IND Bengaluru | India)
+- Cisco: Cloud Engineer (Bangalore, India | India)
