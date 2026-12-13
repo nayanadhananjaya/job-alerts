@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-13 12:18 IST (63s)
-- Companies: 251 · jobs on boards: 14981 · new since last run: 1
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-13 13:18 IST (59s)
+- Companies: 251 · jobs on boards: 14982 · new since last run: 1
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -53,7 +53,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
 | Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 40 | 1 |  |
 | Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 18 | 2 |  |
-| Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 4 | 0 |  |
+| Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 5 | 1 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 29 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 15 |  |
@@ -303,4 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Cadence: Sr Education Application Engineer (BANGALORE | India)
 - Capital One: Lead Software Engineer (Bangalore, In | India)
 - Capital One: Senior Associate, Accounting (Bangalore, In | India)
-- Caterpillar: Senior Design Engineer (2 Locations | India)
+- Carelon Global Solutions (Elevance Health): Associate Software Engineer (2 Locations | India)
