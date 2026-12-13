@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-13 19:18 IST (46s)
-- Companies: 251 · jobs on boards: 14803 · new since last run: 11
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-13 20:17 IST (46s)
+- Companies: 251 · jobs on boards: 14804 · new since last run: 3
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 12 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 1 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 657 | 4 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 657 | 3 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 33 | 0 |  |
@@ -63,7 +63,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 2 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 22 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 3 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 552 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 553 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 16 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 16 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 245 | 0 |  |
@@ -79,7 +79,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Databricks | ok | greenhouse:databricks | 802 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 6 |  |
+| dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 5 |  |
 | Deutsche Bank | ok | workday:https://db.wd3.myworkdayjobs.com/DBWebsite | 40 | 2 |  |
 | Diageo | ok | workday:https://diageo.wd3.myworkdayjobs.com/Diageo_Careers | 40 | 3 |  |
 | DoorDash | ok | greenhouse:doordashindia | 13 | 0 |  |
