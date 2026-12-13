@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-13 17:18 IST (45s)
-- Companies: 251 · jobs on boards: 14814 · new since last run: 0
+- Time: 2026-12-13 18:18 IST (52s)
+- Companies: 251 · jobs on boards: 14789 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -122,7 +122,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 22 | 0 |  |
 | Greenlight | ok | lever:greenlight | 11 | 0 |  |
 | Groww | ok | greenhouse:groww | 11 | 0 |  |
-| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 2 |  |
+| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 3 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 40 | 1 |  |
 | Hevo Data | ok | lever:hevodata | 41 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 0 |  |
@@ -186,7 +186,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
 | Observe.AI | ok | greenhouse:observeai | 8 | 0 |  |
 | Okta | ok | greenhouse:okta | 342 | 0 |  |
-| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 75 | 0 |  |
+| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 29 | 5 |  |
 | Paytm | ok | lever:paytm | 190 | 0 |  |
