@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-13 18:18 IST (52s)
-- Companies: 251 · jobs on boards: 14789 · new since last run: 1
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-13 19:18 IST (46s)
+- Companies: 251 · jobs on boards: 14803 · new since last run: 11
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -63,7 +63,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 2 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 22 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 3 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 551 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 552 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 16 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 16 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 245 | 0 |  |
@@ -90,7 +90,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Druva | ok | greenhouse:druva | 18 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 78 | 0 |  |
 | eBay | ok | workday:https://ebay.wd5.myworkdayjobs.com/apply | 40 | 3 |  |
-| Elastic | ok | greenhouse:elastic | 347 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 341 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 24 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 5 |  |
@@ -118,7 +118,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Glean | ok | greenhouse:gleanwork | 108 | 0 |  |
 | GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 40 | 0 |  |
 | Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Grab | ok | smartrecruiters:grab | 11 | 0 |  |
+| Grab | ok | smartrecruiters:grab | 12 | 1 |  |
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 22 | 0 |  |
 | Greenlight | ok | lever:greenlight | 11 | 0 |  |
 | Groww | ok | greenhouse:groww | 11 | 0 |  |
@@ -149,9 +149,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 12 | 0 |  |
 | Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 40 | 2 |  |
 | LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 12 |  |
-| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 60 | 0 |  |
+| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 80 | 0 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 20 | 0 |  |
-| Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
+| Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 39 | 0 |  |
 | McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 1 | 0 |  |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
 | Medline | ok | workday:https://medline.wd5.myworkdayjobs.com/Medline | 40 | 0 |  |
@@ -225,7 +225,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 2 |  |
-| Stripe | ok | greenhouse:stripe | 732 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 731 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 1 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 25 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 134 | 0 |  |
