@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-13 07:18 IST (45s)
-- Companies: 251 · jobs on boards: 14961 · new since last run: 0
+- Time: 2026-12-13 08:17 IST (46s)
+- Companies: 251 · jobs on boards: 14983 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -39,7 +39,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Baker Hughes | ok | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 40 | 6 |  |
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 40 | 2 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 100 | 5 |  |
-| Baxter | error | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 21 | 1 |  |
 | BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 35 | 0 |  |
 | BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 40 | 1 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 15 | 0 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 26 | 1 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
-| Samsara | ok | greenhouse:samsara | 313 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 315 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 48 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 2 | 0 |  |
@@ -232,7 +232,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 6 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 6 |  |
-| Tekion | ok | ashby:tekion | 81 | 0 |  |
+| Tekion | ok | ashby:tekion | 80 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 2 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 80 | 12 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 40 | 0 |  |
@@ -292,6 +292,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Data Engineer - AWS Cloud Engineer (Bengaluru, Maruthi Onyx - TESCO TSA | India)
 - Barclays: Lead Engineer - AI Platform (2 Locations | India)
 - Barclays: Analyst - SP Product Control (2 Locations | India)
+- Baxter: Analyst, IT (Bangalore, Karnataka | India)
 - BlackRock: Associate, AI Data Scientist- Private Markets (Bengaluru, India | India)
 - Bosch (BGSW & Bosch India): Expert - Tech Lead  Circuit Design Engineer_VM (bangalore, India)
 - Bosch (BGSW & Bosch India): Product Data & Change Management specialist (Power tools) (Bangalore, India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Capital One: Lead Software Engineer (Bangalore, In | India)
 - Capital One: Senior Associate, Accounting (Bangalore, In | India)
 - Caterpillar: Senior Design Engineer (2 Locations | India)
-- Caterpillar: Design Engineer (Engine Rotating Components) (2 Locations | India)
