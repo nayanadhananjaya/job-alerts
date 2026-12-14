@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-14 08:18 IST (55s)
-- Companies: 251 · jobs on boards: 14751 · new since last run: 12
-- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-14 09:18 IST (57s)
+- Companies: 251 · jobs on boards: 14749 · new since last run: 8
+- Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -27,7 +27,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Amgen | ok | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 40 | 0 |  |
 | Analog Devices | ok | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Angel One | not found | - | 0 | 0 | tried angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angel |
-| Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 4 |  |
+| Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 5 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 39 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 11 | 1 |  |
@@ -61,9 +61,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 32 | 4 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 12 | 0 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 1 |  |
-| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 21 |  |
+| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 80 | 20 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 4 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 553 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 555 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 16 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 16 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 245 | 0 |  |
@@ -72,11 +72,11 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Commvault | ok | greenhouse:commvault | 62 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 17 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 669 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 668 | 0 |  |
 | CRED | ok | lever:cred | 6 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 35 | 1 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 5 |  |
-| Databricks | ok | greenhouse:databricks | 803 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 801 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 5 |  |
@@ -231,10 +231,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Swiggy | ok | smartrecruiters:swiggy | 134 | 0 |  |
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 6 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 3 |  |
+| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 4 |  |
 | Tekion | ok | ashby:tekion | 80 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 60 | 12 |  |
+| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 60 | 13 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 40 | 0 |  |
 | Tide | ok | greenhouse:tide | 88 | 0 |  |
 | Toast | ok | greenhouse:toast | 267 | 0 |  |
@@ -259,7 +259,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 33 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 111 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 347 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 346 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 35 | 0 |  |
 
 ## Sample of open jobs that match your filters
@@ -274,9 +274,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Altera: Senior Emulation Engineer (Bengaluru, Karnataka, India | India)
 - Amadeus: Product Definition Analyst 4 (Bangalore | India)
 - Analog Devices: staff engineer (India, Bangalore, Brigade Triumph | India)
+- Applied Materials: Software (Technical) Support Engineer (Bangalore,IND | India)
 - Applied Materials: Application Engineer (Bangalore,IND | India)
 - Applied Materials: Application Engineer (Bangalore,IND | India)
-- Applied Materials: Software Development Engineer in Test (SDET) – Java (Bangalore,IND | India)
 - Assurant: Sr. Workforce Analyst (3 Locations | India)
 - athenahealth: Lead Member of Technical Staff-Quality (Bangalore - Whitefield India | India)
 - athenahealth: Portfolio Marketing Operations, Associate (Bangalore - Whitefield India | India)
