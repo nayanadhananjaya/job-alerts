@@ -1,9 +1,9 @@
 # Last run
 
-- Time: 2026-12-17 13:18 IST (51s)
-- Companies: 251 · jobs on boards: 14671 · new since last run: 60
+- Time: 2026-12-17 13:19 IST (58s)
+- Companies: 251 · jobs on boards: 14672 · new since last run: 62
 - Passed keyword+location filter: 14 · alerted: 1 · waiting to be scored: 0
-- Groq: on · calls: 1 · tokens: 1518 · paced: 0s
+- Groq: on · calls: 1 · tokens: 1522 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
 Status: **seeded** = first look, existing jobs recorded silently · **ok** = watching · **not found** = board not detected, add a workday/oracle URL in companies.yaml · **error** = see message
@@ -106,7 +106,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 11 | 2 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 29 | 5 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 49 | 1 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 50 | 1 |  |
 | Fivetran | ok | greenhouse:fivetran | 173 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
