@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-19 13:17 IST (18s)
-- Companies: 251 · jobs on boards: 10141 · new since last run: 52
+- Time: 2026-12-19 14:17 IST (36s)
+- Companies: 251 · jobs on boards: 11696 · new since last run: 6
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -10,50 +10,50 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 
 | Company | Status | Board | Jobs fetched | Match filters now | Error |
 |---|---|---|---|---|---|
-| 3M | error | workday:https://3m.wd1.myworkdayjobs.com/Search | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| AB InBev (GCC India) | error | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 20 | 0 |  |
+| AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 35 | 0 |  |
 | Abbott | error | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | AbbVie | ok | smartrecruiters:AbbVie | 33 | 0 |  |
 | Adobe | error | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Agilent | error | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| AIG | error | workday:https://aig.wd1.myworkdayjobs.com/aig | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| AIG | ok | workday:https://aig.wd1.myworkdayjobs.com/aig | 3 | 0 |  |
 | Airbnb | ok | greenhouse:airbnb | 189 | 0 |  |
 | Airbus | error | workday:https://ag.wd3.myworkdayjobs.com/Airbus | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Allstate | error | workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | AlphaGrep | not found | - | 0 | 0 | tried alphagrep[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepindia[gh:404 lever:404/404 ashby:404 sr:200]; alphagrep-india[gh:404 lever:404/404 ashby:40 |
-| Altera | error | workday:https://altera.wd1.myworkdayjobs.com/Altera | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Amadeus | ok | workday:https://amadeus.wd502.myworkdayjobs.com/jobs | 15 | 10 |  |
+| Altera | ok | workday:https://altera.wd1.myworkdayjobs.com/Altera | 39 | 1 |  |
+| Amadeus | ok | workday:https://amadeus.wd502.myworkdayjobs.com/jobs | 15 | 9 |  |
 | Ameriprise Financial | error | workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Amgen | error | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Analog Devices | error | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Amgen | ok | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 40 | 0 |  |
+| Analog Devices | ok | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Angel One | not found | - | 0 | 0 | tried angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angel |
-| Applied Materials | error | workday:https://amat.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 4 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 37 | 0 |  |
-| Assurant | error | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 9 | 2 |  |
 | AstraZeneca | error | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| athenahealth | error | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 30 | 0 |  |
 | Atlan | ok | ashby:atlan | 9 | 0 |  |
 | Atlassian | not found | - | 0 | 0 | tried atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:40 |
-| Autodesk | error | workday:https://autodesk.wd1.myworkdayjobs.com/Ext | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Autodesk | ok | workday:https://autodesk.wd1.myworkdayjobs.com/Ext | 1 | 0 |  |
 | Baker Hughes | error | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Bank of America | error | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 40 | 1 |  |
 | Barclays | error | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Baxter | error | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| BD (Becton Dickinson) | error | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| BlackRock | error | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Blackstone | error | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Blackstone Technology (India) | error | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Boeing | error | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 15 | 1 |  |
+| BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 38 | 0 |  |
+| BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 34 | 0 |  |
+| Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 19 | 2 |  |
+| Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 11 | 0 |  |
+| Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 6 | 3 |  |
 | Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 647 | 4 |  |
 | Bristol Myers Squibb | error | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Broadcom | error | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | error | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Brown Brothers Harriman | error | workday:https://bbh.wd5.myworkdayjobs.com/BBH | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
-| Cadence | error | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 40 | 2 |  |
 | Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 8 | 0 |  |
-| Carelon Global Solutions (Elevance Health) | error | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 10 | 2 |  |
 | Carrier | error | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | error | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -65,7 +65,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Citi | error | workday:https://citi.wd5.myworkdayjobs.com/2 | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Cloudflare | ok | greenhouse:cloudflare | 561 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 16 | 0 |  |
-| CME Group | error | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 14 | 1 |  |
 | Coinbase | ok | greenhouse:coinbase | 221 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | error | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -75,7 +75,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Coupang | ok | greenhouse:coupang | 660 | 0 |  |
 | CRED | ok | lever:cred | 14 | 0 |  |
 | CrowdStrike | error | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Danaher | error | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 1 |  |
 | Databricks | ok | greenhouse:databricks | 745 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
@@ -84,7 +84,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Diageo | error | workday:https://diageo.wd3.myworkdayjobs.com/Diageo_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | DoorDash | ok | greenhouse:doordashindia | 14 | 0 |  |
 | Dotdash Meredith (India) | error | workday:https://meredith.wd5.myworkdayjobs.com/EXT_India | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Dow Jones / News Corp | error | workday:https://dowjones.wd1.myworkdayjobs.com/news_corp_careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Dow Jones / News Corp | ok | workday:https://dowjones.wd1.myworkdayjobs.com/news_corp_careers | 11 | 0 |  |
 | Dozee | ok | lever:dozee | 35 | 0 |  |
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 18 | 0 |  |
@@ -93,17 +93,17 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Elastic | ok | greenhouse:elastic | 324 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
-| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 9 |  |
-| Equinix | error | workday:https://equinix.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 8 |  |
+| Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 19 | 5 |  |
 | Ethos | ok | greenhouse:ethoslife | 74 | 1 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 348 | 11 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 22 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
-| FICO | error | workday:https://fico.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 5 | 0 |  |
 | Fidelity International | error | workday:https://fil.wd3.myworkdayjobs.com/001 | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Fidelity Investments | error | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 12 | 2 |  |
 | First Citizens Bank (India) | error | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | FIS | error | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Fiserv | error | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -116,7 +116,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | GE Vernova | error | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | General Motors (GM TCI) | error | workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Glean | ok | greenhouse:gleanwork | 112 | 0 |  |
-| GlobalFoundries | error | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Grab | ok | smartrecruiters:grab | 11 | 1 |  |
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 21 | 0 |  |
@@ -125,24 +125,24 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | GSK | error | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Haleon | error | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Hevo Data | ok | lever:hevodata | 39 | 0 |  |
-| Hitachi | error | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 13 |  |
 | HP | error | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | HPE | error | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Illumina | error | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 31 | 2 |  |
 | INDmoney | not found | - | 0 | 0 | tried indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 s |
 | ING (Hub India) | error | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | InMobi | ok | greenhouse:inmobi | 56 | 0 |  |
-| Intel | error | workday:https://intel.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Invesco | error | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| IQVIA | error | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| JLL | error | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 6 |  |
+| Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 40 | 0 |  |
+| IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 32 | 0 |  |
+| JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 1 |  |
 | Johnson & Johnson | error | workday:https://jj.wd5.myworkdayjobs.com/JJ | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | JPMorgan Chase | ok | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 125 | 0 |  |
 | JumpCloud | ok | lever:jumpcloud | 31 | 0 |  |
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
-| KLA | error | workday:https://kla.wd1.myworkdayjobs.com/Search | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| KLA | ok | workday:https://kla.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
 | KnowBe4 | ok | greenhouse:knowbe4 | 65 | 1 |  |
 | Kohl's | error | workday:https://kohls.wd1.myworkdayjobs.com/kohlscareers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
@@ -150,16 +150,16 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Lowe's | error | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | LSEG | error | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Maersk | error | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Marvell | error | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Mastercard | error | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 2 |  |
+| Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
 | McKesson | error | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
 | Medline | error | workday:https://medline.wd5.myworkdayjobs.com/Medline | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Medtronic | error | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Medtronic | ok | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 40 | 0 |  |
 | Meesho | ok | lever:meesho | 64 | 0 |  |
 | Microchip | error | workday:https://microchiphr.wd5.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Micron | error | workday:https://micron.wd1.myworkdayjobs.com/External | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| MillerKnoll | error | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Micron | ok | workday:https://micron.wd1.myworkdayjobs.com/External | 80 | 1 |  |
+| MillerKnoll | ok | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 20 | 0 |  |
 | Mindtickle | ok | lever:mindtickle | 18 | 0 |  |
 | MiQ | error | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
@@ -172,14 +172,14 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | MSD (Merck & Co.) | error | workday:https://msd.wd5.myworkdayjobs.com/SearchJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | MUFG | error | workday:https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Myntra | not found | - | 0 | 0 | tried myntra[gh:404 lever:404/404 ashby:404 sr:200]; myntraindia[gh:404 lever:404/404 ashby:404 sr:200]; myntra-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Nasdaq | error | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Nasdaq | ok | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 2 | 0 |  |
 | Navi Technologies | ok | ashby:navi | 5 | 0 |  |
 | NetApp | ok | successfactors:https://jobs.netapp.com | 58 | 25 |  |
 | Netskope | ok | greenhouse:netskope | 132 | 0 |  |
-| Nike (Global Technology Center) | error | workday:https://nike.wd1.myworkdayjobs.com/nke | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Nike (Global Technology Center) | ok | workday:https://nike.wd1.myworkdayjobs.com/nke | 40 | 6 |  |
 | Nium | ok | lever:nium | 40 | 1 |  |
 | Nokia | ok | oracle:https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/Candid | 75 | 0 |  |
-| Northern Trust | error | workday:https://ntrs.wd1.myworkdayjobs.com/northerntrust | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Northern Trust | ok | workday:https://ntrs.wd1.myworkdayjobs.com/northerntrust | 40 | 7 |  |
 | Novartis | error | workday:https://novartis.wd3.myworkdayjobs.com/Novartis_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | NVIDIA | error | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | NXP | error | workday:https://nxp.wd3.myworkdayjobs.com/careers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
@@ -187,8 +187,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Observe.AI | ok | greenhouse:observeai | 7 | 0 |  |
 | Okta | ok | greenhouse:okta | 331 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 100 | 0 |  |
-| Papa Johns | error | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| PayPal | error | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 54 | 0 |  |
+| PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 12 |  |
 | Paytm | ok | lever:paytm | 188 | 0 |  |
 | Philips | error | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 187 | 7 |  |
@@ -203,7 +203,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:404/404 ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 25 | 0 |  |
 | RELX (LexisNexis, Elsevier) | error | workday:https://relx.wd3.myworkdayjobs.com/relx | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Revantage (Blackstone) | error | workday:https://revantage.wd1.myworkdayjobs.com/Revantage | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Revantage (Blackstone) | ok | workday:https://revantage.wd1.myworkdayjobs.com/Revantage | 40 | 5 |  |
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
 | Roche | error | workday:https://roche.wd3.myworkdayjobs.com/roche-ext | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Rolls-Royce | error | workday:https://rollsroyce.wd3.myworkdayjobs.com/professional | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -211,7 +211,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Rubrik | ok | greenhouse:rubrik | 241 | 0 |  |
 | S&P Global | error | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 21 | 3 |  |
-| Sabre | error | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 1 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
 | Samsara | ok | greenhouse:samsara | 312 | 0 |  |
 | Sanofi | error | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -221,12 +221,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Shell | error | workday:https://shell.wd3.myworkdayjobs.com/ShellCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Slice | ok | greenhouse:slice | 8 | 0 |  |
 | Smallcase | not found | - | 0 | 0 | tried smallcase[gh:404 lever:404/404 ashby:404 sr:200]; smallcaseindia[gh:404 lever:404/404 ashby:404 sr:200]; smallcase-india[gh:404 lever:404/404 ashby:40 |
-| Sony India Software Centre | error | workday:https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Sony India Software Centre | ok | workday:https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers | 62 | 0 |  |
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
-| State Street | error | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Stripe | ok | greenhouse:stripe | 742 | 0 |  |
-| Stryker | error | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 14 |  |
+| Stripe | ok | greenhouse:stripe | 741 | 0 |  |
+| Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 0 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 25 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 135 | 0 |  |
 | Synchrony | error | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
@@ -241,7 +241,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | error | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Twilio | ok | greenhouse:twilio | 103 | 0 |  |
-| U.S. Bank | error | workday:https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| U.S. Bank | ok | workday:https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers | 40 | 0 |  |
 | Unacademy | ok | smartrecruiters:unacademy | 3 | 0 |  |
 | Unilever | error | workday:https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Pr | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Upstox | ok | smartrecruiters:upstox | 1 | 0 |  |
@@ -264,15 +264,39 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 
 ## Sample of open jobs that match your filters
 
+- Altera: DFT Methodology Engineer (Bengaluru, Karnataka, India | India)
 - Amadeus: Software Development Engineer - Full Stack (Bangalore | India)
 - Amadeus: Software Development Engineer 3 (Bangalore | India)
 - Amadeus: SOFTWARE DEVELOPMENT ENGINEER 3 (Bangalore | India)
+- Analog Devices: Senior Analyst (India, Bangalore, RMZ | India)
+- Applied Materials: Learning Technology Analyst (Bangalore,IND | India)
+- Applied Materials: Electrical Engineer (Bangalore,IND | India)
+- Applied Materials: Quoteless Engineer (Product Cost Engineer) (Bangalore,IND | India)
+- Assurant: Software Engineer (5+ Years in Full Stack Development with PHP, MySQL) (2 Locations | India)
+- Assurant: Sr IT QA Analyst (Manual Testing | Automation | API Testing | SQL | Azure DevOps | AI | Agile) (2 Locations | India)
+- Bank of America: Info Security Controls Specialist II A (2 Locations | India)
+- Baxter: Senior Specialist, IT (Data Product Owner) (Bangalore, Karnataka | India)
+- Blackstone: Senior Software Engineer (Bangalore | India)
+- Blackstone: Senior Software Engineer (Bangalore | India)
+- Boeing: Employee Services Specialist (Employee Services) (IND - Bangalore, India | India)
+- Boeing: Associate Software Engineer - Data Analytics (IND - Bangalore, India | India)
+- Boeing: Associate -Talent Acquisition Advisor (IND - Bangalore, India | India)
 - Bosch (BGSW & Bosch India): IN_RBIN_ Senior Engineer Quality Management System (Hassan, Karnataka, India)
 - Bosch (BGSW & Bosch India): SAP HR ABAP Functional consultant (bangalore, India)
 - Bosch (BGSW & Bosch India): Senior Data Analyst / Business Analyst (Power BI & Power Platform) for LEADS Activities (Bengaluru, KA, India)
+- Broadcom: STAFF DFT Engineer (IND-Bangalore Electronic City - S1 | India)
+- Cadence: Technical Quality Engineer (BANGALORE | India)
+- Cadence: Lead Product Engineer (BANGALORE | India)
+- Carelon Global Solutions (Elevance Health): OWCS/AEM - Senior Software Engineer - BF - 33729-38597 - JR213787 (4 Locations | India)
+- Carelon Global Solutions (Elevance Health): RPA UI Path - Senior Software Engineer - GR - 40498 -75399 - JR213954 (IND-KA-Bengaluru, Bagmane Solarium City | India)
+- CME Group: Cyber Defense Monitoring Engineer - Automation & AI (Bangalore - Bagmane Tridib | India)
+- Danaher: Senior Software Engineer (Bangalore, Karnataka, India | India)
 - Empower: Analyst Investment Reporting (KA Bangalore | India)
 - Empower: Senior Analyst Investment Reporting (KA Bangalore | India)
 - Empower: Analyst Investment Reporting (KA Bangalore | India)
+- Equinix: Corporate Real Estate Associate (Bangalore Office BLS2 | India)
+- Equinix: Senior Staff Engineer, Product Software (Bangalore Office BLS2 | India)
+- Equinix: Senior Staff Software Engineer (Bangalore Office BLS2 | India)
 - Ethos: Senior Software Engineer, Test (Bangalore, India)
 - Eurofins: Process Executive / Associate (Bengaluru, KA, India)
 - Eurofins: Process Executive / Process Associate (Bengaluru, KA, India)
@@ -280,22 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - ExxonMobil: Compositional Modeling Engineer - Associate (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: Wells Research Engineer (Geomechanics/Fracture Mechanics) (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: 2027INH - Wells Research Engineer (Solid Mechanics) (Bangalore, KA, IN, 560066 | India)
-- Grab: Senior Software Engineer, Backend (Bangalore, India)
-- KnowBe4: Snr. Software QA Engineer(Located in Bangalore, India) (Bangalore, Karnataka, India | Bangalore, India)
-- NetApp: Software Engineer (Bangalore, Karnataka, IN | India)
-- NetApp: Corporate Strategy Analyst (Bangalore, Karnataka, IN | India)
-- NetApp: IT Infrastructure / Hosting engineer (Bangalore, Karnataka, IN | India)
-- Nium: Consultant - Compliance Quality Assurance (Bangalore)
-- PhonePe: Associate Manager, Ethics (Bengaluru, Karnataka, India)
-- PhonePe: Site Reliability Engineer (1-4years) (Bengaluru, Karnataka, India)
-- PhonePe: Software Engineer, Backend  (5-7 years) (Bengaluru, Karnataka, India)
-- Pure Storage: SDET, Portworx (Bangalore, India | Office - India (Bangalore - Pre)
-- Pure Storage: SDET, Portworx (Bangalore, India | Office - India (Bangalore - Pre)
-- S&P Global Mobility: Senior Network Engineer-AWS Cloud (2 Locations | India)
-- S&P Global Mobility: Lead IT Service Management Specialist (2 Locations | India)
-- S&P Global Mobility: Senior Cloud Engineer-AWS (2 Locations | India)
-- Salesforce: LMTS - Lead AI/ML Engineer (LLM Post-Training) (2 Locations | India)
-- Tekion: Software Development Test Engineer - II (Bangalore HQ | India)
-- Walmart Global Tech: (IND) SENIOR, SOFTWARE ENGINEER (IN KA BANGALORE Home Office Building 10 | India)
-- Walmart Global Tech: DISTINGUISHED, SOFTWARE ENGINEER (IN KA BANGALORE Home Office Building 10 | India)
-- Walmart Global Tech: STAFF, NETWORK ENGINEER (IN KA BANGALORE Home Office Building 10 | India)
