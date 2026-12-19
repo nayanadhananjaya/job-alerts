@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-19 22:18 IST (49s)
-- Companies: 251 · jobs on boards: 14695 · new since last run: 2
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-19 23:19 IST (96s)
+- Companies: 251 · jobs on boards: 14906 · new since last run: 122
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -12,7 +12,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 |---|---|---|---|---|---|
 | 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 20 | 0 |  |
 | AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 35 | 0 |  |
-| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 39 | 0 |  |
+| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 40 | 0 |  |
 | AbbVie | ok | smartrecruiters:AbbVie | 33 | 0 |  |
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 40 | 4 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 1 |  |
@@ -40,8 +40,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 40 | 1 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 100 | 5 |  |
 | Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 15 | 1 |  |
-| BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 38 | 0 |  |
-| BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 34 | 0 |  |
+| BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 39 | 0 |  |
+| BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 35 | 0 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 19 | 2 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 11 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 6 | 3 |  |
@@ -52,11 +52,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Brown Brothers Harriman | ok | workday:https://bbh.wd5.myworkdayjobs.com/BBH | 83 | 0 |  |
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
 | Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 40 | 2 |  |
-| Capital One | error | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 0 | 0 | RuntimeError: Workday 403: <html>
-<head><title>403 Forbidden</title></head>
-<body>
-<center><h1>Your request has been blocked.</h1></center>
-<center><p>Client IP: 48.217.244.1 |
+| Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 8 | 0 |  |
 | Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 10 | 2 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 31 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
@@ -97,11 +93,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Elastic | ok | greenhouse:elastic | 324 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
-| Empower | error | workday:https://empower.wd12.myworkdayjobs.com/empower | 0 | 0 | RuntimeError: Workday 403: <html>
-<head><title>403 Forbidden</title></head>
-<body>
-<center><h1>Your request has been blocked.</h1></center>
-<center><p>Client IP: 48.217.244.1 |
+| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 19 | 5 |  |
 | Ethos | ok | greenhouse:ethoslife | 74 | 1 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 348 | 5 |  |
@@ -157,10 +149,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 11 | 0 |  |
 | Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 40 | 7 |  |
 | LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 13 |  |
-| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 80 | 1 |  |
+| Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 80 | 2 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 2 |  |
 | Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
-| McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 0 | 0 |  |
+| McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 115 | 0 |  |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
 | Medline | ok | workday:https://medline.wd5.myworkdayjobs.com/Medline | 40 | 0 |  |
 | Medtronic | ok | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 40 | 0 |  |
@@ -170,18 +162,14 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | MillerKnoll | ok | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 20 | 0 |  |
 | Mindtickle | ok | lever:mindtickle | 18 | 0 |  |
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
-| Mizuho | error | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 403: <html>
-<head><title>403 Forbidden</title></head>
-<body>
-<center><h1>Your request has been blocked.</h1></center>
-<center><p>Client IP: 48.217.244.1 |
+| Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
 | Mondelez | ok | workday:https://mdlz.wd3.myworkdayjobs.com/External | 40 | 0 |  |
 | MongoDB | ok | greenhouse:mongodb | 455 | 0 |  |
 | MoonPay | ok | lever:moonpay | 23 | 0 |  |
 | Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 0 |  |
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 30 | 0 |  |
 | Motorola Solutions | ok | workday:https://motorolasolutions.wd5.myworkdayjobs.com/Careers | 40 | 0 |  |
-| MSD (Merck & Co.) | ok | workday:https://msd.wd5.myworkdayjobs.com/SearchJobs | 59 | 2 |  |
+| MSD (Merck & Co.) | ok | workday:https://msd.wd5.myworkdayjobs.com/SearchJobs | 60 | 2 |  |
 | MUFG | ok | workday:https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers | 40 | 8 |  |
 | Myntra | not found | - | 0 | 0 | tried myntra[gh:404 lever:404/404 ashby:404 sr:200]; myntraindia[gh:404 lever:404/404 ashby:404 sr:200]; myntra-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Nasdaq | ok | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 2 | 0 |  |
@@ -224,11 +212,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 1 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 21 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 1 |  |
-| Salesforce | error | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 0 | 0 | RuntimeError: Workday 403: <html>
-<head><title>403 Forbidden</title></head>
-<body>
-<center><h1>Your request has been blocked.</h1></center>
-<center><p>Client IP: 48.217.244.1 |
+| Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
 | Samsara | ok | greenhouse:samsara | 314 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 45 | 0 |  |
@@ -252,7 +236,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 25 | 0 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 2 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 34 | 0 |  |
-| Tide | ok | greenhouse:tide | 91 | 0 |  |
+| Tide | ok | greenhouse:tide | 90 | 0 |  |
 | Toast | ok | greenhouse:toast | 306 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
