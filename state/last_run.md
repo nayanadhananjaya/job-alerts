@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-19 16:18 IST (71s)
-- Companies: 251 · jobs on boards: 14779 · new since last run: 1
+- Time: 2026-12-19 17:18 IST (52s)
+- Companies: 251 · jobs on boards: 14781 · new since last run: 3
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -12,7 +12,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 |---|---|---|---|---|---|
 | 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 20 | 0 |  |
 | AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 35 | 0 |  |
-| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 40 | 0 |  |
+| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 39 | 0 |  |
 | AbbVie | ok | smartrecruiters:AbbVie | 33 | 0 |  |
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 40 | 4 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 1 |  |
@@ -88,7 +88,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Dozee | ok | lever:dozee | 35 | 0 |  |
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 18 | 0 |  |
-| Dun & Bradstreet | ok | lever:dnb | 77 | 0 |  |
+| Dun & Bradstreet | ok | lever:dnb | 80 | 0 |  |
 | eBay | ok | workday:https://ebay.wd5.myworkdayjobs.com/apply | 40 | 1 |  |
 | Elastic | ok | greenhouse:elastic | 324 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
@@ -96,7 +96,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 8 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 19 | 5 |  |
 | Ethos | ok | greenhouse:ethoslife | 74 | 1 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 348 | 11 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 348 | 5 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 22 |  |
@@ -191,7 +191,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 12 |  |
 | Paytm | ok | lever:paytm | 188 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 5 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 188 | 6 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 188 | 5 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 200 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
