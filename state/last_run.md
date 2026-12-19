@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-19 08:18 IST (47s)
-- Companies: 251 · jobs on boards: 14770 · new since last run: 1
+- Time: 2026-12-19 09:18 IST (47s)
+- Companies: 251 · jobs on boards: 14769 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -31,7 +31,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 37 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 9 | 2 |  |
-| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 21 | 0 |  |
+| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 20 | 0 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 30 | 0 |  |
 | Atlan | ok | ashby:atlan | 9 | 0 |  |
 | Atlassian | not found | - | 0 | 0 | tried atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:40 |
@@ -138,7 +138,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 32 | 2 |  |
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 1 |  |
 | Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 80 | 4 |  |
-| JPMorgan Chase | error | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| JPMorgan Chase | error | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 0 | 0 | HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true |
 | JumpCloud | ok | lever:jumpcloud | 31 | 0 |  |
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
