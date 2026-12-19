@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-19 15:18 IST (48s)
-- Companies: 251 · jobs on boards: 14778 · new since last run: 2
+- Time: 2026-12-19 16:18 IST (71s)
+- Companies: 251 · jobs on boards: 14779 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -111,7 +111,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
 | Gartner | ok | workday:https://gartner.wd5.myworkdayjobs.com/EXT | 32 | 1 |  |
-| GE Aerospace | ok | workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite | 8 | 0 |  |
+| GE Aerospace | ok | workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite | 9 | 1 |  |
 | GE HealthCare | ok | workday:https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite | 60 | 13 |  |
 | GE Vernova | ok | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite | 60 | 6 |  |
 | General Motors (GM TCI) | ok | workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | 3 | 0 |  |
