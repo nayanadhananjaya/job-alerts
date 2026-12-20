@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-20 12:18 IST (48s)
-- Companies: 251 · jobs on boards: 14810 · new since last run: 1
+- Time: 2026-12-20 13:18 IST (45s)
+- Companies: 251 · jobs on boards: 14815 · new since last run: 3
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -106,7 +106,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 12 | 2 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 23 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 1 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 40 | 0 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 45 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 168 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
@@ -118,11 +118,11 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Glean | ok | greenhouse:gleanwork | 112 | 0 |  |
 | GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Grab | ok | smartrecruiters:grab | 11 | 1 |  |
+| Grab | ok | smartrecruiters:grab | 11 | 0 |  |
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 21 | 0 |  |
 | Greenlight | ok | lever:greenlight | 9 | 0 |  |
 | Groww | ok | greenhouse:groww | 10 | 0 |  |
-| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 2 |  |
+| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 3 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 40 | 3 |  |
 | Hevo Data | ok | lever:hevodata | 39 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 13 |  |
