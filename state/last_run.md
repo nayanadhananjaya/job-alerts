@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-20 18:18 IST (57s)
-- Companies: 251 · jobs on boards: 14798 · new since last run: 5
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-20 19:20 IST (77s)
+- Companies: 251 · jobs on boards: 14798 · new since last run: 9
+- Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -76,12 +76,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | CRED | ok | lever:cred | 14 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 34 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 1 |  |
-| Databricks | ok | greenhouse:databricks | 745 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 744 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 0 |  |
 | Deutsche Bank | ok | workday:https://db.wd3.myworkdayjobs.com/DBWebsite | 40 | 0 |  |
-| Diageo | ok | workday:https://diageo.wd3.myworkdayjobs.com/Diageo_Careers | 40 | 3 |  |
+| Diageo | ok | workday:https://diageo.wd3.myworkdayjobs.com/Diageo_Careers | 40 | 6 |  |
 | DoorDash | ok | greenhouse:doordashindia | 14 | 0 |  |
 | Dotdash Meredith (India) | ok | workday:https://meredith.wd5.myworkdayjobs.com/EXT_India | 6 | 0 |  |
 | Dow Jones / News Corp | ok | workday:https://dowjones.wd1.myworkdayjobs.com/news_corp_careers | 11 | 0 |  |
@@ -208,7 +208,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Roche | ok | workday:https://roche.wd3.myworkdayjobs.com/roche-ext | 5 | 0 |  |
 | Rolls-Royce | ok | workday:https://rollsroyce.wd3.myworkdayjobs.com/professional | 20 | 0 |  |
 | RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 40 | 2 |  |
-| Rubrik | ok | greenhouse:rubrik | 240 | 0 |  |
+| Rubrik | ok | greenhouse:rubrik | 241 | 0 |  |
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 0 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 21 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 1 |  |
