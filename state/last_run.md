@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-20 20:18 IST (78s)
-- Companies: 251 · jobs on boards: 14803 · new since last run: 8
+- Time: 2026-12-20 21:18 IST (47s)
+- Companies: 251 · jobs on boards: 14801 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -30,7 +30,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 2 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 37 | 0 |  |
-| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 9 | 1 |  |
+| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 7 | 0 |  |
 | AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 18 | 0 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 30 | 0 |  |
 | Atlan | ok | ashby:atlan | 9 | 0 |  |
@@ -281,7 +281,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Analog Devices: Senior Analyst (India, Bangalore, RMZ | India)
 - Applied Materials: Learning Technology Analyst (Bangalore,IND | India)
 - Applied Materials: Electrical Engineer (Bangalore,IND | India)
-- Assurant: Software Engineer (5+ Years in Full Stack Development with PHP, MySQL) (2 Locations | India)
 - Baker Hughes: MRP Specialist - Production Planning & Scheduling (IN-Maharashtra-Pune-7th Floor, Tower 1 & 2, Phoeni)
 - Baker Hughes: Lead AI Engineer (IN-KA-BANGALORE-NEON BUILDING WEST TOWER | India)
 - Baker Hughes: Engineer 1, Automation & Control, Customer Order Engineering (IN-KA-BANGALORE-NEON BUILDING WEST TOWER | India)
@@ -304,3 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Chevron: Lead Cloud Engineer - PKI (Bengaluru, Karnataka, India | India)
 - Chevron: Assets Reservoir Engineer- Shale & Tight (Bengaluru, Karnataka, India | India)
 - Chevron: Reservoir Simulation Engineer (Bengaluru, Karnataka, India | India)
+- Cigna: Scrum Master Lead Analyst - Cigna Healthcare (Bengaluru, India | India)
