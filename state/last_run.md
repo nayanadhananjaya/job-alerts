@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-20 19:20 IST (77s)
-- Companies: 251 · jobs on boards: 14798 · new since last run: 9
+- Time: 2026-12-20 19:24 IST (133s)
+- Companies: 251 · jobs on boards: 14758 · new since last run: 9
 - Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -56,7 +56,16 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 10 | 0 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 31 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
-| Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 5 |  |
+| Caterpillar | error | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 0 | 0 | RuntimeError: Workday 429: <!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            text-align: center;
+            margin: 0;
+            height: 100%;
+         |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
 | Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 22 | 6 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 14 | 0 |  |
@@ -298,9 +307,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Broadcom: STAFF DFT Engineer (IND-Bangalore Electronic City - S1 | India)
 - Broadridge: Mainframe Development & Automation (Bengaluru-EPIP Industrial Area | India)
 - Cadence: Technical Quality Engineer (BANGALORE | India)
-- Caterpillar: IT Analyst Applications (Bangalore, Karnataka | India)
-- Caterpillar: Business Intelligence Analyst (Bangalore, Karnataka | India)
-- Caterpillar: Finance Analyst (Finance Analyst Business Unit) (Bangalore, Karnataka | India)
 - Chevron: Lead Cloud Engineer - PKI (Bengaluru, Karnataka, India | India)
 - Chevron: Assets Reservoir Engineer- Shale & Tight (Bengaluru, Karnataka, India | India)
 - Chevron: Reservoir Simulation Engineer (Bengaluru, Karnataka, India | India)
+- Cigna: Scrum Master Lead Analyst - Cigna Healthcare (Bengaluru, India | India)
+- Cisco: Meraki Network Support Engineer (Bangalore, India | India)
+- Cisco: Meraki Network Support Engineer (Bangalore, India | India)
