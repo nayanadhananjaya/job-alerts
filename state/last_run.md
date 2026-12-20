@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-20 00:18 IST (69s)
-- Companies: 251 · jobs on boards: 14865 · new since last run: 0
+- Time: 2026-12-20 07:18 IST (44s)
+- Companies: 251 · jobs on boards: 14816 · new since last run: 5
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -99,7 +99,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Eurofins | ok | smartrecruiters:Eurofins | 347 | 4 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
-| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 22 |  |
+| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 11 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 5 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 12 | 0 |  |
@@ -110,7 +110,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fivetran | ok | greenhouse:fivetran | 168 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
-| Gartner | ok | workday:https://gartner.wd5.myworkdayjobs.com/EXT | 32 | 1 |  |
+| Gartner | ok | workday:https://gartner.wd5.myworkdayjobs.com/EXT | 36 | 1 |  |
 | GE Aerospace | ok | workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite | 9 | 1 |  |
 | GE HealthCare | ok | workday:https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite | 60 | 13 |  |
 | GE Vernova | ok | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite | 60 | 6 |  |
@@ -138,7 +138,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 31 | 0 |  |
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 1 |  |
 | Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 60 | 3 |  |
-| JPMorgan Chase | ok | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 125 | 0 |  |
+| JPMorgan Chase | ok | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 100 | 0 |  |
 | JumpCloud | ok | lever:jumpcloud | 31 | 0 |  |
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
@@ -186,7 +186,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
 | Observe.AI | ok | greenhouse:observeai | 7 | 0 |  |
 | Okta | ok | greenhouse:okta | 331 | 0 |  |
-| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 100 | 0 |  |
+| Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 75 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 54 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 12 |  |
 | Paytm | ok | lever:paytm | 188 | 0 |  |
@@ -201,7 +201,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:404/404 ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 25 | 0 |  |
+| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 24 | 0 |  |
 | RELX (LexisNexis, Elsevier) | ok | workday:https://relx.wd3.myworkdayjobs.com/relx | 40 | 1 |  |
 | Revantage (Blackstone) | ok | workday:https://revantage.wd1.myworkdayjobs.com/Revantage | 40 | 5 |  |
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 21 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 1 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
-| Samsara | ok | greenhouse:samsara | 314 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 312 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 45 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
