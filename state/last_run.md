@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-20 21:18 IST (47s)
-- Companies: 251 · jobs on boards: 14801 · new since last run: 2
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-20 22:18 IST (53s)
+- Companies: 251 · jobs on boards: 14803 · new since last run: 6
+- Passed keyword+location filter: 5 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 19 | 2 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 11 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 6 | 3 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 646 | 1 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 651 | 6 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 29 | 1 |  |
@@ -143,7 +143,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
 | KLA | ok | workday:https://kla.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
-| KnowBe4 | ok | greenhouse:knowbe4 | 65 | 1 |  |
+| KnowBe4 | ok | greenhouse:knowbe4 | 65 | 0 |  |
 | Kohl's | error | workday:https://kohls.wd1.myworkdayjobs.com/kohlscareers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 11 | 0 |  |
@@ -197,7 +197,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Prodigal | ok | greenhouse:prodigal | 7 | 0 |  |
 | Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 64 | 0 |  |
-| Pure Storage | ok | greenhouse:purestorage | 468 | 2 |  |
+| Pure Storage | ok | greenhouse:purestorage | 469 | 2 |  |
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:404/404 ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200] |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 21 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 1 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 0 |  |
-| Samsara | ok | greenhouse:samsara | 312 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 308 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 45 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
@@ -293,7 +293,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Boeing: Employee Services Specialist (Employee Services) (IND - Bangalore, India | India)
 - Boeing: Associate Software Engineer - Data Analytics (IND - Bangalore, India | India)
 - Boeing: Associate -Talent Acquisition Advisor (IND - Bangalore, India | India)
-- Bosch (BGSW & Bosch India): IN_RBIN_ Senior Engineer Quality Management System (Hassan, Karnataka, India)
+- Bosch (BGSW & Bosch India): Calibration Engineer - ADAS Application (bangalore, India)
+- Bosch (BGSW & Bosch India): Calibration Engineer - ADAS Application (bangalore, India)
+- Bosch (BGSW & Bosch India): Calibration Engineer - ADAS Application (bangalore, India)
 - Broadcom: STAFF DFT Engineer (IND-Bangalore Electronic City - S1 | India)
 - Broadridge: Mainframe Development & Automation (Bengaluru-EPIP Industrial Area | India)
 - Cadence: Technical Quality Engineer (BANGALORE | India)
@@ -302,5 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Caterpillar: Finance Analyst (Finance Analyst Business Unit) (Bangalore, Karnataka | India)
 - Chevron: Lead Cloud Engineer - PKI (Bengaluru, Karnataka, India | India)
 - Chevron: Assets Reservoir Engineer- Shale & Tight (Bengaluru, Karnataka, India | India)
-- Chevron: Reservoir Simulation Engineer (Bengaluru, Karnataka, India | India)
-- Cigna: Scrum Master Lead Analyst - Cigna Healthcare (Bengaluru, India | India)
