@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-20 09:18 IST (45s)
-- Companies: 251 · jobs on boards: 14863 · new since last run: 86
+- Time: 2026-12-20 10:18 IST (49s)
+- Companies: 251 · jobs on boards: 14813 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -117,7 +117,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | General Motors (GM TCI) | ok | workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | 3 | 0 |  |
 | Glean | ok | greenhouse:gleanwork | 112 | 0 |  |
 | GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 40 | 1 |  |
-| Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 100 | 0 |  |
+| Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Grab | ok | smartrecruiters:grab | 11 | 1 |  |
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 21 | 0 |  |
 | Greenlight | ok | lever:greenlight | 9 | 0 |  |
