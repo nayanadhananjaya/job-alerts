@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-22 08:18 IST (48s)
-- Companies: 251 · jobs on boards: 14676 · new since last run: 6
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-22 09:18 IST (51s)
+- Companies: 251 · jobs on boards: 14682 · new since last run: 14
+- Passed keyword+location filter: 8 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -45,16 +45,16 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 11 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 6 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 654 | 15 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 661 | 22 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 5 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 33 | 2 |  |
 | Brown Brothers Harriman | ok | workday:https://bbh.wd5.myworkdayjobs.com/BBH | 82 | 0 |  |
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
-| Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 39 | 1 |  |
+| Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 40 | 1 |  |
 | Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 8 | 0 |  |
 | Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 8 | 1 |  |
-| Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 31 | 0 |  |
+| Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 32 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 6 |  |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
@@ -72,7 +72,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Commvault | ok | greenhouse:commvault | 56 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 21 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 659 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 658 | 0 |  |
 | CRED | ok | lever:cred | 15 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 31 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 3 |  |
@@ -190,7 +190,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 54 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 8 |  |
 | Paytm | ok | lever:paytm | 188 | 0 |  |
-| Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 2 |  |
+| Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 3 |  |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 189 | 0 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 197 | 0 |  |
@@ -225,7 +225,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 6 |  |
-| Stripe | ok | greenhouse:stripe | 733 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 732 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 2 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 26 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 137 | 0 |  |
@@ -240,7 +240,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Toast | ok | greenhouse:toast | 322 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
-| Twilio | ok | greenhouse:twilio | 108 | 0 |  |
+| Twilio | ok | greenhouse:twilio | 107 | 0 |  |
 | U.S. Bank | ok | workday:https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers | 40 | 0 |  |
 | Unacademy | ok | smartrecruiters:unacademy | 3 | 0 |  |
 | Unilever | ok | workday:https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Pr | 26 | 0 |  |
@@ -284,9 +284,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Treasury Hedge Accounting Analyst (2 Locations | India)
 - Baxter: Associate, Regulatory Affairs (Bangalore, Karnataka | India)
 - BlackRock: Fund Accounting, Aladdin Data, Associate (Bengaluru, India | India)
-- Bosch (BGSW & Bosch India): Business_Development_Specialist_ECT3 (bangalore, India)
-- Bosch (BGSW & Bosch India): IN_RBAI_Maintenance Shift Leader Breakdown Maintenance(Final Assembly Testing & Inspection) (Bengaluru, KA, India)
-- Bosch (BGSW & Bosch India): HRIT_SNOW-Release-Management-Senior-Associate-Ban (bangalore, India)
+- Bosch (BGSW & Bosch India): eAxle System engineer_Performance (Bengaluru, Karnataka, India)
+- Bosch (BGSW & Bosch India): eAxle validation engineer (Bengaluru, Karnataka, India)
+- Bosch (BGSW & Bosch India): eAxle validation engineer (Bengaluru, Karnataka, India)
 - Broadcom: IC Design Engineer (IND-Bangalore Electronic City - S1 | India)
 - Broadcom: IC Design Engineer (IND-Bangalore Electronic City - S1 | India)
 - Broadcom: Staff Software Engineer (IND-Bangalore Electronic City - S1 | India)
