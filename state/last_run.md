@@ -1,9 +1,9 @@
 # Last run
 
-- Time: 2026-12-23 14:18 IST (59s)
-- Companies: 251 · jobs on boards: 14483 · new since last run: 47
-- Passed keyword+location filter: 11 · alerted: 0 · waiting to be scored: 0
-- Groq: on · calls: 0 · tokens: 0 · paced: 0s
+- Time: 2026-12-23 15:18 IST (49s)
+- Companies: 251 · jobs on boards: 14485 · new since last run: 49
+- Passed keyword+location filter: 8 · alerted: 1 · waiting to be scored: 0
+- Groq: on · calls: 1 · tokens: 1836 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
 Status: **seeded** = first look, existing jobs recorded silently · **ok** = watching · **not found** = board not detected, add a workday/oracle URL in companies.yaml · **error** = see message
@@ -30,7 +30,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 0 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 31 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 42 | 0 |  |
-| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 5 | 0 |  |
+| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 6 | 1 |  |
 | AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 20 | 0 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 20 | 0 |  |
 | Atlan | ok | ashby:atlan | 6 | 0 |  |
@@ -39,13 +39,13 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Baker Hughes | ok | workday:https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes | 40 | 7 |  |
 | Bank of America | ok | workday:https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum | 40 | 1 |  |
 | Barclays | ok | workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba | 80 | 3 |  |
-| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 10 | 0 |  |
+| Baxter | ok | workday:https://baxter.wd1.myworkdayjobs.com/baxter | 11 | 0 |  |
 | BD (Becton Dickinson) | ok | workday:https://bdx.wd1.myworkdayjobs.com/external_career_site_india | 36 | 0 |  |
 | BlackRock | ok | workday:https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional | 38 | 1 |  |
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 17 | 0 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
-| Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 5 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 631 | 28 |  |
+| Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 7 | 0 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 632 | 28 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 6 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 30 | 2 |  |
@@ -53,26 +53,26 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
 | Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 20 | 0 |  |
 | Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 9 | 0 |  |
-| Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 7 | 0 |  |
+| Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 6 | 0 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 28 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 6 |  |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
-| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 19 | 7 |  |
+| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 20 | 8 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 15 | 1 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 4 |  |
-| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 60 | 12 |  |
-| Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 2 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 551 | 0 |  |
+| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 60 | 16 |  |
+| Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 1 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 549 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 15 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 220 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 12 |  |
-| Commvault | ok | greenhouse:commvault | 55 | 0 |  |
+| Commvault | ok | greenhouse:commvault | 54 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 21 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 658 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 659 | 0 |  |
 | CRED | ok | lever:cred | 15 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 36 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 4 |  |
@@ -88,22 +88,22 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Dozee | ok | lever:dozee | 38 | 0 |  |
 | Dream11 | not found | - | 0 | 0 | tried dream11[gh:404 lever:404/404 ashby:404 sr:200]; dream11india[gh:404 lever:404/404 ashby:404 sr:200]; dream11-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Druva | ok | greenhouse:druva | 18 | 0 |  |
-| Dun & Bradstreet | ok | lever:dnb | 81 | 0 |  |
+| Dun & Bradstreet | ok | lever:dnb | 80 | 0 |  |
 | eBay | ok | workday:https://ebay.wd5.myworkdayjobs.com/apply | 40 | 3 |  |
 | Elastic | ok | greenhouse:elastic | 318 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 2 |  |
-| Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 15 | 0 |  |
+| Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
 | Ethos | ok | greenhouse:ethoslife | 74 | 0 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 332 | 3 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 37 | 0 |  |
-| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 6 |  |
+| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 8 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 6 | 0 |  |
-| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 15 | 0 |  |
-| Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 10 | 1 |  |
+| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 16 | 0 |  |
+| Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 11 | 1 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 21 | 5 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 3 |  |
 | Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 40 | 0 |  |
@@ -124,7 +124,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Groww | ok | greenhouse:groww | 8 | 0 |  |
 | GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 11 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 40 | 6 |  |
-| Hevo Data | ok | lever:hevodata | 39 | 0 |  |
+| Hevo Data | ok | lever:hevodata | 38 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 2 |  |
 | HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 40 | 1 |  |
 | HPE | ok | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 40 | 8 |  |
@@ -137,7 +137,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 40 | 0 |  |
 | IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 35 | 1 |  |
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 0 |  |
-| Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 60 | 3 |  |
+| Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 60 | 4 |  |
 | JPMorgan Chase | ok | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 100 | 0 |  |
 | JumpCloud | ok | lever:jumpcloud | 29 | 0 |  |
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
@@ -147,8 +147,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Kohl's | error | workday:https://kohls.wd1.myworkdayjobs.com/kohlscareers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 5 | 0 |  |
-| Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 40 | 4 |  |
-| LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 8 |  |
+| Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 38 | 2 |  |
+| LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 39 | 8 |  |
 | Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 60 | 1 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 1 |  |
 | Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
@@ -158,15 +158,15 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Medtronic | ok | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 40 | 0 |  |
 | Meesho | ok | lever:meesho | 63 | 0 |  |
 | Microchip | ok | workday:https://microchiphr.wd5.myworkdayjobs.com/External | 40 | 2 |  |
-| Micron | ok | workday:https://micron.wd1.myworkdayjobs.com/External | 40 | 0 |  |
-| MillerKnoll | ok | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 24 | 1 |  |
+| Micron | ok | workday:https://micron.wd1.myworkdayjobs.com/External | 40 | 1 |  |
+| MillerKnoll | ok | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 23 | 0 |  |
 | Mindtickle | ok | lever:mindtickle | 18 | 0 |  |
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
 | Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
 | Mondelez | ok | workday:https://mdlz.wd3.myworkdayjobs.com/External | 40 | 0 |  |
 | MongoDB | ok | greenhouse:mongodb | 446 | 0 |  |
 | MoonPay | ok | lever:moonpay | 23 | 0 |  |
-| Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 1 |  |
+| Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 2 |  |
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 29 | 0 |  |
 | Motorola Solutions | ok | workday:https://motorolasolutions.wd5.myworkdayjobs.com/Careers | 35 | 0 |  |
 | MSD (Merck & Co.) | ok | workday:https://msd.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
@@ -175,7 +175,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Nasdaq | ok | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 2 | 0 |  |
 | Navi Technologies | ok | ashby:navi | 5 | 0 |  |
 | NetApp | ok | successfactors:https://jobs.netapp.com | 51 | 23 |  |
-| Netskope | ok | greenhouse:netskope | 131 | 0 |  |
+| Netskope | ok | greenhouse:netskope | 132 | 0 |  |
 | Nike (Global Technology Center) | ok | workday:https://nike.wd1.myworkdayjobs.com/nke | 40 | 5 |  |
 | Nium | ok | lever:nium | 39 | 0 |  |
 | Nokia | ok | oracle:https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/Candid | 50 | 0 |  |
@@ -188,7 +188,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Okta | ok | greenhouse:okta | 327 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
-| PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 5 |  |
+| PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 6 |  |
 | Paytm | ok | lever:paytm | 185 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 3 |  |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 185 | 1 |  |
@@ -235,9 +235,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Tekion | ok | ashby:tekion | 45 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 4 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 4 |  |
-| Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 33 | 0 |  |
+| Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 34 | 0 |  |
 | Tide | ok | greenhouse:tide | 89 | 0 |  |
-| Toast | ok | greenhouse:toast | 312 | 0 |  |
+| Toast | ok | greenhouse:toast | 311 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 8 | 0 |  |
 | Twilio | ok | greenhouse:twilio | 109 | 0 |  |
@@ -248,7 +248,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Urban Company | not found | - | 0 | 0 | tried urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200 |
 | Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 92 | 0 |  |
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 9 |  |
-| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 37 | 4 |  |
+| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 4 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 0 | 0 |  |
 | Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 18 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
@@ -272,6 +272,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Amadeus: Specialist-Information Security (Bangalore | India)
 - Amadeus: IBS Support consultant (Bangalore | India)
 - Analog Devices: Staff Engineer, Design Verification Engineering (India, Bangalore, RMZ | India)
+- Assurant: Finance Systems Analyst (BlackLine + Reconciliations + Financial Close) (3 Locations | India)
 - Baker Hughes: Purchasing Specialist - Team Lead (IN-Maharashtra-Pune-7th Floor, Tower 1 & 2, Phoeni)
 - Baker Hughes: Purchasing Specialist (IN-Maharashtra-Pune-7th Floor, Tower 1 & 2, Phoeni)
 - Baker Hughes: Sourcing Specialist - NPI (2 Locations | India)
@@ -291,16 +292,15 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Caterpillar: Material Availibility Analyst (Bangalore, Karnataka | India)
 - Caterpillar: Finance Analyst(Collections) (Bangalore, Karnataka | India)
 - Caterpillar: Accounting Associate – Collections) (Bangalore, Karnataka | India)
+- Chevron: Project Design Engineer (Bengaluru, Karnataka, India | India)
 - Chevron: Lead OT Cybersecurity Engineer (Bengaluru, Karnataka, India | India)
 - Chevron: Senior Risk Analyst (Bangalore, Karnataka, India | India)
-- Chevron: Senior Reactor Engineer (Bangalore, Karnataka, India | India)
 - Ciena: AI Engineer-Cyber Security Transformation (2 Locations | India)
 - Cigna: Medical Claims Review Senior Analyst - Cigna Healthcare (Bengaluru, India | India)
 - Cigna: Senior People Analytics Analyst - Cigna Healthcare (2 Locations | India)
 - Cigna: Software Engineering Lead Analyst - Cigna healthcare (Bengaluru, India | India)
-- Cisco: Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years (2 Locations | India)
-- Cisco: Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years (2 Locations | India)
-- Cisco: Data Engineer (Bangalore, India | India)
+- Cisco: Software QA Engineer – Agentic AI, LLM Testing & Python Automation from 5+ Years (Bangalore, India | India)
+- Cisco: Security Engineer (2 Locations | India)
+- Cisco: Security Engineer (2 Locations | India)
 - Citi: Cash and Trade Proc Analyst (senior) (2 Locations | India)
-- Citi: Cash and Trade Proc Analyst (2 Locations | India)
 - Commonwealth Bank (CBA India): Staff Software Engineer (Bangalore - Manyata Tech Park Road | India)
