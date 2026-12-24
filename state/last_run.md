@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-24 07:18 IST (50s)
-- Companies: 251 · jobs on boards: 14440 · new since last run: 31
-- Passed keyword+location filter: 4 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-24 08:18 IST (63s)
+- Companies: 251 · jobs on boards: 14446 · new since last run: 9
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -58,12 +58,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
 | Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 8 |  |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
-| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 16 | 7 |  |
+| Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 16 | 8 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 13 | 1 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 4 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 60 | 15 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 0 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 543 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 544 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 15 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 215 | 0 |  |
@@ -72,7 +72,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Commvault | ok | greenhouse:commvault | 52 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 21 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 662 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 668 | 0 |  |
 | CRED | ok | lever:cred | 15 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 34 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 3 |  |
@@ -150,7 +150,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 38 | 2 |  |
 | LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 10 |  |
 | Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 60 | 1 |  |
-| Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 2 |  |
+| Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 3 |  |
 | Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
 | McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 117 | 0 |  |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
@@ -184,7 +184,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | NVIDIA | ok | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | 40 | 8 |  |
 | NXP | error | workday:https://nxp.wd3.myworkdayjobs.com/careers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Nykaa | not found | - | 0 | 0 | tried nykaa[gh:404 lever:404/404 ashby:404 sr:200]; nykaaindia[gh:404 lever:404/404 ashby:404 sr:200]; nykaa-india[gh:404 lever:404/404 ashby:404 sr:200]; n |
-| Observe.AI | ok | greenhouse:observeai | 7 | 0 |  |
+| Observe.AI | ok | greenhouse:observeai | 6 | 0 |  |
 | Okta | ok | greenhouse:okta | 328 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 75 | 0 |  |
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
@@ -296,9 +296,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Caterpillar: Design Engineer (Engine Rotating Components) (2 Locations | India)
 - Caterpillar: Supplier Development Engineer (2 Locations | India)
 - Caterpillar: Supplier Development Engineer (2 Locations | India)
+- Chevron: Machinery Engineer (Bengaluru, Karnataka, India | India)
 - Chevron: Lead OT Cybersecurity Engineer (Bengaluru, Karnataka, India | India)
 - Chevron: Senior Risk Analyst (Bangalore, Karnataka, India | India)
-- Chevron: Senior Reactor Engineer (Bangalore, Karnataka, India | India)
 - Ciena: AI Engineer-Cyber Security Transformation (2 Locations | India)
 - Cigna: Medical Claims Review Senior Analyst - Cigna Healthcare (Bengaluru, India | India)
 - Cigna: Senior People Analytics Analyst - Cigna Healthcare (2 Locations | India)
