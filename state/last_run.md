@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-25 07:18 IST (45s)
-- Companies: 251 · jobs on boards: 14266 · new since last run: 3
+- Time: 2026-12-25 08:18 IST (46s)
+- Companies: 251 · jobs on boards: 14285 · new since last run: 2
 - Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -51,7 +51,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 31 | 2 |  |
 | Brown Brothers Harriman | ok | workday:https://bbh.wd5.myworkdayjobs.com/BBH | 84 | 0 |  |
 | BrowserStack | not found | - | 0 | 0 | tried browserstack[gh:404 lever:404/404 ashby:404 sr:200]; browserstackindia[gh:404 lever:404/404 ashby:404 sr:200]; browserstack-india[gh:404 lever:404/404 |
-| Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 20 | 0 |  |
+| Cadence | ok | workday:https://cadence.wd1.myworkdayjobs.com/External_Careers | 40 | 1 |  |
 | Capital One | ok | workday:https://capitalone.wd12.myworkdayjobs.com/Capital_One | 8 | 0 |  |
 | Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 3 | 1 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 28 | 0 |  |
@@ -225,7 +225,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 3 |  |
-| Stripe | ok | greenhouse:stripe | 723 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 722 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 0 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 27 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 123 | 0 |  |
@@ -295,6 +295,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Broadcom: IC Design Engineer (IND-Bangalore Electronic City - S1 | India)
 - Broadridge: SOX Compliance & ITGC Controls - Senior Financial Analyst (Bengaluru-EPIP Industrial Area | India)
 - Broadridge: Deployment / DevOps / Database Automation Engineer (2 Locations | India)
+- Cadence: Lead Product Engineer (BANGALORE | India)
 - Carelon Global Solutions (Elevance Health): Pega - Senior Software Engineer II - GR- 24795-38758-2- JR207670 (4 Locations | India)
 - Caterpillar: Senior IT Analyst Applications (WD Integrations Techno Functional Analyst) (Bangalore, Karnataka | India)
 - Caterpillar: Supplier Development Engineer (2 Locations | India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Chevron: Lead OT Cybersecurity Engineer (Bengaluru, Karnataka, India | India)
 - Chevron: Senior Risk Analyst (Bangalore, Karnataka, India | India)
 - Cigna: Quality Review and Audit Senior Representative - Cigna Healthcare (Bengaluru, India | India)
-- Cigna: Medical Claims Review Senior Analyst - Cigna Healthcare (Bengaluru, India | India)
