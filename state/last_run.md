@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-25 19:18 IST (50s)
-- Companies: 251 · jobs on boards: 14281 · new since last run: 0
+- Time: 2026-12-25 20:18 IST (49s)
+- Companies: 251 · jobs on boards: 14280 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 24 | 0 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 3 |  |
-| Samsara | ok | greenhouse:samsara | 309 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 308 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 47 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
