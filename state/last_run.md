@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-25 16:18 IST (47s)
-- Companies: 251 · jobs on boards: 14282 · new since last run: 1
+- Time: 2026-12-25 17:18 IST (47s)
+- Companies: 251 · jobs on boards: 14280 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -96,7 +96,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 1 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
 | Ethos | ok | greenhouse:ethoslife | 75 | 1 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 333 | 4 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 333 | 3 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 34 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 75 | 7 |  |
@@ -254,7 +254,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
-| Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 15 | 0 |  |
+| Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 13 | 0 |  |
 | Zepto | not found | - | 0 | 0 | tried zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; z |
 | Zeta | ok | lever:zeta | 31 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 107 | 0 |  |
