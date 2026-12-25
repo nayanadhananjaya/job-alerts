@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-25 15:18 IST (45s)
-- Companies: 251 · jobs on boards: 14283 · new since last run: 0
+- Time: 2026-12-25 16:18 IST (47s)
+- Companies: 251 · jobs on boards: 14282 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 18 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 6 | 1 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 563 | 5 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 563 | 4 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 31 | 1 |  |
@@ -136,7 +136,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 9 |  |
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 40 | 0 |  |
 | IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 35 | 0 |  |
-| JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 39 | 3 |  |
+| JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 3 |  |
 | Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 60 | 4 |  |
 | JPMorgan Chase | error | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | JumpCloud | ok | lever:jumpcloud | 29 | 0 |  |
@@ -191,7 +191,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 2 |  |
 | Paytm | ok | lever:paytm | 188 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 3 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 186 | 2 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 186 | 1 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 202 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
@@ -229,14 +229,14 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 0 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 26 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 123 | 0 |  |
-| Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 2 | 0 |  |
+| Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 3 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 4 |  |
 | Tekion | ok | ashby:tekion | 45 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 1 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 60 | 6 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 27 | 0 |  |
-| Tide | ok | greenhouse:tide | 84 | 0 |  |
+| Tide | ok | greenhouse:tide | 81 | 0 |  |
 | Toast | ok | greenhouse:toast | 307 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
