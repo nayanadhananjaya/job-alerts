@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-26 16:17 IST (42s)
-- Companies: 251 · jobs on boards: 14021 · new since last run: 0
+- Time: 2026-12-26 17:18 IST (45s)
+- Companies: 251 · jobs on boards: 14021 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 18 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 5 | 1 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 4 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 2 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 31 | 0 |  |
@@ -95,7 +95,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 0 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
-| Ethos | ok | greenhouse:ethoslife | 75 | 1 |  |
+| Ethos | ok | greenhouse:ethoslife | 75 | 0 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 3 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 34 | 0 |  |
@@ -228,7 +228,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Stripe | ok | greenhouse:stripe | 721 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 0 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 26 | 0 |  |
-| Swiggy | ok | smartrecruiters:swiggy | 120 | 0 |  |
+| Swiggy | ok | smartrecruiters:swiggy | 121 | 0 |  |
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 3 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 3 |  |
@@ -237,7 +237,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 4 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 24 | 0 |  |
 | Tide | ok | greenhouse:tide | 81 | 0 |  |
-| Toast | ok | greenhouse:toast | 308 | 0 |  |
+| Toast | ok | greenhouse:toast | 307 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
 | Twilio | ok | greenhouse:twilio | 111 | 0 |  |
@@ -282,7 +282,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Boeing: Experienced Software Application QA/Tester - Java Full Stack (IND - Bangalore, India | India)
 - Bosch (BGSW & Bosch India): BGSW_SAP_Controlling_Consultant (bangalore, India)
 - Bosch (BGSW & Bosch India): HR Service Delivery Specialist_MPIN (Bengaluru, KA, India)
-- Bosch (BGSW & Bosch India): BGSW_2026_SME_SD_Consultant (bangalore, India)
 - Broadcom: Solutions Engineer Management (India, Delhi, Remote) (2 Locations | India)
 - Cadence: Lead Product Engineer (BANGALORE | India)
 - Caterpillar: Senior IT Analyst Applications (WD Integrations Techno Functional Analyst) (Bangalore, Karnataka | India)
@@ -304,3 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Danaher: Compliance Auditing & Monitoring Analyst (2 Locations | India)
 - dentsu: Senior Business Analyst (Bangalore | India)
 - Diageo: Senior Analyst-Contract Investment Management (Bangalore, India | India)
+- Diageo: Process Analyst, Commercial Experience (Bangalore, India | India)
