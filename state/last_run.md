@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-26 07:18 IST (47s)
-- Companies: 251 · jobs on boards: 14231 · new since last run: 2
+- Time: 2026-12-26 08:18 IST (47s)
+- Companies: 251 · jobs on boards: 14229 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -174,7 +174,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Myntra | not found | - | 0 | 0 | tried myntra[gh:404 lever:404/404 ashby:404 sr:200]; myntraindia[gh:404 lever:404/404 ashby:404 sr:200]; myntra-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Nasdaq | ok | workday:https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site | 2 | 0 |  |
 | Navi Technologies | ok | ashby:navi | 5 | 0 |  |
-| NetApp | ok | successfactors:https://jobs.netapp.com | 51 | 23 |  |
+| NetApp | ok | successfactors:https://jobs.netapp.com | 49 | 22 |  |
 | Netskope | ok | greenhouse:netskope | 132 | 0 |  |
 | Nike (Global Technology Center) | ok | workday:https://nike.wd1.myworkdayjobs.com/nke | 40 | 4 |  |
 | Nium | ok | lever:nium | 40 | 0 |  |
