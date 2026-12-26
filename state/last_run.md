@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-26 11:18 IST (45s)
-- Companies: 251 · jobs on boards: 14231 · new since last run: 3
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-26 12:18 IST (50s)
+- Companies: 251 · jobs on boards: 14229 · new since last run: 0
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -104,7 +104,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 6 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 12 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 1 |  |
-| First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 19 | 4 |  |
+| First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 17 | 3 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
 | Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 36 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 170 | 0 |  |
@@ -118,7 +118,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Glean | ok | greenhouse:gleanwork | 111 | 0 |  |
 | GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 40 | 7 |  |
 | Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Grab | ok | smartrecruiters:grab | 10 | 2 |  |
+| Grab | ok | smartrecruiters:grab | 10 | 1 |  |
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 18 | 0 |  |
 | Greenlight | ok | lever:greenlight | 9 | 0 |  |
 | Groww | ok | greenhouse:groww | 8 | 0 |  |
