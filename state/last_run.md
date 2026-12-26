@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-26 15:18 IST (45s)
-- Companies: 251 · jobs on boards: 14020 · new since last run: 1
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-26 16:17 IST (42s)
+- Companies: 251 · jobs on boards: 14021 · new since last run: 0
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -237,7 +237,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 4 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 24 | 0 |  |
 | Tide | ok | greenhouse:tide | 81 | 0 |  |
-| Toast | ok | greenhouse:toast | 307 | 0 |  |
+| Toast | ok | greenhouse:toast | 308 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
 | Twilio | ok | greenhouse:twilio | 111 | 0 |  |
