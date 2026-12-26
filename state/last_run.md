@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-26 17:18 IST (45s)
-- Companies: 251 · jobs on boards: 14021 · new since last run: 1
+- Time: 2026-12-26 18:18 IST (46s)
+- Companies: 251 · jobs on boards: 14020 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -27,7 +27,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Amgen | ok | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 40 | 0 |  |
 | Analog Devices | ok | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 40 | 0 |  |
 | Angel One | not found | - | 0 | 0 | tried angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angel |
-| Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 1 |  |
+| Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 2 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 13 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 42 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 6 | 1 |  |
@@ -139,7 +139,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 3 |  |
 | Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 40 | 2 |  |
 | JPMorgan Chase | error | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| JumpCloud | ok | lever:jumpcloud | 29 | 0 |  |
+| JumpCloud | ok | lever:jumpcloud | 28 | 0 |  |
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
 | KLA | ok | workday:https://kla.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
@@ -267,6 +267,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Agilent: Senior Global Compensation Analyst (4 Locations | India)
 - Agilent: Field Service Engineer (India-Bangalore | India)
 - Amadeus: Specialist-Information Security (Bangalore | India)
+- Applied Materials: Applications Development Engineer (2 Locations | India)
 - Applied Materials: Technical Product Support (TPS) Engineer III – (E3) (Bangalore,IND | India)
 - Assurant: Finance Systems Analyst (BlackLine + Reconciliations + Financial Close) (3 Locations | India)
 - athenahealth: Prompt Engineer (Bangalore - Whitefield India | India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Danaher: Compliance Auditing & Monitoring Analyst (2 Locations | India)
 - dentsu: Senior Business Analyst (Bangalore | India)
 - Diageo: Senior Analyst-Contract Investment Management (Bangalore, India | India)
-- Diageo: Process Analyst, Commercial Experience (Bangalore, India | India)
