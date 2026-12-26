@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-26 10:18 IST (45s)
-- Companies: 251 · jobs on boards: 14231 · new since last run: 2
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-26 11:18 IST (45s)
+- Companies: 251 · jobs on boards: 14231 · new since last run: 3
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 18 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 5 | 1 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 563 | 4 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 4 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 31 | 1 |  |
@@ -207,7 +207,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
 | Roche | ok | workday:https://roche.wd3.myworkdayjobs.com/roche-ext | 5 | 0 |  |
 | Rolls-Royce | ok | workday:https://rollsroyce.wd3.myworkdayjobs.com/professional | 40 | 0 |  |
-| RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 38 | 4 |  |
+| RTX (Collins, Pratt & Whitney) | ok | workday:https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway | 37 | 4 |  |
 | Rubrik | ok | greenhouse:rubrik | 234 | 0 |  |
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 2 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 3 |  |
@@ -281,9 +281,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Analyst Macro Product control (2 Locations | India)
 - Blackstone: Senior Software Engineer (Bangalore | India)
 - Boeing: Experienced Software Application QA/Tester - Java Full Stack (IND - Bangalore, India | India)
+- Bosch (BGSW & Bosch India): BGSW_SAP_Controlling_Consultant (bangalore, India)
 - Bosch (BGSW & Bosch India): HR Service Delivery Specialist_MPIN (Bengaluru, KA, India)
 - Bosch (BGSW & Bosch India): BGSW_2026_SME_SD_Consultant (bangalore, India)
-- Bosch (BGSW & Bosch India): BGSW_SAP_Sr.MM_Consultant (bengaluru, India)
 - Broadcom: Solutions Engineer Management (India, Delhi, Remote) (2 Locations | India)
 - Broadridge: SOX Compliance & ITGC Controls - Senior Financial Analyst (Bengaluru-EPIP Industrial Area | India)
 - Cadence: Lead Product Engineer (BANGALORE | India)
