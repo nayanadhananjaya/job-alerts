@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-27 17:18 IST (45s)
-- Companies: 251 · jobs on boards: 14129 · new since last run: 2
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-27 18:18 IST (52s)
+- Companies: 251 · jobs on boards: 14128 · new since last run: 2
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -56,7 +56,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Carelon Global Solutions (Elevance Health) | ok | workday:https://elevancehealth.wd1.myworkdayjobs.com/carelonglobal_in | 2 | 0 |  |
 | Carrier | ok | workday:https://carrier.wd5.myworkdayjobs.com/jobs | 24 | 0 |  |
 | Cars24 | ok | smartrecruiters:cars24 | 1 | 0 |  |
-| Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 1 |  |
+| Caterpillar | ok | workday:https://cat.wd5.myworkdayjobs.com/CaterpillarCareers | 40 | 2 |  |
 | Chargebee | not found | - | 0 | 0 | tried chargebee[gh:404 lever:404/404 ashby:404 sr:200]; chargebeeindia[gh:404 lever:404/404 ashby:404 sr:200]; chargebee-india[gh:404 lever:404/404 ashby:40 |
 | Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 17 | 1 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 11 | 0 |  |
@@ -259,7 +259,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 31 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 107 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 320 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 319 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 30 | 0 |  |
 
 ## Sample of open jobs that match your filters
@@ -278,6 +278,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Bosch (BGSW & Bosch India): BGSW_SAP_Controlling_Consultant (bangalore, India)
 - Bosch (BGSW & Bosch India): HR Service Delivery Specialist_MPIN (Bengaluru, KA, India)
 - Cadence: Lead Product Engineer (BANGALORE | India)
+- Caterpillar: Senior SRE Engineer-Production Support (2 Locations | India)
 - Caterpillar: Senior IT Analyst Applications (WD Integrations Techno Functional Analyst) (Bangalore, Karnataka | India)
 - Chevron: Machinery Engineer (Bengaluru, Karnataka, India | India)
 - Cigna: Quality Review and Audit Senior Representative - Cigna Healthcare (Bengaluru, India | India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Illumina: Staff Business Analyst(SAP EWM & Stock Room Management) (India - Bengaluru - Manyata | India)
 - Illumina: Staff PLM Ops Analyst (India - Bengaluru - Manyata | India)
 - Intel: PCB layout Engineer (India, Bangalore | India)
-- Intel: CPU Circuit Engineer (India, Bangalore | India)
