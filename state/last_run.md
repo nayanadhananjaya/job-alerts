@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-27 21:18 IST (56s)
-- Companies: 251 · jobs on boards: 14076 · new since last run: 0
+- Time: 2026-12-27 22:18 IST (49s)
+- Companies: 251 · jobs on boards: 14075 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 18 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 5 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 2 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 1 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 40 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 0 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 31 | 0 |  |
@@ -76,7 +76,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | CRED | ok | lever:cred | 15 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 34 | 1 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 3 |  |
-| Databricks | ok | greenhouse:databricks | 717 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 716 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 1 |  |
@@ -276,7 +276,6 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Barclays: Analyst - SP Product Control (2 Locations | India)
 - Blackstone: Senior Software Engineer (Bangalore | India)
 - Bosch (BGSW & Bosch India): BGSW_SAP_Controlling_Consultant (bangalore, India)
-- Bosch (BGSW & Bosch India): HR Service Delivery Specialist_MPIN (Bengaluru, KA, India)
 - Cadence: Lead Product Engineer (BANGALORE | India)
 - Caterpillar: Senior SRE Engineer-Production Support (2 Locations | India)
 - Caterpillar: Senior IT Analyst Applications (WD Integrations Techno Functional Analyst) (Bangalore, Karnataka | India)
@@ -304,3 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Illumina: Staff Business Analyst(SAP EWM & Stock Room Management) (India - Bengaluru - Manyata | India)
 - Illumina: Staff PLM Ops Analyst (India - Bengaluru - Manyata | India)
 - Intel: PCB layout Engineer (India, Bangalore | India)
+- Intel: CPU Circuit Engineer (India, Bangalore | India)
