@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-27 14:18 IST (45s)
-- Companies: 251 · jobs on boards: 14132 · new since last run: 0
+- Time: 2026-12-27 15:18 IST (46s)
+- Companies: 251 · jobs on boards: 14132 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -158,7 +158,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Medtronic | ok | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 40 | 0 |  |
 | Meesho | ok | lever:meesho | 63 | 0 |  |
 | Microchip | ok | workday:https://microchiphr.wd5.myworkdayjobs.com/External | 40 | 2 |  |
-| Micron | ok | workday:https://micron.wd1.myworkdayjobs.com/External | 40 | 2 |  |
+| Micron | ok | workday:https://micron.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | MillerKnoll | ok | workday:https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll | 24 | 0 |  |
 | Mindtickle | ok | lever:mindtickle | 17 | 0 |  |
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
@@ -197,11 +197,11 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Prodigal | ok | greenhouse:prodigal | 9 | 0 |  |
 | Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 70 | 0 |  |
-| Pure Storage | ok | greenhouse:purestorage | 455 | 0 |  |
+| Pure Storage | ok | greenhouse:purestorage | 456 | 0 |  |
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Rapido | not found | - | 0 | 0 | tried rapido[gh:404 lever:404/404 ashby:404 sr:200]; rapidoindia[gh:404 lever:404/404 ashby:404 sr:200]; rapido-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 20 | 0 |  |
+| Razorpay | ok | greenhouse:razorpaysoftwareprivatelimited | 19 | 0 |  |
 | RELX (LexisNexis, Elsevier) | ok | workday:https://relx.wd3.myworkdayjobs.com/relx | 20 | 0 |  |
 | Revantage (Blackstone) | ok | workday:https://revantage.wd1.myworkdayjobs.com/Revantage | 40 | 3 |  |
 | Rippling | not found | - | 0 | 0 | tried rippling[gh:404 lever:404/404 ashby:404 sr:200]; ripplingindia[gh:404 lever:404/404 ashby:404 sr:200]; rippling-india[gh:404 lever:404/404 ashby:404 s |
@@ -290,9 +290,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Danaher: Compliance Auditing & Monitoring Analyst (2 Locations | India)
 - dentsu: Senior Business Analyst (Bangalore | India)
 - Diageo: Senior Analyst-Contract Investment Management (Bangalore, India | India)
-- ExxonMobil: Network Engineer (Site Reliability Engineer) (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: Safety & Risk Specialist (Bangalore, KA, IN, 560066 | India)
-- ExxonMobil: HPC System Engineer (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Network Engineer (Site Reliability Engineer) (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Civil/Structural Integrity Engineer (Bangalore, KA, IN, 560066 | India)
 - GE Aerospace: Advanced Lead Engineer - Structures (Bengaluru | India)
 - GE HealthCare: Senior Systems Test Engineer – Digital & Mobile Healthcare Applications (Bengaluru | India)
 - GE Vernova: Lead Engineer - Operations & Maintenance Manuals (2 Locations | India)
