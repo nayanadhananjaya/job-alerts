@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-27 20:18 IST (49s)
-- Companies: 251 · jobs on boards: 14076 · new since last run: 1
+- Time: 2026-12-27 21:11 IST (49s)
+- Companies: 251 · jobs on boards: 14076 · new since last run: 3
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -30,7 +30,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 2 |  |
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 14 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 42 | 0 |  |
-| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 6 | 0 |  |
+| Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 5 | 0 |  |
 | AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 20 | 0 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 31 | 1 |  |
 | Atlan | ok | ashby:atlan | 6 | 0 |  |
@@ -225,7 +225,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 1 |  |
-| Stripe | ok | greenhouse:stripe | 721 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 722 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 0 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 26 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 121 | 0 |  |
