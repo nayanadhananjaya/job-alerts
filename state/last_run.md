@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-27 00:18 IST (88s)
-- Companies: 251 · jobs on boards: 14111 · new since last run: 100
+- Time: 2026-12-27 07:18 IST (43s)
+- Companies: 251 · jobs on boards: 14088 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -28,7 +28,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Analog Devices | ok | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 40 | 0 |  |
 | Angel One | not found | - | 0 | 0 | tried angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angel |
 | Applied Materials | ok | workday:https://amat.wd1.myworkdayjobs.com/External | 40 | 2 |  |
-| Arcana Analytics | ok | greenhouse:arcanaanalytics | 13 | 0 |  |
+| Arcana Analytics | ok | greenhouse:arcanaanalytics | 14 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 42 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 6 | 1 |  |
 | AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 20 | 0 |  |
@@ -63,7 +63,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 3 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 13 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 0 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 542 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 541 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 15 | 0 |  |
 | Coinbase | ok | greenhouse:coinbase | 214 | 0 |  |
@@ -99,7 +99,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 3 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 34 | 0 |  |
-| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 7 |  |
+| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 5 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 6 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 10 | 0 |  |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 3 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 20 | 0 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 2 |  |
-| Samsara | ok | greenhouse:samsara | 312 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 314 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 47 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
@@ -233,7 +233,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 3 |  |
 | Tekion | ok | ashby:tekion | 45 | 0 |  |
-| Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
+| Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 25 | 0 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 4 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 24 | 0 |  |
 | Tide | ok | greenhouse:tide | 81 | 0 |  |
