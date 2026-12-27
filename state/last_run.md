@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-27 16:18 IST (51s)
-- Companies: 251 · jobs on boards: 14132 · new since last run: 0
+- Time: 2026-12-27 17:18 IST (45s)
+- Companies: 251 · jobs on boards: 14129 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -177,7 +177,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | NetApp | ok | successfactors:https://jobs.netapp.com | 49 | 22 |  |
 | Netskope | ok | greenhouse:netskope | 131 | 0 |  |
 | Nike (Global Technology Center) | ok | workday:https://nike.wd1.myworkdayjobs.com/nke | 40 | 2 |  |
-| Nium | ok | lever:nium | 40 | 0 |  |
+| Nium | ok | lever:nium | 41 | 0 |  |
 | Nokia | ok | oracle:https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/Candid | 50 | 0 |  |
 | Northern Trust | ok | workday:https://ntrs.wd1.myworkdayjobs.com/northerntrust | 40 | 0 |  |
 | Novartis | ok | workday:https://novartis.wd3.myworkdayjobs.com/Novartis_Careers | 40 | 0 |  |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 0 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 20 | 0 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 0 |  |
-| Samsara | ok | greenhouse:samsara | 324 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 320 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 47 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
