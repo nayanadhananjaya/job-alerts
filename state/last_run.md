@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-28 17:18 IST (47s)
-- Companies: 251 · jobs on boards: 14035 · new since last run: 31
-- Passed keyword+location filter: 4 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-28 18:18 IST (51s)
+- Companies: 251 · jobs on boards: 14040 · new since last run: 22
+- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -23,7 +23,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | AlphaGrep | not found | - | 0 | 0 | tried alphagrep[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepindia[gh:404 lever:404/404 ashby:404 sr:200]; alphagrep-india[gh:404 lever:404/404 ashby:40 |
 | Altera | ok | workday:https://altera.wd1.myworkdayjobs.com/Altera | 20 | 0 |  |
 | Amadeus | ok | workday:https://amadeus.wd502.myworkdayjobs.com/jobs | 8 | 0 |  |
-| Ameriprise Financial | ok | workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise | 40 | 0 |  |
+| Ameriprise Financial | ok | workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise | 40 | 1 |  |
 | Amgen | ok | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 40 | 0 |  |
 | Analog Devices | ok | workday:https://analogdevices.wd1.myworkdayjobs.com/External | 40 | 0 |  |
 | Angel One | not found | - | 0 | 0 | tried angelone[gh:404 lever:404/404 ashby:404 sr:200]; angel-one[gh:404 lever:404/404 ashby:404 sr:200]; angel[gh:404 lever:404/404 ashby:404 sr:200]; angel |
@@ -96,15 +96,15 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 36 | 1 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
 | Ethos | ok | greenhouse:ethoslife | 75 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 332 | 1 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 333 | 1 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Experian | ok | smartrecruiters:Experian | 35 | 0 |  |
+| Experian | ok | smartrecruiters:Experian | 40 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 3 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 9 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
-| First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 18 | 1 |  |
+| First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 17 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
 | Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 30 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 170 | 0 |  |
@@ -125,7 +125,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 1 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 36 | 0 |  |
 | Hevo Data | ok | lever:hevodata | 39 | 0 |  |
-| Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 0 |  |
+| Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 1 |  |
 | HP | ok | workday:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite | 20 | 0 |  |
 | HPE | ok | workday:https://hpe.wd5.myworkdayjobs.com/Jobsathpe | 40 | 0 |  |
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
@@ -164,7 +164,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
 | Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
 | Mondelez | ok | workday:https://mdlz.wd3.myworkdayjobs.com/External | 40 | 0 |  |
-| MongoDB | ok | greenhouse:mongodb | 441 | 0 |  |
+| MongoDB | ok | greenhouse:mongodb | 440 | 0 |  |
 | MoonPay | ok | lever:moonpay | 21 | 0 |  |
 | Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 0 |  |
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 26 | 0 |  |
@@ -234,8 +234,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 2 |  |
 | Tekion | ok | ashby:tekion | 45 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 1 |  |
-| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 1 |  |
-| Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 18 | 0 |  |
+| Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 2 |  |
+| Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 19 | 0 |  |
 | Tide | ok | greenhouse:tide | 80 | 0 |  |
 | Toast | ok | greenhouse:toast | 305 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 89 | 0 |  |
@@ -266,6 +266,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 
 - 3M: Enterprise Supply Chain Network Analyst: (IN, BANGALORE | India)
 - 3M: Enterprise Supply Chain Project analyst (IN, BANGALORE | India)
+- Ameriprise Financial: Senior Devops Engineer (2 Locations | India)
 - Applied Materials: Technical Product Support (TPS) Engineer III – (E3) (Bangalore,IND | India)
 - Blackstone: Senior Software Engineer (Bangalore | India)
 - Bosch (BGSW & Bosch India): BGSW_SAP_Controlling_Consultant (bangalore, India)
@@ -292,6 +293,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - GE Vernova: Staff Software Engineer (Bengaluru | India)
 - GE Vernova: Software Engineer (Bengaluru | India)
 - GSK: Engineer II, Full Stack Engineer (2 Locations | India)
+- Hitachi: Procurement Specialist (2 Locations | India)
 - IQVIA: AI Engineer (2 Locations | India)
 - Lowe's: Analyst, Customer Insights (Bengaluru | India)
 - LSEG: Specialist  - Non Real Time Feeds Support (2 Locations | India)
@@ -302,5 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - NetApp: Endpoint Management Engineer (Bangalore, Karnataka, IN | India)
 - Northern Trust: Senior Analyst (Bangalore, India | India)
 - Northern Trust: Consultant, Control Testing (Bangalore, India | India)
-- Northern Trust: Associate Consultant (Bangalore, India | India)
-- Novartis: Senior Product Specialist (Karnataka | India)
