@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-29 14:18 IST (47s)
-- Companies: 251 · jobs on boards: 13877 · new since last run: 38
-- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-29 15:18 IST (53s)
+- Companies: 251 · jobs on boards: 13884 · new since last run: 32
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -31,7 +31,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Arcana Analytics | ok | greenhouse:arcanaanalytics | 14 | 0 |  |
 | Arcesium (D. E. Shaw) | ok | greenhouse:arcesiumllc | 44 | 0 |  |
 | Assurant | ok | workday:https://assurant.wd1.myworkdayjobs.com/Assurant_Careers | 5 | 0 |  |
-| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 22 | 0 |  |
+| AstraZeneca | ok | workday:https://astrazeneca.wd3.myworkdayjobs.com/Careers | 23 | 1 |  |
 | athenahealth | ok | workday:https://athenahealth.wd1.myworkdayjobs.com/External | 31 | 0 |  |
 | Atlan | ok | ashby:atlan | 6 | 0 |  |
 | Atlassian | not found | - | 0 | 0 | tried atlassian[gh:404 lever:404/404 ashby:404 sr:200]; atlassianindia[gh:404 lever:404/404 ashby:404 sr:200]; atlassian-india[gh:404 lever:404/404 ashby:40 |
@@ -69,14 +69,14 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 3 |  |
-| Commvault | ok | greenhouse:commvault | 52 | 0 |  |
+| Commvault | ok | greenhouse:commvault | 54 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 23 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 669 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 670 | 0 |  |
 | CRED | ok | lever:cred | 12 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 33 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 2 |  |
-| Databricks | ok | greenhouse:databricks | 696 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 695 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 2 |  |
@@ -93,12 +93,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Elastic | ok | greenhouse:elastic | 311 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
-| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 37 | 2 |  |
+| Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 38 | 3 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
 | Ethos | ok | greenhouse:ethoslife | 77 | 1 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 2 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Experian | ok | smartrecruiters:Experian | 40 | 0 |  |
+| Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 4 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
@@ -131,7 +131,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 20 | 0 |  |
 | INDmoney | not found | - | 0 | 0 | tried indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 s |
-| ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 169 | 0 |  |
+| ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 168 | 0 |  |
 | InMobi | ok | greenhouse:inmobi | 55 | 0 |  |
 | Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 20 | 0 |  |
@@ -143,7 +143,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Juspay | not found | - | 0 | 0 | tried juspay[gh:404 lever:404/404 ashby:404 sr:200]; juspayindia[gh:404 lever:404/404 ashby:404 sr:200]; juspay-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Kestra | ok | ashby:kestra | 1 | 0 |  |
 | KLA | ok | workday:https://kla.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
-| KnowBe4 | ok | greenhouse:knowbe4 | 70 | 0 |  |
+| KnowBe4 | ok | greenhouse:knowbe4 | 74 | 0 |  |
 | Kohl's | error | workday:https://kohls.wd1.myworkdayjobs.com/kohlscareers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 4 | 0 |  |
@@ -191,7 +191,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 2 |  |
 | Paytm | ok | lever:paytm | 187 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 0 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 186 | 2 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 187 | 2 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 202 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
@@ -269,6 +269,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Agilent: SLIMS Technical Consultant (2 Locations | India)
 - Altera: Physical Design Engineer (Bengaluru, Karnataka, India | India)
 - Ameriprise Financial: Senior Devops Engineer (2 Locations | India)
+- AstraZeneca: Medical Communication Specialist (India - Bangalore | India)
 - Bank of America: Info Security Controls Specialist II A (2 Locations | India)
 - Blackstone: Senior Software Engineer (Bangalore | India)
 - Broadcom: R&D Engineer IC Design (IND-Bangalore Electronic City - S1 | India)
@@ -291,6 +292,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Diageo: Senior Analyst- Pricing (Bangalore, India | India)
 - Diageo: Senior Analyst- Pricing (Bangalore, India | India)
 - Diageo: Senior Analyst-Contract Investment Management (Bangalore, India | India)
+- Empower: Lead Analyst Investment Reporting (KA Bangalore | India)
 - Empower: Senior Analyst Investment Reporting (KA Bangalore | India)
 - Empower: Senior Analyst Payroll (KA Bangalore | India)
 - Ethos: Quality Assurance Associate (Bangalore, India)
@@ -302,5 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - First Citizens Bank (India): Senior Analyst – Credit Analysis SBA (Bangalore, India | India)
 - GE HealthCare: Graduate Engineer Trainee (Bengaluru | India)
 - GE HealthCare: Graduate Engineer Trainee (Bengaluru | India)
-- GE Vernova: Staff Software Engineer (Bengaluru | India)
-- GE Vernova: Software Engineer (Bengaluru | India)
