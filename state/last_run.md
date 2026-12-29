@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-29 09:18 IST (47s)
-- Companies: 251 · jobs on boards: 13996 · new since last run: 7
+- Time: 2026-12-29 10:18 IST (46s)
+- Companies: 251 · jobs on boards: 13995 · new since last run: 5
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -68,7 +68,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 14 | 1 |  |
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
-| Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 2 |  |
+| Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 3 |  |
 | Commvault | ok | greenhouse:commvault | 52 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 23 | 0 |  |
@@ -111,7 +111,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
 | Gartner | ok | workday:https://gartner.wd5.myworkdayjobs.com/EXT | 31 | 0 |  |
-| GE Aerospace | ok | workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite | 9 | 0 |  |
+| GE Aerospace | ok | workday:https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite | 10 | 0 |  |
 | GE HealthCare | ok | workday:https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite | 40 | 2 |  |
 | GE Vernova | ok | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite | 40 | 2 |  |
 | General Motors (GM TCI) | ok | workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | 4 | 0 |  |
@@ -147,7 +147,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Kohl's | error | workday:https://kohls.wd1.myworkdayjobs.com/kohlscareers | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Lenskart | not found | - | 0 | 0 | tried lenskart[gh:404 lever:404/404 ashby:404 sr:200]; lenskartindia[gh:404 lever:404/404 ashby:404 sr:200]; lenskart-india[gh:404 lever:404/404 ashby:404 s |
 | LexisNexis Risk Solutions | ok | workday:https://relx.wd3.myworkdayjobs.com/RiskSolutions | 4 | 0 |  |
-| Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 33 | 0 |  |
+| Lowe's | ok | workday:https://lowes.wd5.myworkdayjobs.com/LWS_External_CS | 32 | 0 |  |
 | LSEG | ok | workday:https://lseg.wd3.myworkdayjobs.com/Careers | 40 | 2 |  |
 | Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 60 | 1 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 40 | 0 |  |
@@ -191,7 +191,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 2 |  |
 | Paytm | ok | lever:paytm | 187 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 0 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 187 | 2 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 188 | 2 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 202 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
@@ -215,7 +215,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 0 |  |
 | Samsara | ok | greenhouse:samsara | 317 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
-| Sarvam AI | ok | ashby:sarvam | 50 | 0 |  |
+| Sarvam AI | ok | ashby:sarvam | 48 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
 | ShareChat | not found | - | 0 | 0 | tried sharechat[gh:404 lever:404/404 ashby:404 sr:200]; sharechatindia[gh:404 lever:404/404 ashby:404 sr:200]; sharechat-india[gh:404 lever:404/404 ashby:40 |
 | Shell | ok | workday:https://shell.wd3.myworkdayjobs.com/ShellCareers | 6 | 0 |  |
@@ -231,7 +231,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Swiggy | ok | smartrecruiters:swiggy | 123 | 0 |  |
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 2 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 0 |  |
+| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 1 |  |
 | Tekion | ok | ashby:tekion | 43 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 3 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 2 |  |
@@ -280,6 +280,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Cisco: Senior Performance Engineer - AI Tools, AWS, CI/CD - 7+ yrs (Bangalore, India | India)
 - Cisco: Software Engineer – AI Developer Tools - 7+ yrs (Bangalore, India | India)
 - CME Group: Sr Platform Engineer (Bangalore - Bagmane Tridib | India)
+- Commonwealth Bank (CBA India): Data Engineer (Bangalore - Manyata Tech Park Road | India)
 - Commonwealth Bank (CBA India): Associate Analyst (Bangalore - Manyata Tech Park Road | India)
 - Commonwealth Bank (CBA India): Senior Data Engineer (Bangalore - Manyata Tech Park Road | India)
 - Danaher: Technical Support Specialist (Bengaluru, India | India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - IQVIA: AI Engineer (2 Locations | India)
 - LSEG: Specialist  - Non Real Time Feeds Support (2 Locations | India)
 - LSEG: Senior Content Analyst (2 Locations | India)
-- Maersk: Talent Acquisition Specialist (2 Locations | India)
