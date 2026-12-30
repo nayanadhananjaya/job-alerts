@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-30 21:22 IST (49s)
-- Companies: 251 · jobs on boards: 13823 · new since last run: 8
-- Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-30 22:07 IST (122s)
+- Companies: 251 · jobs on boards: 13818 · new since last run: 6
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -12,7 +12,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 |---|---|---|---|---|---|
 | 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 40 | 2 |  |
 | AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 38 | 0 |  |
-| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 40 | 0 |  |
+| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 39 | 0 |  |
 | AbbVie | ok | smartrecruiters:AbbVie | 38 | 0 |  |
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 20 | 0 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 1 |  |
@@ -45,7 +45,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Blackstone | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers | 19 | 1 |  |
 | Blackstone Technology (India) | ok | workday:https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology | 10 | 0 |  |
 | Boeing | ok | workday:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS | 4 | 0 |  |
-| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 564 | 0 |  |
+| Bosch (BGSW & Bosch India) | ok | smartrecruiters:BoschGroup | 563 | 0 |  |
 | Bristol Myers Squibb | ok | workday:https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS | 20 | 0 |  |
 | Broadcom | ok | workday:https://broadcom.wd1.myworkdayjobs.com/External_Career | 40 | 1 |  |
 | Broadridge | ok | workday:https://broadridge.wd5.myworkdayjobs.com/Careers | 20 | 0 |  |
@@ -71,12 +71,12 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 2 |  |
 | Commvault | ok | greenhouse:commvault | 53 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
-| Couchbase | ok | greenhouse:couchbaseinc | 22 | 0 |  |
+| Couchbase | ok | greenhouse:couchbaseinc | 23 | 0 |  |
 | Coupang | ok | greenhouse:coupang | 674 | 0 |  |
 | CRED | ok | lever:cred | 12 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 35 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 2 |  |
-| Databricks | ok | greenhouse:databricks | 685 | 0 |  |
+| Databricks | ok | greenhouse:databricks | 684 | 0 |  |
 | Delhivery | not found | - | 0 | 0 | tried delhivery[gh:404 lever:404/404 ashby:404 sr:200]; delhiveryindia[gh:404 lever:404/404 ashby:404 sr:200]; delhivery-india[gh:404 lever:404/404 ashby:40 |
 | Dell | error | workday:https://dell.wd1.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | dentsu | ok | workday:https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL | 40 | 1 |  |
@@ -102,7 +102,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 7 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
-| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 13 | 0 |  |
+| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 12 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 15 | 0 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
@@ -212,7 +212,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global | ok | workday:https://spgi.wd5.myworkdayjobs.com/SPGI_Careers | 40 | 1 |  |
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 1 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 20 | 0 |  |
-| Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 0 |  |
+| Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
 | Samsara | ok | greenhouse:samsara | 313 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 48 | 0 |  |
@@ -236,8 +236,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 1 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 2 |  |
 | Thomson Reuters | ok | workday:https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_S | 16 | 0 |  |
-| Tide | ok | greenhouse:tide | 77 | 0 |  |
-| Toast | ok | greenhouse:toast | 294 | 0 |  |
+| Tide | ok | greenhouse:tide | 76 | 0 |  |
+| Toast | ok | greenhouse:toast | 293 | 0 |  |
 | Tower Research Capital | ok | greenhouse:towerresearchcapital | 87 | 0 |  |
 | TransUnion | ok | workday:https://transunion.wd5.myworkdayjobs.com/TransUnion | 7 | 0 |  |
 | Twilio | ok | greenhouse:twilio | 111 | 0 |  |
@@ -250,7 +250,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 6 |  |
 | Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 5 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 88 | 0 |  |
-| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 10 |  |
+| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 40 | 11 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
