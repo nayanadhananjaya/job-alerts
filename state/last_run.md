@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2026-12-30 07:18 IST (53s)
-- Companies: 251 · jobs on boards: 13849 · new since last run: 26
-- Passed keyword+location filter: 3 · alerted: 0 · waiting to be scored: 0
+- Time: 2026-12-30 08:18 IST (49s)
+- Companies: 251 · jobs on boards: 13849 · new since last run: 1
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -69,10 +69,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 40 | 2 |  |
-| Commvault | ok | greenhouse:commvault | 55 | 0 |  |
+| Commvault | ok | greenhouse:commvault | 54 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 23 | 0 |  |
-| Coupang | ok | greenhouse:coupang | 673 | 0 |  |
+| Coupang | ok | greenhouse:coupang | 674 | 0 |  |
 | CRED | ok | lever:cred | 12 | 0 |  |
 | CrowdStrike | ok | workday:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers | 33 | 0 |  |
 | Danaher | ok | workday:https://danaher.wd1.myworkdayjobs.com/DanaherJobs | 40 | 2 |  |
