@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-30 22:18 IST (50s)
-- Companies: 251 · jobs on boards: 13820 · new since last run: 1
+- Time: 2026-12-30 23:18 IST (50s)
+- Companies: 251 · jobs on boards: 13819 · new since last run: 8
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -63,7 +63,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 3 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 3 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 0 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 535 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 534 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 12 | 1 |  |
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
@@ -131,7 +131,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | HSBC | error | workday:https://hsbc.wd3.myworkdayjobs.com/external | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Illumina | ok | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers | 20 | 0 |  |
 | INDmoney | not found | - | 0 | 0 | tried indmoney[gh:404 lever:404/404 ashby:404 sr:200]; indmoneyindia[gh:404 lever:404/404 ashby:404 sr:200]; indmoney-india[gh:404 lever:404/404 ashby:404 s |
-| ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 170 | 0 |  |
+| ING (Hub India) | ok | workday:https://ing.wd3.myworkdayjobs.com/ICSGBLCOR | 169 | 0 |  |
 | InMobi | ok | greenhouse:inmobi | 55 | 0 |  |
 | Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 2 |  |
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 20 | 0 |  |
@@ -164,7 +164,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
 | Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
 | Mondelez | ok | workday:https://mdlz.wd3.myworkdayjobs.com/External | 40 | 0 |  |
-| MongoDB | ok | greenhouse:mongodb | 431 | 0 |  |
+| MongoDB | ok | greenhouse:mongodb | 432 | 0 |  |
 | MoonPay | ok | lever:moonpay | 21 | 0 |  |
 | Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 0 |  |
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 20 | 0 |  |
@@ -187,7 +187,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Observe.AI | ok | greenhouse:observeai | 6 | 0 |  |
 | Okta | ok | greenhouse:okta | 307 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 52 | 0 |  |
+| Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 10 |  |
 | Paytm | ok | lever:paytm | 187 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 40 | 0 |  |
@@ -257,9 +257,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 13 | 0 |  |
 | Zepto | not found | - | 0 | 0 | tried zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; z |
 | Zeta | ok | lever:zeta | 31 | 0 |  |
-| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 94 | 0 |  |
+| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 95 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 312 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 310 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 30 | 0 |  |
 
 ## Sample of open jobs that match your filters
