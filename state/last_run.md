@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2026-12-31 22:19 IST (45s)
-- Companies: 251 · jobs on boards: 13615 · new since last run: 0
+- Time: 2026-12-31 23:18 IST (48s)
+- Companies: 251 · jobs on boards: 13621 · new since last run: 5
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -95,7 +95,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 27 | 5 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
-| Ethos | ok | greenhouse:ethoslife | 76 | 1 |  |
+| Ethos | ok | greenhouse:ethoslife | 76 | 0 |  |
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 5 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
@@ -187,7 +187,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Observe.AI | ok | greenhouse:observeai | 6 | 0 |  |
 | Okta | ok | greenhouse:okta | 307 | 0 |  |
 | Oracle | ok | oracle:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
-| Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
+| Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 54 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 8 |  |
 | Paytm | ok | lever:paytm | 189 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 39 | 0 |  |
@@ -196,7 +196,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Point72 | ok | greenhouse:point72 | 200 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Prodigal | ok | greenhouse:prodigal | 9 | 0 |  |
-| Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 72 | 0 |  |
+| Prudential Financial | ok | workday:https://pru.wd5.myworkdayjobs.com/Careers | 73 | 0 |  |
 | Pure Storage | ok | greenhouse:purestorage | 451 | 0 |  |
 | Quadeye | not found | - | 0 | 0 | tried quadeye[gh:404 lever:404/404 ashby:404 sr:200]; quadeyeindia[gh:404 lever:404/404 ashby:404 sr:200]; quadeye-india[gh:404 lever:404/404 ashby:404 sr:2 |
 | Qualcomm | error | workday:https://qualcomm.wd5.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
@@ -257,7 +257,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 13 | 0 |  |
 | Zepto | not found | - | 0 | 0 | tried zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; z |
 | Zeta | ok | lever:zeta | 31 | 0 |  |
-| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 98 | 0 |  |
+| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 102 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Zscaler | ok | greenhouse:zscaler | 303 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 30 | 0 |  |
