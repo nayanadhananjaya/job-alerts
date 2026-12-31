@@ -1,6 +1,6 @@
 # Last run
 
-- Time: 2026-12-31 17:18 IST (74s)
+- Time: 2026-12-31 18:18 IST (45s)
 - Companies: 251 · jobs on boards: 13596 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
@@ -63,7 +63,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 3 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 6 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 0 |  |
-| Cloudflare | ok | greenhouse:cloudflare | 533 | 0 |  |
+| Cloudflare | ok | greenhouse:cloudflare | 531 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 12 | 1 |  |
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
@@ -90,7 +90,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Druva | ok | greenhouse:druva | 19 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 78 | 0 |  |
 | eBay | ok | workday:https://ebay.wd5.myworkdayjobs.com/apply | 40 | 0 |  |
-| Elastic | ok | greenhouse:elastic | 295 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 294 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 27 | 5 |  |
@@ -102,7 +102,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 7 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
-| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 7 | 0 |  |
+| Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 8 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 16 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
@@ -122,7 +122,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Graviton Research Capital | ok | greenhouse:gravitonresearchcapital | 16 | 0 |  |
 | Greenlight | ok | lever:greenlight | 9 | 0 |  |
 | Groww | ok | greenhouse:groww | 9 | 0 |  |
-| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 3 |  |
+| GSK | ok | workday:https://gsk.wd5.myworkdayjobs.com/GSKCareers | 40 | 4 |  |
 | Haleon | ok | workday:https://gsknch.wd3.myworkdayjobs.com/GSKCareers | 22 | 0 |  |
 | Hevo Data | ok | lever:hevodata | 38 | 0 |  |
 | Hitachi | ok | workday:https://hitachi.wd1.myworkdayjobs.com/hitachi | 40 | 1 |  |
@@ -190,7 +190,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Papa Johns | ok | workday:https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers | 53 | 0 |  |
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 8 |  |
 | Paytm | ok | lever:paytm | 189 | 0 |  |
-| Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 38 | 0 |  |
+| Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 39 | 0 |  |
 | PhonePe | ok | smartrecruiters:PHONEPELIMITED | 186 | 0 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 200 | 0 |  |
@@ -231,7 +231,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Swiggy | ok | smartrecruiters:swiggy | 121 | 1 |  |
 | Synchrony | ok | workday:https://synchronyfinancial.wd5.myworkdayjobs.com/careers | 1 | 0 |  |
 | Takeda | error | workday:https://takeda.wd3.myworkdayjobs.com/External | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
-| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 39 | 1 |  |
+| Target | ok | workday:https://target.wd5.myworkdayjobs.com/targetcareers | 40 | 1 |  |
 | Tekion | ok | ashby:tekion | 44 | 0 |  |
 | Texas Instruments | ok | oracle:https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Thermo Fisher Scientific | ok | workday:https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers | 40 | 4 |  |
