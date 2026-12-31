@@ -25925,6 +25925,7 @@
  "workday:pru/Careers:R-125277": "2026-12-05",
  "workday:pru/Careers:R-125280": "2026-12-05",
  "workday:pru/Careers:R-125286": "2026-12-05",
+ "workday:pru/Careers:R-125310": "2026-12-31",
  "workday:pru/Careers:R-125311": "2026-12-05",
  "workday:pru/Careers:R-125312": "2026-12-05",
  "workday:pru/Careers:R-125314": "2026-12-05",
@@ -28896,5 +28897,7 @@
  "workday:zoetis/zoetis:JR00022468": "2026-12-24",
  "workday:zoetis/zoetis:JR00022470": "2026-12-28",
  "workday:zoetis/zoetis:JR00022476": "2026-12-30",
- "workday:zoetis/zoetis:JR00022487": "2026-12-30"
+ "workday:zoetis/zoetis:JR00022480": "2026-12-31",
+ "workday:zoetis/zoetis:JR00022487": "2026-12-30",
+ "workday:zoetis/zoetis:JR00022493": "2026-12-31"
 }
