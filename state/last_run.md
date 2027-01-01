@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-01 08:18 IST (48s)
-- Companies: 251 · jobs on boards: 13542 · new since last run: 1
+- Time: 2027-01-01 09:18 IST (47s)
+- Companies: 251 · jobs on boards: 13540 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -90,7 +90,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Druva | ok | greenhouse:druva | 19 | 0 |  |
 | Dun & Bradstreet | ok | lever:dnb | 78 | 0 |  |
 | eBay | ok | workday:https://ebay.wd5.myworkdayjobs.com/apply | 40 | 0 |  |
-| Elastic | ok | greenhouse:elastic | 294 | 0 |  |
+| Elastic | ok | greenhouse:elastic | 293 | 0 |  |
 | Eli Lilly | error | workday:https://lilly.wd5.myworkdayjobs.com/LLY | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Emergent | ok | greenhouse:emergentlabsinc | 22 | 0 |  |
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 26 | 5 |  |
@@ -164,7 +164,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | MiQ | ok | workday:https://miqdigital.wd3.myworkdayjobs.com/MiQ_Careers | 14 | 0 |  |
 | Mizuho | ok | workday:https://mizuhogroup.wd102.myworkdayjobs.com/External | 7 | 0 |  |
 | Mondelez | ok | workday:https://mdlz.wd3.myworkdayjobs.com/External | 40 | 0 |  |
-| MongoDB | ok | greenhouse:mongodb | 427 | 0 |  |
+| MongoDB | ok | greenhouse:mongodb | 426 | 0 |  |
 | MoonPay | ok | lever:moonpay | 21 | 0 |  |
 | Morgan Stanley | ok | workday:https://ms.wd5.myworkdayjobs.com/External | 40 | 0 |  |
 | Morningstar | ok | workday:https://morningstar.wd5.myworkdayjobs.com/morningstar | 20 | 0 |  |
