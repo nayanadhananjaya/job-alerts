@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-01 18:18 IST (51s)
-- Companies: 251 · jobs on boards: 13536 · new since last run: 1
+- Time: 2027-01-01 19:18 IST (50s)
+- Companies: 251 · jobs on boards: 13538 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -96,7 +96,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Empower | ok | workday:https://empower.wd12.myworkdayjobs.com/empower | 26 | 4 |  |
 | Equinix | ok | workday:https://equinix.wd1.myworkdayjobs.com/External | 14 | 0 |  |
 | Ethos | ok | greenhouse:ethoslife | 76 | 0 |  |
-| Eurofins | ok | smartrecruiters:Eurofins | 333 | 5 |  |
+| Eurofins | ok | smartrecruiters:Eurofins | 333 | 1 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
 | ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 9 |  |
@@ -135,7 +135,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | InMobi | ok | greenhouse:inmobi | 55 | 0 |  |
 | Intel | ok | workday:https://intel.wd1.myworkdayjobs.com/External | 40 | 1 |  |
 | Invesco | ok | workday:https://invesco.wd1.myworkdayjobs.com/IVZ | 20 | 0 |  |
-| IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 37 | 15 |  |
+| IQVIA | ok | workday:https://iqvia.wd1.myworkdayjobs.com/IQVIA | 38 | 15 |  |
 | JLL | ok | workday:https://jll.wd1.myworkdayjobs.com/jllcareers | 40 | 1 |  |
 | Johnson & Johnson | ok | workday:https://jj.wd5.myworkdayjobs.com/JJ | 40 | 0 |  |
 | JPMorgan Chase | ok | oracle:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/si | 75 | 0 |  |
@@ -191,7 +191,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | PayPal | ok | workday:https://paypal.wd1.myworkdayjobs.com/jobs | 40 | 6 |  |
 | Paytm | ok | lever:paytm | 189 | 0 |  |
 | Philips | ok | workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers | 38 | 0 |  |
-| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 186 | 0 |  |
+| PhonePe | ok | smartrecruiters:PHONEPELIMITED | 187 | 0 |  |
 | Pine Labs | ok | greenhouse:pine | 2 | 0 |  |
 | Point72 | ok | greenhouse:point72 | 200 | 0 |  |
 | Postman | not found | - | 0 | 0 | tried postman[gh:404 lever:404/404 ashby:404 sr:200]; postmanindia[gh:404 lever:404/404 ashby:404 sr:200]; postman-india[gh:404 lever:404/404 ashby:404 sr:2 |
@@ -297,10 +297,10 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Empower: Senior Engineer Automation Quality (KA Bangalore | India)
 - Empower: Senior Analyst Investment Reporting (KA Bangalore | India)
 - Eurofins: .Net Fullstack Engineer (Bengaluru, KA, India)
-- Eurofins: Sr. QA Test Engineer (Bengaluru, KA, India)
-- Eurofins: Automation Tester (Selenium/Playwright) (Bengaluru, KA, India)
 - ExxonMobil: Static Equipment Engineer-Pressure Vessel and Heat Exchanger (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: Analyzer Engineer (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: Reliability & Maintenance Engineer - Tanks (Bangalore, KA, IN, 560066 | India)
 - First Citizens Bank (India): Associate - Banking Operations (Payment Perfecting) (Bangalore, India | India)
 - GE Vernova: Staff Software Engineer- C# Fullstack (2 Locations | India)
+- GE Vernova: Sr Staff Engineer - AI Engineering (2 Locations | India)
+- GE Vernova: Lead Engineer - AI Engineering (Bengaluru | India)
