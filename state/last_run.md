@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-01 14:18 IST (44s)
-- Companies: 251 · jobs on boards: 13536 · new since last run: 3
+- Time: 2027-01-01 15:18 IST (59s)
+- Companies: 251 · jobs on boards: 13537 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -99,14 +99,14 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 5 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
-| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 4 |  |
+| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 9 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 6 | 0 |  |
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 16 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 17 | 0 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 19 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 169 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
@@ -115,7 +115,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | GE HealthCare | ok | workday:https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite | 40 | 0 |  |
 | GE Vernova | ok | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite | 40 | 3 |  |
 | General Motors (GM TCI) | ok | workday:https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | 2 | 0 |  |
-| Glean | ok | greenhouse:gleanwork | 112 | 0 |  |
+| Glean | ok | greenhouse:gleanwork | 111 | 0 |  |
 | GlobalFoundries | ok | workday:https://globalfoundries.wd1.myworkdayjobs.com/External | 20 | 0 |  |
 | Goldman Sachs | ok | oracle:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/e | 50 | 0 |  |
 | Grab | ok | smartrecruiters:grab | 10 | 0 |  |
@@ -299,8 +299,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Eurofins: .Net Fullstack Engineer (Bengaluru, KA, India)
 - Eurofins: Sr. QA Test Engineer (Bengaluru, KA, India)
 - Eurofins: Automation Tester (Selenium/Playwright) (Bengaluru, KA, India)
-- ExxonMobil: Facilities Engineer - Advanced (Bangalore, KA, IN, 560066 | India)
-- ExxonMobil: Pipeline Integrity Engineer (Bangalore, KA, IN, 560066 | India)
-- ExxonMobil: Energy Component Analyst (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Static Equipment Engineer-Pressure Vessel and Heat Exchanger (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Analyzer Engineer (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Reliability & Maintenance Engineer - Tanks (Bangalore, KA, IN, 560066 | India)
 - First Citizens Bank (India): Associate - Banking Operations (Payment Perfecting) (Bangalore, India | India)
 - GE Vernova: Staff Software Engineer- C# Fullstack (2 Locations | India)
