@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2027-01-01 21:18 IST (53s)
-- Companies: 251 · jobs on boards: 13540 · new since last run: 0
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2027-01-01 22:18 IST (51s)
+- Companies: 251 · jobs on boards: 13539 · new since last run: 2
+- Passed keyword+location filter: 2 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -21,7 +21,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Airbus | ok | workday:https://ag.wd3.myworkdayjobs.com/Airbus | 20 | 0 |  |
 | Allstate | ok | workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers | 0 | 0 |  |
 | AlphaGrep | not found | - | 0 | 0 | tried alphagrep[gh:404 lever:404/404 ashby:404 sr:200]; alphagrepindia[gh:404 lever:404/404 ashby:404 sr:200]; alphagrep-india[gh:404 lever:404/404 ashby:40 |
-| Altera | ok | workday:https://altera.wd1.myworkdayjobs.com/Altera | 40 | 2 |  |
+| Altera | ok | workday:https://altera.wd1.myworkdayjobs.com/Altera | 40 | 4 |  |
 | Amadeus | ok | workday:https://amadeus.wd502.myworkdayjobs.com/jobs | 6 | 0 |  |
 | Ameriprise Financial | ok | workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise | 23 | 1 |  |
 | Amgen | ok | workday:https://amgen.wd1.myworkdayjobs.com/Careers | 20 | 0 |  |
@@ -106,7 +106,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 16 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 40 | 0 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 19 | 0 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 18 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 169 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
@@ -264,7 +264,8 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 
 ## Sample of open jobs that match your filters
 
-- Altera: Physical Design Engineer (Bengaluru, Karnataka, India | India)
+- Altera: Data Protection Senior Engineer (2 Locations | India)
+- Altera: IAM Senior Security Engineer (2 Locations | India)
 - Altera: Physical Design Engineer (Bengaluru, Karnataka, India | India)
 - Ameriprise Financial: Quality Analyst-PracSrc IND (2 Locations | India)
 - Applied Materials: Senior Data Engineer (Bangalore,IND | India)
@@ -303,4 +304,3 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - First Citizens Bank (India): Associate - Banking Operations (Payment Perfecting) (Bangalore, India | India)
 - GE Vernova: Staff Software Engineer- C# Fullstack (2 Locations | India)
 - GE Vernova: Sr Staff Engineer - AI Engineering (2 Locations | India)
-- GE Vernova: Lead Engineer - AI Engineering (Bengaluru | India)
