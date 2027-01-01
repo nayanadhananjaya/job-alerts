@@ -1,6 +1,6 @@
 # Last run
 
-- Time: 2027-01-01 15:18 IST (59s)
+- Time: 2027-01-01 16:18 IST (49s)
 - Companies: 251 · jobs on boards: 13537 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
