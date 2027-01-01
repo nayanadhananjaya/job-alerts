@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-01 17:18 IST (55s)
-- Companies: 251 · jobs on boards: 13536 · new since last run: 2
+- Time: 2027-01-01 18:18 IST (51s)
+- Companies: 251 · jobs on boards: 13536 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -12,7 +12,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 |---|---|---|---|---|---|
 | 3M | ok | workday:https://3m.wd1.myworkdayjobs.com/Search | 40 | 0 |  |
 | AB InBev (GCC India) | ok | workday:https://abinbev.wd1.myworkdayjobs.com/IND | 20 | 0 |  |
-| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 39 | 0 |  |
+| Abbott | ok | workday:https://abbott.wd5.myworkdayjobs.com/abbottcareers | 40 | 0 |  |
 | AbbVie | ok | smartrecruiters:AbbVie | 38 | 0 |  |
 | Adobe | ok | workday:https://adobe.wd5.myworkdayjobs.com/external_experienced | 40 | 0 |  |
 | Agilent | ok | workday:https://agilent.wd5.myworkdayjobs.com/Agilent_Careers | 40 | 0 |  |
@@ -69,7 +69,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 35 | 3 |  |
-| Commvault | ok | greenhouse:commvault | 51 | 0 |  |
+| Commvault | ok | greenhouse:commvault | 50 | 0 |  |
 | Confluent | ok | ashby:confluent | 0 | 0 |  |
 | Couchbase | ok | greenhouse:couchbaseinc | 23 | 0 |  |
 | Coupang | ok | greenhouse:coupang | 670 | 0 |  |
