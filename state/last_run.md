@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-01 10:18 IST (43s)
-- Companies: 251 · jobs on boards: 13540 · new since last run: 1
+- Time: 2027-01-01 11:18 IST (50s)
+- Companies: 251 · jobs on boards: 13538 · new since last run: 1
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -62,7 +62,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 11 | 0 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 3 |  |
 | Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 6 |  |
-| Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 0 |  |
+| Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 1 |  |
 | Cloudflare | ok | greenhouse:cloudflare | 531 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 12 | 1 |  |
@@ -152,7 +152,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Maersk | ok | workday:https://maersk.wd3.myworkdayjobs.com/Maersk_Careers | 60 | 1 |  |
 | Marvell | ok | workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers | 20 | 0 |  |
 | Mastercard | ok | workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | 40 | 0 |  |
-| McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 118 | 0 |  |
+| McKesson | ok | workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers | 117 | 0 |  |
 | Media.net | ok | smartrecruiters:medianet | 1 | 0 |  |
 | Medline | ok | workday:https://medline.wd5.myworkdayjobs.com/Medline | 40 | 0 |  |
 | Medtronic | ok | workday:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers | 20 | 0 |  |
@@ -257,7 +257,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 12 | 0 |  |
 | Zepto | not found | - | 0 | 0 | tried zepto[gh:404 lever:404/404 ashby:404 sr:200]; zeptoindia[gh:404 lever:404/404 ashby:404 sr:200]; zepto-india[gh:404 lever:404/404 ashby:404 sr:200]; z |
 | Zeta | ok | lever:zeta | 31 | 0 |  |
-| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 103 | 0 |  |
+| Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 102 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Zscaler | ok | greenhouse:zscaler | 303 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 30 | 0 |  |
@@ -292,6 +292,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Cisco: Data Engineer (Bangalore, India | India)
 - Cisco: Software Engineer – AI/ML (Bangalore, India | India)
 - Cisco: Software Engineer – AI/ML (Bangalore, India | India)
+- Citi: Data Analyst - SAS and SQL (Bangaluru Karnataka India | India)
 - CME Group: Sr Platform Engineer (Bangalore - Bagmane Tridib | India)
 - Commonwealth Bank (CBA India): Platform Engineer (Bangalore - Manyata Tech Park Road | India)
 - Commonwealth Bank (CBA India): Associate Analyst (Bangalore - Manyata Tech Park Road | India)
@@ -302,5 +303,4 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Deutsche Bank: Clearing and Settlement Analyst, NCT (Bangalore Velankani ISC | India)
 - Deutsche Bank: Clearing and Settlement Analyst, NCT (Bangalore Velankani ISC | India)
 - Deutsche Bank: Clearing and Settlement Analyst, NCT (Bangalore Velankani ISC | India)
-- Diageo: Senior Analyst- Pricing (Bangalore, India | India)
 - Diageo: Senior Analyst- Pricing (Bangalore, India | India)
