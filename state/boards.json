@@ -523,12 +523,12 @@
   "tenant": "aig"
  },
  "workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers": {
-  "checked": "2026-12-25T17:48:11.663481+00:00",
-  "how": "country",
+  "checked": "2027-01-01T18:47:59.346113+00:00",
+  "how": "cities",
   "ids": [
-   "c4f78be1a8f14da0ab49ce1162348a5e"
+   "bf1cc5a85e0b1002756cd20af6570000"
   ],
-  "param": "Country",
+  "param": "locations",
   "tenant": "allstate"
  },
  "workday:https://altera.wd1.myworkdayjobs.com/Altera": {
@@ -785,7 +785,7 @@
   "tenant": "capitalone"
  },
  "workday:https://carrier.wd5.myworkdayjobs.com/jobs": {
-  "checked": "2026-12-25T17:48:12.921302+00:00",
+  "checked": "2027-01-01T18:48:00.593224+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -933,7 +933,7 @@
   "tenant": "dowjones"
  },
  "workday:https://ebay.wd5.myworkdayjobs.com/apply": {
-  "checked": "2026-12-25T17:48:13.501955+00:00",
+  "checked": "2027-01-01T18:48:01.284808+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1081,7 +1081,7 @@
   "tenant": "generalmotors"
  },
  "workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite": {
-  "checked": "2026-12-25T17:48:10.233370+00:00",
+  "checked": "2027-01-01T18:47:56.738260+00:00",
   "how": "cities",
   "ids": [
    "864337d87169100160da8fd1c8d50000",
@@ -1089,20 +1089,15 @@
    "4bbb63dfb11f10016153612c2ede0000",
    "4bbb63dfb11f1001617002f4eab10000",
    "4bbb63dfb11f10016163533952a90000",
-   "4bbb63dfb11f10016167730b1df00000",
    "4bbb63dfb11f10016152765fd1960000",
    "4bbb63dfb11f1001616b542440cc0000",
-   "4bbb63dfb11f100161687df865180000",
-   "864337d87169100160e24c3ebcc30000",
    "864337d87169100160dadf1cc2120000",
    "e22d931a9cea10010899f780cf980000",
    "864337d87169100160d3d3000cda0000",
-   "4bbb63dfb11f1001615f3bbb5b420000",
    "4bbb63dfb11f10016169ecabe6350000",
    "4bbb63dfb11f100161668b0884700000",
    "4bbb63dfb11f10016161ed48ee6c0000",
-   "864337d87169100160de166a48f70000",
-   "adaad00e91c21000ef5287eaf1700000"
+   "864337d87169100160de166a48f70000"
   ],
   "param": "locations",
   "tenant": "gevernova"
@@ -1473,7 +1468,7 @@
   "tenant": "meredith"
  },
  "workday:https://microchiphr.wd5.myworkdayjobs.com/External": {
-  "checked": "2026-12-25T17:48:12.245610+00:00",
+  "checked": "2027-01-01T18:47:59.575787+00:00",
   "how": "country",
   "ids": [
    "c4f78be1a8f14da0ab49ce1162348a5e"
