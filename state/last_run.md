@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-02 22:18 IST (51s)
-- Companies: 251 · jobs on boards: 13405 · new since last run: 18
+- Time: 2027-01-02 23:18 IST (61s)
+- Companies: 251 · jobs on boards: 13405 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
