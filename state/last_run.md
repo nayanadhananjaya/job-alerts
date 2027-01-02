@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-02 00:18 IST (49s)
-- Companies: 251 · jobs on boards: 13502 · new since last run: 2
+- Time: 2027-01-02 07:18 IST (45s)
+- Companies: 251 · jobs on boards: 13506 · new since last run: 2
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -99,7 +99,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Eurofins | ok | smartrecruiters:Eurofins | 333 | 0 |  |
 | Expedia | error | workday:https://expedia.wd5.myworkdayjobs.com/search | 0 | 0 | RuntimeError: Workday 422: {'message': '', 'messageParams': {}} |
 | Experian | ok | smartrecruiters:Experian | 39 | 0 |  |
-| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 9 |  |
+| ExxonMobil | ok | successfactors:https://jobs.exxonmobil.com | 50 | 6 |  |
 | Fampay | ok | lever:fampay | 9 | 0 |  |
 | FICO | ok | workday:https://fico.wd1.myworkdayjobs.com/External | 7 | 0 |  |
 | Fidelity International | ok | workday:https://fil.wd3.myworkdayjobs.com/001 | 5 | 0 |  |
@@ -213,7 +213,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | S&P Global Mobility | ok | workday:https://mobility.wd503.myworkdayjobs.com/Mobility | 24 | 1 |  |
 | Sabre | ok | workday:https://sabre.wd1.myworkdayjobs.com/SabreJobs | 20 | 0 |  |
 | Salesforce | ok | workday:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | 40 | 1 |  |
-| Samsara | ok | greenhouse:samsara | 306 | 0 |  |
+| Samsara | ok | greenhouse:samsara | 311 | 0 |  |
 | Sanofi | ok | workday:https://sanofi.wd3.myworkdayjobs.com/SanofiCareers | 40 | 0 |  |
 | Sarvam AI | ok | ashby:sarvam | 48 | 0 |  |
 | ServiceNow | ok | smartrecruiters:ServiceNow | 1 | 0 |  |
@@ -225,7 +225,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Spinny | not found | - | 0 | 0 | tried spinny[gh:404 lever:404/404 ashby:404 sr:200]; spinnyindia[gh:404 lever:404/404 ashby:404 sr:200]; spinny-india[gh:404 lever:404/404 ashby:404 sr:200] |
 | Sprinklr | not found | - | 0 | 0 | tried sprinklr[gh:404 lever:404/404 ashby:404 sr:200]; sprinklrindia[gh:404 lever:404/404 ashby:404 sr:200]; sprinklr-india[gh:404 lever:404/404 ashby:404 s |
 | State Street | ok | workday:https://statestreet.wd1.myworkdayjobs.com/Global | 40 | 0 |  |
-| Stripe | ok | greenhouse:stripe | 717 | 0 |  |
+| Stripe | ok | greenhouse:stripe | 716 | 0 |  |
 | Stryker | ok | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers | 40 | 1 |  |
 | Sumo Logic | ok | greenhouse:sumologic | 27 | 0 |  |
 | Swiggy | ok | smartrecruiters:swiggy | 121 | 1 |  |
@@ -295,9 +295,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Empower: Lead Engineer Security (KA Bangalore | India)
 - Empower: Senior Engineer Automation Quality (KA Bangalore | India)
 - Empower: Senior Analyst Investment Reporting (KA Bangalore | India)
-- ExxonMobil: Static Equipment Engineer-Pressure Vessel and Heat Exchanger (Bangalore, KA, IN, 560066 | India)
-- ExxonMobil: Analyzer Engineer (Bangalore, KA, IN, 560066 | India)
 - ExxonMobil: Reliability & Maintenance Engineer - Tanks (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Instrumentation & Controls Engineer (Bangalore, KA, IN, 560066 | India)
+- ExxonMobil: Static Equipment Engineer-Pressure Vessel and Heat Exchanger (Bangalore, KA, IN, 560066 | India)
 - First Citizens Bank (India): Associate - Banking Operations (Payment Perfecting) (Bangalore, India | India)
 - GE Vernova: Staff Software Engineer- C# Fullstack (2 Locations | India)
 - GE Vernova: Sr Staff Engineer - AI Engineering (2 Locations | India)
