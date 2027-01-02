@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-02 08:18 IST (47s)
-- Companies: 251 · jobs on boards: 13506 · new since last run: 0
+- Time: 2027-01-02 09:18 IST (46s)
+- Companies: 251 · jobs on boards: 13505 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -66,7 +66,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Cloudflare | ok | greenhouse:cloudflare | 531 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
 | CME Group | ok | workday:https://cmegroup.wd1.myworkdayjobs.com/cme_careers | 12 | 0 |  |
-| Coinbase | ok | greenhouse:coinbase | 211 | 0 |  |
+| Coinbase | ok | greenhouse:coinbase | 210 | 0 |  |
 | CommerceIQ | ok | greenhouse:commerceiq | 14 | 0 |  |
 | Commonwealth Bank (CBA India) | ok | workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers | 34 | 2 |  |
 | Commvault | ok | greenhouse:commvault | 50 | 0 |  |
