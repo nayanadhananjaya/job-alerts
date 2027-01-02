@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2027-01-02 15:18 IST (50s)
-- Companies: 251 · jobs on boards: 13383 · new since last run: 0
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Time: 2027-01-02 16:18 IST (69s)
+- Companies: 251 · jobs on boards: 13385 · new since last run: 2
+- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -251,7 +251,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 1 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 88 | 0 |  |
 | Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 23 | 3 |  |
-| Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
+| Western Digital | ok | smartrecruiters:WesternDigital | 9 | 1 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
 | Workday | ok | workday:https://workday.wd5.myworkdayjobs.com/Workday | 12 | 0 |  |
