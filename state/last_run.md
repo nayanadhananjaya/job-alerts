@@ -1,7 +1,7 @@
 # Last run
 
-- Time: 2027-01-02 14:02 IST (61s)
-- Companies: 251 · jobs on boards: 13320 · new since last run: 0
+- Time: 2027-01-02 14:17 IST (45s)
+- Companies: 251 · jobs on boards: 13383 · new since last run: 0
 - Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
@@ -248,9 +248,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Urban Company | not found | - | 0 | 0 | tried urbancompany[gh:404 lever:404/404 ashby:404 sr:200]; urban-company[gh:404 lever:404/404 ashby:404 sr:200]; urban[gh:404 lever:404/404 ashby:404 sr:200 |
 | Viatris | ok | workday:https://viatris.wd5.myworkdayjobs.com/External | 92 | 0 |  |
 | Visa | ok | workday:https://visa.wd5.myworkdayjobs.com/Visa | 40 | 3 |  |
-| Walmart Global Tech | error | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 0 | 0 | RuntimeError: Workday 502: {'message': '', 'messageParams': {}} |
+| Walmart Global Tech | ok | workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal | 40 | 1 |  |
 | Warner Bros. Discovery | ok | workday:https://warnerbros.wd5.myworkdayjobs.com/global | 88 | 0 |  |
-| Wells Fargo | error | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 0 | 0 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Wells Fargo | ok | workday:https://wf.wd1.myworkdayjobs.com/WellsFargoJobs | 23 | 3 |  |
 | Western Digital | ok | smartrecruiters:WesternDigital | 7 | 0 |  |
 | Whatfix | ok | smartrecruiters:whatfix | 1 | 0 |  |
 | Wolters Kluwer | ok | workday:https://wk.wd3.myworkdayjobs.com/External | 40 | 0 |  |
