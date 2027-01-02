@@ -1,9 +1,9 @@
 # Last run
 
-- Time: 2027-01-02 18:17 IST (44s)
-- Companies: 251 · jobs on boards: 13387 · new since last run: 1
-- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
-- Groq: on · calls: 0 · tokens: 0 · paced: 0s
+- Time: 2027-01-02 19:18 IST (58s)
+- Companies: 251 · jobs on boards: 13387 · new since last run: 3
+- Passed keyword+location filter: 3 · alerted: 1 · waiting to be scored: 0
+- Groq: on · calls: 1 · tokens: 1215 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
 Status: **seeded** = first look, existing jobs recorded silently · **ok** = watching · **not found** = board not detected, add a workday/oracle URL in companies.yaml · **error** = see message
@@ -61,7 +61,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Chevron | ok | workday:https://chevron.wd5.myworkdayjobs.com/jobs | 6 | 0 |  |
 | Ciena | ok | workday:https://ciena.wd5.myworkdayjobs.com/Careers | 11 | 0 |  |
 | Cigna | ok | workday:https://cigna.wd5.myworkdayjobs.com/cignacareers | 40 | 2 |  |
-| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 4 |  |
+| Cisco | ok | workday:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers | 40 | 7 |  |
 | Citi | ok | workday:https://citi.wd5.myworkdayjobs.com/2 | 40 | 1 |  |
 | Cloudflare | ok | greenhouse:cloudflare | 531 | 0 |  |
 | CloudSEK | ok | greenhouse:cloudsek | 17 | 0 |  |
@@ -280,9 +280,9 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 - Caterpillar: Embedded Software Engineering Specialist (2 Locations | India)
 - Cigna: Oracle Fusion Implementation Lead Analyst (Bengaluru, India | India)
 - Cigna: Medical Claims Review Senior Analyst (Bengaluru, India | India)
-- Cisco: Data Engineer (Bangalore, India | India)
-- Cisco: Software Engineer – AI/ML (Bangalore, India | India)
-- Cisco: Software Engineer – AI/ML (Bangalore, India | India)
+- Cisco: Software Engineer in Test (Bangalore, India | India)
+- Cisco: Software Engineer (Bangalore, India | India)
+- Cisco: Site Reliability Engineer (Bangalore, India | India)
 - Citi: Data Analyst - SAS and SQL (Bangaluru Karnataka India | India)
 - Commonwealth Bank (CBA India): Platform Engineer (Bangalore - Manyata Tech Park Road | India)
 - Deutsche Bank: Clearing and Settlement Analyst, NCT (Bangalore Velankani ISC | India)
