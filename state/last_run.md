@@ -1,8 +1,8 @@
 # Last run
 
-- Time: 2027-01-02 16:18 IST (69s)
-- Companies: 251 · jobs on boards: 13385 · new since last run: 2
-- Passed keyword+location filter: 1 · alerted: 0 · waiting to be scored: 0
+- Time: 2027-01-02 17:18 IST (46s)
+- Companies: 251 · jobs on boards: 13387 · new since last run: 1
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
 - Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
@@ -106,7 +106,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Fidelity Investments | ok | workday:https://fmr.wd1.myworkdayjobs.com/FidelityCareers | 7 | 0 |  |
 | First Citizens Bank (India) | ok | workday:https://svb.wd5.myworkdayjobs.com/firstcitizensindia | 16 | 1 |  |
 | FIS | ok | workday:https://fis.wd5.myworkdayjobs.com/SearchJobs | 20 | 0 |  |
-| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 17 | 0 |  |
+| Fiserv | ok | workday:https://fiserv.wd5.myworkdayjobs.com/EXT | 18 | 0 |  |
 | Fivetran | ok | greenhouse:fivetran | 169 | 0 |  |
 | Flipkart | not found | - | 0 | 0 | tried flipkart[gh:404 lever:404/404 ashby:404 sr:200]; flipkartindia[gh:404 lever:404/404 ashby:404 sr:200]; flipkart-india[gh:404 lever:404/404 ashby:404 s |
 | Freshworks | ok | lever:freshworks | 0 | 0 |  |
@@ -259,7 +259,7 @@ Status: **seeded** = first look, existing jobs recorded silently · **ok** = wat
 | Zeta | ok | lever:zeta | 31 | 0 |  |
 | Zoetis | ok | workday:https://zoetis.wd5.myworkdayjobs.com/zoetis | 98 | 0 |  |
 | Zomato | not found | - | 0 | 0 | tried zomato[gh:404 lever:404/404 ashby:404 sr:200]; zomatoindia[gh:404 lever:404/404 ashby:404 sr:200]; zomato-india[gh:404 lever:404/404 ashby:404 sr:200] |
-| Zscaler | ok | greenhouse:zscaler | 303 | 0 |  |
+| Zscaler | ok | greenhouse:zscaler | 304 | 0 |  |
 | Zynga | ok | greenhouse:zyngacareers | 30 | 0 |  |
 
 ## Sample of open jobs that match your filters
