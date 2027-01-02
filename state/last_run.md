@@ -1,9 +1,9 @@
 # Last run
 
-- Time: 2027-01-02 19:18 IST (58s)
-- Companies: 251 · jobs on boards: 13387 · new since last run: 3
-- Passed keyword+location filter: 3 · alerted: 1 · waiting to be scored: 0
-- Groq: on · calls: 1 · tokens: 1215 · paced: 0s
+- Time: 2027-01-02 20:18 IST (57s)
+- Companies: 251 · jobs on boards: 13387 · new since last run: 0
+- Passed keyword+location filter: 0 · alerted: 0 · waiting to be scored: 0
+- Groq: on · calls: 0 · tokens: 0 · paced: 0s
 - Telegram: token set · chat id: set · setup message: sent
 
 Status: **seeded** = first look, existing jobs recorded silently · **ok** = watching · **not found** = board not detected, add a workday/oracle URL in companies.yaml · **error** = see message
